@@ -5,7 +5,7 @@
   // ---------- Menú ----------
   var boton = document.querySelector(".menu__boton");
   var lista = document.getElementById("menu-lista");
-  var escritorio = window.matchMedia("(min-width: 860px)");
+  var escritorio = window.matchMedia("(min-width: 900px)");
 
   function cerrarMenu() {
     if (!boton || !lista) return;

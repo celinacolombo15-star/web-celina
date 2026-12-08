@@ -56,6 +56,7 @@ Información acumulada sobre el sitio de Celina Colombo. Se actualiza cada vez q
 - Pendiente: fotos de los casos Matafuegos y 47 Street (caso-matafuegos.jpg, caso-47street.jpg) y las 6 fotos [TU FOTO].
 - Simplificación (08/12/2026): cada página cuenta una sola cosa y la historia de Celina vive solo en Sobre mí. Inicio tiene una franja corta "Sobre mí" (foto cuadrada chica + "Miro las redes como socióloga y las filmo como realizadora" + botón "Conocé más sobre mí"). Se sacó "Cómo trabajo" de Sobre mí (repetía los servicios) y "Nombre" del recuadro de Contacto. Evitar repetir contenido entre páginas.
 - Textos acortados (08/12/2026): Servicios y Casos quedaron en versión corta (frases breves, cifras de impacto en negrita). La bajada de Servicios ("Diagnóstico, producción y pauta…") no se toca. Casos abre con una fila de 3 logos que llevan a cada caso.
+- Sin repeticiones entre Inicio y Servicios (08/12/2026): en Inicio, la bajada de servicios y las tarjetas 2 y 3 son ganchos cortos propios (no repiten las listas de servicios.html); el sticker del hero dice "Enfoque sociológico". En "Con qué trabajo" la pauta es solo Meta Ads (se sacó Google Ads). El menú cambia a escritorio en 900px, igual en CSS y JS.
 
 
 ## index.html
@@ -101,7 +102,7 @@ Información acumulada sobre el sitio de Celina Colombo. Se actualiza cada vez q
     <!-- Hero -->
     <section class="hero cuadriculado">
       <div class="contenedor">
-        <span class="etiqueta hero__sticker hero__sticker--1" aria-hidden="true">Redes, cámara<br>y Meta Ads</span>
+        <span class="etiqueta hero__sticker hero__sticker--1" aria-hidden="true">Enfoque<br>sociológico</span>
         <span class="etiqueta etiqueta--lima hero__sticker hero__sticker--2" aria-hidden="true">Desde Tandil</span>
         <p class="sobretitulo">Estrategia · Audiovisual · Meta Ads</p>
         <h1>
@@ -132,7 +133,7 @@ Información acumulada sobre el sitio de Celina Colombo. Se actualiza cada vez q
         <div class="cabecera-seccion cabecera-seccion--centro">
           <p class="sobretitulo">Qué hago por tu marca</p>
           <h2 id="t-servicios">Para marcas que quieren dejar de postear por postear y empezar a posicionarse.</h2>
-          <p class="bajada">Tres pilares que funcionan solos o combinados: la estrategia ordena, el contenido le da identidad, y la pauta lo distribuye en tu comunidad.</p>
+          <p class="bajada">Un sistema pensado para negocios con identidad propia: ordenamos qué decir, lo filmamos sin poses forzadas y lo llevamos a quien te está buscando.</p>
         </div>
         <div class="grilla grilla--3">
           <article class="tarjeta tarjeta--lima">
@@ -151,7 +152,7 @@ Información acumulada sobre el sitio de Celina Colombo. Se actualiza cada vez q
             </figure>
             <div class="tarjeta__cuerpo">
               <h3>Creación de contenido audiovisual</h3>
-              <p>Piezas con mirada documental: el oficio, el equipo y tu espacio, filmados con luz natural y editados con ritmo.</p>
+              <p>Mostrá el detrás de escena real de tu marca con piezas filmadas a medida para generar cercanía y diferenciarte en segundos.</p>
               <a class="boton" href="servicios.html#t-contenido">Ver más</a>
             </div>
           </article>
@@ -161,7 +162,7 @@ Información acumulada sobre el sitio de Celina Colombo. Se actualiza cada vez q
             </figure>
             <div class="tarjeta__cuerpo">
               <h3>Publicidad en Meta Ads</h3>
-              <p>Campañas en Facebook e Instagram orientadas a consultas reales, optimizadas con datos y reporte claro mes a mes.</p>
+              <p>Hacemos que tu contenido llegue a personas con intención real de compra en Tandil y la zona, midiendo cada peso invertido.</p>
               <a class="boton" href="servicios.html#t-ads">Ver más</a>
             </div>
           </article>
@@ -309,7 +310,7 @@ Información acumulada sobre el sitio de Celina Colombo. Se actualiza cada vez q
       <div class="contenedor dos-columnas">
         <h2 id="t-herramientas">Con qué trabajo</h2>
         <ul class="datos">
-          <li><strong>Pauta</strong><span>Meta Ads (Facebook e Instagram) y Google Ads</span></li>
+          <li><strong>Pauta</strong><span>Meta Ads (Facebook e Instagram)</span></li>
           <li><strong>Grabación</strong><span>Sony ZV-E10, iPhone 15, estabilizador y micrófonos inalámbricos</span></li>
           <li><strong>Edición</strong><span>Premiere Pro, CapCut, Lightroom, Photoshop y Canva</span></li>
           <li><strong>Organización</strong><span>Notion, Google Drive y planillas de seguimiento compartidas con vos</span></li>
@@ -1549,7 +1550,7 @@ a:hover { color: var(--bosque-hover); text-decoration-thickness: 2px; }
   // ---------- Menú ----------
   var boton = document.querySelector(".menu__boton");
   var lista = document.getElementById("menu-lista");
-  var escritorio = window.matchMedia("(min-width: 860px)");
+  var escritorio = window.matchMedia("(min-width: 900px)");
 
   function cerrarMenu() {
     if (!boton || !lista) return;
