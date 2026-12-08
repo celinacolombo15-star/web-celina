@@ -4,3 +4,7 @@
 # Skills de diseño instaladas (no son parte de la web)
 skills/
 .claude/skills/
+
+# Videos originales sueltos en la raíz (los recortes para la web van en img/)
+/*.mp4
+/*.mov

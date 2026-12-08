@@ -21,7 +21,7 @@ Información acumulada sobre el sitio de Celina Colombo. Se actualiza cada vez q
 - Servicios: Diagnóstico y estrategia (entrevista, observación, análisis de público, estrategia escrita y calendario por etapa del embudo) · Creación de contenido audiovisual con mirada documental · Publicidad en Meta Ads (creación, optimización y reporte mensual de métricas clave).
 - Decisión 05/12/2026: ya no se ofrece Community Management. No volver a incluirlo en ningún texto (tampoco "Social Media Manager").
 - Sin testimonios (decisión 05/12/2026): se sacaron de la Home y de Casos.
-- Casos reales: Matafuegos Tandil (Industria y Seguridad B2B, en curso), 47 Street Tandil (Retail y Moda Juvenil), Foto Ya Verano, Mar del Plata (Lanzamiento de Marca y Turismo, temporada nov. 2025 – ene. 2026). Cada caso: El desafío / Estrategia y ejecución / Impacto y entregables. La lista "Marcas con las que trabajé" va arriba de todo en Casos (ya no está en la Home); abajo, los casos desarrollados con recuadro de imagen chico (4:1) y el logo de cada marca centrado.
+- Casos reales: Matafuegos Tandil (Industria y Seguridad B2B, en curso), 47 Street Tandil (Retail y Moda Juvenil), Foto Ya Verano, Mar del Plata (Lanzamiento de Marca y Turismo, temporada nov. 2025 – ene. 2026). Cada caso: El desafío / Estrategia y ejecución / Impacto y entregables. La lista "Marcas con las que trabajé" va arriba de todo en Casos (ya no está en la Home); abajo, los casos desarrollados con recuadro chico (4:1) que muestra un fragmento de Reel en loop, sin audio (img/reel-matafuegos.mp4, img/reel-47street.mp4, img/reel-fotoya.mp4). Si el video todavía no está en img/, se oculta y queda el fondo cuadriculado con el logo centrado; con video, el logo va a la esquina inferior izquierda.
 - Logotipo de texto: "CELINA COLOMBO" (en mayúsculas, serif), en el menú y el footer. Marca personal, no "Doble Hemisferio".
 - Nombres de servicios: Diagnóstico y estrategia (anchor `servicios.html#t-estrategia`) · Creación de contenido audiovisual · Publicidad en Meta Ads. En el formulario: "Diagnóstico y estrategia" y "Contenido audiovisual".
 - Diferencial: análisis sociológico + mirada documental/cinematográfica, enfocado en negocios construidos sobre la base de lo humano ("no vendo packs de contenido").
@@ -31,7 +31,7 @@ Información acumulada sobre el sitio de Celina Colombo. Se actualiza cada vez q
 - No inventar métricas ni testimonios: se marcan como [COMPLETAR].
 
 ## Diseño
-- Rediseño (29/11/2026) inspirado en una referencia de comunidad de social media marketers: papel cuadriculado, menú en caja con borde, botones píldora con punto, etiquetas tipo sticker en mono, cinta que se desplaza, tarjetas con foto arriba y cuerpo de color.
+- Rediseño (29/11/2026) inspirado en una referencia de comunidad de social media marketers: papel cuadriculado, menú en caja con borde, botones píldora con punto, etiquetas tipo sticker en mono, cinta que se desplaza, tarjetas de color (las de Servicios en la Home ya no llevan foto, 08/12/2026).
 - Paleta: papel #FAFAF4, verde amarillo #C9DB6A (y claro #E6EEB4), verde bosque #1F3A2E (color sobrio), salvia #DDE6D3, texto #1C211E.
 - Tipografías: DM Serif Display (títulos), Poppins (texto y palabra resaltada del hero), Space Mono (etiquetas y menú).
 - Sin emojis decorativos. Fotos con bordes redondeados (ya no formato cine).
@@ -41,7 +41,7 @@ Información acumulada sobre el sitio de Celina Colombo. Se actualiza cada vez q
 
 ## Técnico
 - HTML + CSS + JS sin frameworks: `css/styles.css`, `js/main.js`, `img/` para fotos.
-- Formulario de contacto (nombre, servicio, mensaje) abre WhatsApp en pestaña nueva con el mensaje armado; el script está dentro de `contacto.html`.
+- Formulario de contacto (diagnóstico, 08/12/2026): nombre, marca o Instagram, rubro (opcional), qué necesita (casillas, se pueden marcar varios servicios), presupuesto mensual estimado (opcional: Prefiero charlarlo primero / Solo producción puntual / Inversión inicial / marca chica / Plan integral mensual) y mensaje. Queda preparado para sumar un cotizador más adelante. Abre WhatsApp en pestaña nueva con el mensaje armado; el script está dentro de `contacto.html`.
 - Vista previa local: servidor PowerShell `.claude/serve.ps1` (configuración `web-celina` en `.claude/launch.json`), en http://localhost:8080.
 
 ## Preferencias de trabajo
@@ -49,11 +49,9 @@ Información acumulada sobre el sitio de Celina Colombo. Se actualiza cada vez q
 - Cambiar solo lo que Celina indica; todo lo demás queda igual.
 
 ## Decisiones y pendientes
-- Pendiente: cargar fotos propias en `img/` y reemplazar los marcadores [TU FOTO].
-- Pendiente: guardar en `img/` las fotos de los casos: caso-matafuegos.jpg, caso-47street.jpg, caso-fotoya.jpg (horizontales, 1600×400 aprox.).
 - Logos de casos cargados (05/12/2026): logo-matafuegos.png, logo-fotoya.png y logo-47street.png (este venía en blanco sobre transparente con una capa "COMODO STAMP" de más; se dejó solo "47 STREET" en oscuro).
-- Foto del caso Foto Ya cargada: img/caso-fotoya.jpg (Celina en la playa con la silla "Buscamos modelos"). Cuando un caso tiene foto, el logo pasa a la esquina inferior izquierda.
-- Pendiente: fotos de los casos Matafuegos y 47 Street (caso-matafuegos.jpg, caso-47street.jpg) y las 6 fotos [TU FOTO].
+- img/caso-fotoya.jpg (Celina en la playa con su cámara) ahora se usa en la franja Sobre mí de la Home (encuadre 38% 35%), ya no en el caso Foto Ya.
+- Pendiente: guardar en img/ los 3 fragmentos de Reels (reel-matafuegos.mp4, reel-47street.mp4, reel-fotoya.mp4) y las 2 fotos [TU FOTO] que quedan (retrato vertical en Sobre mí y fotograma de un video en Servicios).
 - Simplificación (08/12/2026): cada página cuenta una sola cosa y la historia de Celina vive solo en Sobre mí. Inicio tiene una franja corta "Sobre mí" (foto cuadrada chica + "Miro las redes como socióloga y las filmo como realizadora" + botón "Conocé más sobre mí"). Se sacó "Cómo trabajo" de Sobre mí (repetía los servicios) y "Nombre" del recuadro de Contacto. Evitar repetir contenido entre páginas.
 - Textos acortados (08/12/2026): Servicios y Casos quedaron en versión corta (frases breves, cifras de impacto en negrita). La bajada de Servicios ("Diagnóstico, producción y pauta…") no se toca. Casos abre con una fila de 3 logos que llevan a cada caso.
 - Sin repeticiones entre Inicio y Servicios (08/12/2026): en Inicio, la bajada de servicios y las tarjetas 2 y 3 son ganchos cortos propios (no repiten las listas de servicios.html); el sticker del hero dice "Enfoque sociológico". En "Con qué trabajo" la pauta es solo Meta Ads (se sacó Google Ads). El menú cambia a escritorio en 900px, igual en CSS y JS.
@@ -137,9 +135,6 @@ Información acumulada sobre el sitio de Celina Colombo. Se actualiza cada vez q
         </div>
         <div class="grilla grilla--3">
           <article class="tarjeta tarjeta--lima">
-            <figure class="fotograma">
-              <div class="fotograma__cuadro"><span class="fotograma__marcador">[TU FOTO] Tomando notas en un negocio</span></div>
-            </figure>
             <div class="tarjeta__cuerpo">
               <h3>Diagnóstico y estrategia</h3>
               <p>Antes de filmar o armar las campañas de Meta Ads, entiendo tu negocio desde adentro: entrevista, observación y análisis de tu público. De ahí sale qué contar, cómo y a quién.</p>
@@ -147,9 +142,6 @@ Información acumulada sobre el sitio de Celina Colombo. Se actualiza cada vez q
             </div>
           </article>
           <article class="tarjeta tarjeta--salvia">
-            <figure class="fotograma">
-              <div class="fotograma__cuadro"><span class="fotograma__marcador">[TU FOTO] Grabando con la cámara</span></div>
-            </figure>
             <div class="tarjeta__cuerpo">
               <h3>Creación de contenido audiovisual</h3>
               <p>Mostrá el detrás de escena real de tu marca con piezas filmadas a medida para generar cercanía y diferenciarte en segundos.</p>
@@ -157,9 +149,6 @@ Información acumulada sobre el sitio de Celina Colombo. Se actualiza cada vez q
             </div>
           </article>
           <article class="tarjeta tarjeta--bosque">
-            <figure class="fotograma">
-              <div class="fotograma__cuadro"><span class="fotograma__marcador">[TU FOTO] Revisando métricas</span></div>
-            </figure>
             <div class="tarjeta__cuerpo">
               <h3>Publicidad en Meta Ads</h3>
               <p>Hacemos que tu contenido llegue a personas con intención real de compra en Tandil y la zona, midiendo cada peso invertido.</p>
@@ -175,8 +164,7 @@ Información acumulada sobre el sitio de Celina Colombo. Se actualiza cada vez q
       <div class="contenedor franja-sobre">
         <figure class="fotograma">
           <div class="fotograma__cuadro">
-            <!-- Reemplazar por: <img src="img/celina.jpg" alt="Celina Colombo grabando" width="800" height="800"> -->
-            <span class="fotograma__marcador">[TU FOTO] Vos trabajando</span>
+            <img src="img/caso-fotoya.jpg" alt="Celina Colombo trabajando con su cámara en la playa" width="1304" height="869" style="object-position: 38% 35%;">
           </div>
         </figure>
         <div>
@@ -583,7 +571,7 @@ Información acumulada sobre el sitio de Celina Colombo. Se actualiza cada vez q
         <article class="caso" id="caso-matafuegos" aria-labelledby="t-caso1">
           <figure class="fotograma">
             <div class="fotograma__cuadro">
-              <img src="img/caso-matafuegos.jpg" alt="Trabajo para Matafuegos Tandil" width="1600" height="700" loading="lazy">
+              <video src="img/reel-matafuegos.mp4" autoplay muted loop playsinline preload="metadata" aria-label="Fragmento de un Reel para Matafuegos Tandil"></video>
               <img class="caso__logo" src="img/logo-matafuegos.png" alt="Logo de Matafuegos Tandil">
             </div>
           </figure>
@@ -610,7 +598,7 @@ Información acumulada sobre el sitio de Celina Colombo. Se actualiza cada vez q
         <article class="caso" id="caso-47street" aria-labelledby="t-caso2">
           <figure class="fotograma">
             <div class="fotograma__cuadro">
-              <img src="img/caso-47street.jpg" alt="Producción de contenido para 47 Street Tandil" width="1600" height="700" loading="lazy">
+              <video src="img/reel-47street.mp4" autoplay muted loop playsinline preload="metadata" aria-label="Fragmento de un Reel para 47 Street Tandil"></video>
               <img class="caso__logo" src="img/logo-47street.png" alt="Logo de 47 Street Tandil">
             </div>
           </figure>
@@ -637,7 +625,7 @@ Información acumulada sobre el sitio de Celina Colombo. Se actualiza cada vez q
         <article class="caso" id="caso-fotoya" aria-labelledby="t-caso3">
           <figure class="fotograma">
             <div class="fotograma__cuadro">
-              <img src="img/caso-fotoya.jpg" alt="Celina fotografiando en la playa de Mar del Plata una silla con el cartel «Buscamos modelos»" width="1304" height="869" loading="lazy" style="object-position: 50% 35%;">
+              <video src="img/reel-fotoya.mp4" autoplay muted loop playsinline preload="metadata" aria-label="Fragmento de un Reel para Foto Ya Verano"></video>
               <img class="caso__logo" src="img/logo-fotoya.png" alt="Logo de Foto Ya Verano">
             </div>
           </figure>
@@ -758,24 +746,44 @@ Información acumulada sobre el sitio de Celina Colombo. Se actualiza cada vez q
           <p class="ayuda">Los campos sin la aclaración «opcional» son obligatorios.</p>
 
           <div class="campo">
-            <label for="nombre">Nombre</label>
+            <label for="nombre">Tu nombre</label>
             <input id="nombre" name="nombre" type="text" autocomplete="name" required aria-describedby="nombre-error">
             <p class="campo__error" id="nombre-error" aria-live="polite"></p>
           </div>
 
           <div class="campo">
-            <label for="servicio">¿Qué te interesa? <span class="opcional">(opcional)</span></label>
-            <select id="servicio" name="servicio">
-              <option value="">Todavía no sé</option>
-              <option>Diagnóstico y estrategia</option>
-              <option>Contenido audiovisual</option>
-              <option>Publicidad en Meta Ads</option>
-              <option>Una combinación de servicios</option>
+            <label for="marca">Marca o cuenta de Instagram</label>
+            <input id="marca" name="marca" type="text" autocomplete="organization" placeholder="@tumarca" required aria-describedby="marca-ayuda marca-error">
+            <p class="ayuda" id="marca-ayuda">Así la miro antes de responderte.</p>
+            <p class="campo__error" id="marca-error" aria-live="polite"></p>
+          </div>
+
+          <div class="campo">
+            <label for="rubro">Rubro o actividad <span class="opcional">(opcional)</span></label>
+            <input id="rubro" name="rubro" type="text" placeholder="Indumentaria, gastronomía, servicios profesionales, industria…">
+          </div>
+
+          <fieldset class="campo campo--opciones">
+            <legend>¿Qué necesitás hoy? <span class="opcional">(opcional, podés elegir varios)</span></legend>
+            <div class="opciones">
+              <label class="opcion"><input type="checkbox" name="servicios" value="Diagnóstico y estrategia"><span>Diagnóstico y estrategia</span></label>
+              <label class="opcion"><input type="checkbox" name="servicios" value="Contenido audiovisual"><span>Contenido audiovisual</span></label>
+              <label class="opcion"><input type="checkbox" name="servicios" value="Publicidad en Meta Ads"><span>Publicidad en Meta Ads</span></label>
+            </div>
+          </fieldset>
+
+          <div class="campo">
+            <label for="presupuesto">¿Tenés un presupuesto mensual estimado en mente? <span class="opcional">(opcional)</span></label>
+            <select id="presupuesto" name="presupuesto">
+              <option>Prefiero charlarlo primero</option>
+              <option>Solo producción puntual</option>
+              <option>Inversión inicial / marca chica</option>
+              <option>Plan integral mensual</option>
             </select>
           </div>
 
           <div class="campo">
-            <label for="mensaje">Mensaje</label>
+            <label for="mensaje">Contame sobre tu proyecto</label>
             <textarea id="mensaje" name="mensaje" rows="6" required aria-describedby="mensaje-ayuda mensaje-error"></textarea>
             <p class="ayuda" id="mensaje-ayuda">Qué hace tu marca, dónde está hoy en redes y qué te gustaría lograr.</p>
             <p class="campo__error" id="mensaje-error" aria-live="polite"></p>
@@ -844,7 +852,7 @@ Información acumulada sobre el sitio de Celina Colombo. Se actualiza cada vez q
 
   <script src="js/main.js" defer></script>
   <script>
-    // Formulario de contacto: arma el mensaje y abre WhatsApp en una pestaña nueva.
+    // Formulario de diagnóstico: arma el mensaje y abre WhatsApp en una pestaña nueva.
     (function () {
       "use strict";
       var WHATSAPP = "5492494523694";
@@ -856,10 +864,13 @@ Información acumulada sobre el sitio de Celina Colombo. Se actualiza cada vez q
         nombre: function (v) {
           return v.trim() ? "" : "Escribí tu nombre para saber cómo llamarte.";
         },
+        marca: function (v) {
+          return v.trim() ? "" : "Contame el nombre de tu marca o tu cuenta de Instagram.";
+        },
         mensaje: function (v) {
           return v.trim().length >= 10
             ? ""
-            : "Contame un poco más sobre tu marca o lo que necesitás (al menos 10 caracteres).";
+            : "Contame un poco más sobre tu proyecto (al menos 10 caracteres).";
         }
       };
 
@@ -890,16 +901,22 @@ Información acumulada sobre el sitio de Celina Colombo. Se actualiza cada vez q
         });
         if (primeroInvalido) { primeroInvalido.focus(); return; }
 
-        var nombre = form.elements.nombre.value.trim();
-        var servicio = form.elements.servicio.value || "Todavía no sé";
-        var mensaje = form.elements.mensaje.value.trim();
+        var dato = function (nombre) { return form.elements[nombre].value.trim(); };
+        var servicios = Array.prototype.filter
+          .call(form.querySelectorAll('input[name="servicios"]'), function (c) { return c.checked; })
+          .map(function (c) { return c.value; });
 
-        var texto =
-          "Hola Celina, soy " + nombre + ". Te escribo desde tu web.\n" +
-          "Servicio que me interesa: " + servicio + "\n\n" +
-          mensaje;
+        var lineas = [
+          "Hola Celina, soy " + dato("nombre") + ". Te escribo desde tu web.",
+          "",
+          "Marca / Instagram: " + dato("marca")
+        ];
+        if (dato("rubro")) lineas.push("Rubro: " + dato("rubro"));
+        lineas.push("Qué necesito: " + (servicios.length ? servicios.join(", ") : "Todavía no sé"));
+        lineas.push("Presupuesto: " + dato("presupuesto"));
+        lineas.push("", "Sobre mi proyecto:", dato("mensaje"));
 
-        var url = "https://wa.me/" + WHATSAPP + "?text=" + encodeURIComponent(texto);
+        var url = "https://wa.me/" + WHATSAPP + "?text=" + encodeURIComponent(lineas.join("\n"));
         var ventana = window.open(url, "_blank");
         if (ventana) ventana.opener = null;
         else window.location.href = url; // por si el navegador bloquea la pestaña nueva
@@ -1194,7 +1211,8 @@ a:hover { color: var(--bosque-hover); text-decoration-thickness: 2px; }
   background-size: 20px 20px;
   color: var(--bosque);
 }
-.fotograma__cuadro img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; }
+.fotograma__cuadro img,
+.fotograma__cuadro video { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; }
 .fotograma__marcador {
   font-family: var(--f-mono); font-size: var(--t-xs);
   text-align: center; padding: var(--e-1) var(--e-2);
@@ -1291,11 +1309,10 @@ a:hover { color: var(--bosque-hover); text-decoration-thickness: 2px; }
   overflow: hidden;
   background: var(--superficie);
 }
-.tarjeta .fotograma__cuadro { border-radius: 0; border-bottom: 1.5px solid var(--linea); }
 .tarjeta__cuerpo {
   flex: 1; display: flex; flex-direction: column; align-items: center;
   text-align: center; gap: var(--e-1);
-  padding: var(--e-3) var(--e-3) var(--e-4);
+  padding: var(--e-4) var(--e-3);
 }
 .tarjeta__cuerpo h3 { font-family: var(--f-sans); font-weight: 600; font-size: var(--t-lg); letter-spacing: -0.01em; margin: 0; }
 .tarjeta__cuerpo p { font-size: 0.925rem; margin: 0; flex: 1; }
@@ -1382,8 +1399,9 @@ a:hover { color: var(--bosque-hover); text-decoration-thickness: 2px; }
   border-radius: var(--radio-chico);
   padding: 0.6rem 1rem;
 }
-/* Si el caso ya tiene foto, el logo pasa a la esquina para no taparla */
-.fotograma__cuadro:has(img:not(.caso__logo):not(.sin-foto)) img.caso__logo {
+/* Si el caso ya tiene foto o video, el logo pasa a la esquina para no taparlo */
+.fotograma__cuadro:has(img:not(.caso__logo):not(.sin-foto)) img.caso__logo,
+.fotograma__cuadro:has(video:not(.sin-video)) img.caso__logo {
   left: var(--e-2); top: auto; bottom: var(--e-2); transform: none;
   height: 42%; max-width: 40%; padding: 0.4rem 0.7rem;
 }
@@ -1397,7 +1415,8 @@ a:hover { color: var(--bosque-hover); text-decoration-thickness: 2px; }
 .caso h2 { font-size: var(--t-2xl); margin: 0; }
 .caso__lugar { font-family: var(--f-sans); font-size: 0.5em; color: var(--texto-2); letter-spacing: 0; white-space: nowrap; }
 /* Si la foto todavía no está cargada en img/, se oculta y queda el fondo cuadriculado */
-.fotograma__cuadro img.sin-foto { display: none; }
+.fotograma__cuadro img.sin-foto,
+.fotograma__cuadro video.sin-video { display: none; }
 
 /* ---------- Casos: fila de logos ---------- */
 .casos-logos {
@@ -1498,6 +1517,31 @@ a:hover { color: var(--bosque-hover); text-decoration-thickness: 2px; }
 .formulario__estado { margin: 0; padding: var(--e-2); border-radius: var(--radio-chico); background: var(--lima-claro); }
 .formulario__estado:empty { display: none; }
 
+/* Casillas de "¿Qué necesitás hoy?" con forma de pastilla */
+.campo--opciones { border: 0; padding: 0; margin: 0; min-width: 0; }
+.campo--opciones legend { font-weight: 600; font-size: 0.95rem; padding: 0; margin-bottom: 0.375rem; }
+.opciones { display: flex; flex-wrap: wrap; gap: var(--e-1); }
+.opcion { position: relative; cursor: pointer; }
+.opcion input { position: absolute; opacity: 0; width: 1px; height: 1px; }
+.opcion span {
+  display: inline-flex; align-items: center; gap: 0.5rem;
+  min-height: 44px; padding: 0.5rem 1rem;
+  background: var(--superficie);
+  border: 1.5px solid #9AA59D; border-radius: 999px;
+  font-size: 0.925rem; font-weight: 500;
+  transition: background-color 0.15s ease, border-color 0.15s ease;
+}
+.opcion span::before {
+  content: ""; flex: none; width: 14px; height: 14px; border-radius: 4px;
+  border: 1.5px solid var(--bosque); background: var(--superficie);
+}
+.opcion:hover span { border-color: var(--texto); }
+.opcion input:checked + span { background: var(--lima-claro); border-color: var(--bosque); }
+.opcion input:checked + span::before {
+  background: var(--bosque) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 12 12'%3E%3Cpath d='M2.5 6.2 5 8.6l4.5-5' fill='none' stroke='%23fff' stroke-width='1.8' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E") center / 10px no-repeat;
+}
+.opcion input:focus-visible + span { outline: 2px solid var(--bosque); outline-offset: 2px; }
+
 .contacto-datos {
   background: var(--bosque); color: #fff;
   border-radius: var(--radio);
@@ -1543,7 +1587,7 @@ a:hover { color: var(--bosque-hover); text-decoration-thickness: 2px; }
 ## js/main.js
 
 ```js
-// Menú mobile, año del footer y fotos pendientes.
+// Menú mobile, año del footer y fotos o videos pendientes.
 (function () {
   "use strict";
 
@@ -1595,6 +1639,14 @@ a:hover { color: var(--bosque-hover); text-decoration-thickness: 2px; }
     function ocultar() { img.classList.add("sin-foto"); }
     if (img.complete && img.naturalWidth === 0) ocultar();
     else img.addEventListener("error", ocultar);
+  });
+
+  // ---------- Reels de los casos que todavía no están en img/ ----------
+  // Si el .mp4 no existe, se oculta y queda el fondo cuadriculado con el logo centrado.
+  Array.prototype.forEach.call(document.querySelectorAll(".fotograma__cuadro video"), function (video) {
+    function ocultar() { video.classList.add("sin-video"); }
+    if (video.error || video.networkState === video.NETWORK_NO_SOURCE) ocultar();
+    else video.addEventListener("error", ocultar);
   });
 
   // El formulario de contacto (WhatsApp) está en un script dentro de contacto.html.

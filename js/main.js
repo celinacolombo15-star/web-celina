@@ -1,4 +1,4 @@
-// Menú mobile, año del footer y fotos pendientes.
+// Menú mobile, año del footer y fotos o videos pendientes.
 (function () {
   "use strict";
 
@@ -50,6 +50,14 @@
     function ocultar() { img.classList.add("sin-foto"); }
     if (img.complete && img.naturalWidth === 0) ocultar();
     else img.addEventListener("error", ocultar);
+  });
+
+  // ---------- Reels de los casos que todavía no están en img/ ----------
+  // Si el .mp4 no existe, se oculta y queda el fondo cuadriculado con el logo centrado.
+  Array.prototype.forEach.call(document.querySelectorAll(".fotograma__cuadro video"), function (video) {
+    function ocultar() { video.classList.add("sin-video"); }
+    if (video.error || video.networkState === video.NETWORK_NO_SOURCE) ocultar();
+    else video.addEventListener("error", ocultar);
   });
 
   // El formulario de contacto (WhatsApp) está en un script dentro de contacto.html.

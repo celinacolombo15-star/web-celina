@@ -49,24 +49,44 @@
           <p class="ayuda">Los campos sin la aclaración «opcional» son obligatorios.</p>
 
           <div class="campo">
-            <label for="nombre">Nombre</label>
+            <label for="nombre">Tu nombre</label>
             <input id="nombre" name="nombre" type="text" autocomplete="name" required aria-describedby="nombre-error">
             <p class="campo__error" id="nombre-error" aria-live="polite"></p>
           </div>
 
           <div class="campo">
-            <label for="servicio">¿Qué te interesa? <span class="opcional">(opcional)</span></label>
-            <select id="servicio" name="servicio">
-              <option value="">Todavía no sé</option>
-              <option>Diagnóstico y estrategia</option>
-              <option>Contenido audiovisual</option>
-              <option>Publicidad en Meta Ads</option>
-              <option>Una combinación de servicios</option>
+            <label for="marca">Marca o cuenta de Instagram</label>
+            <input id="marca" name="marca" type="text" autocomplete="organization" placeholder="@tumarca" required aria-describedby="marca-ayuda marca-error">
+            <p class="ayuda" id="marca-ayuda">Así la miro antes de responderte.</p>
+            <p class="campo__error" id="marca-error" aria-live="polite"></p>
+          </div>
+
+          <div class="campo">
+            <label for="rubro">Rubro o actividad <span class="opcional">(opcional)</span></label>
+            <input id="rubro" name="rubro" type="text" placeholder="Indumentaria, gastronomía, servicios profesionales, industria…">
+          </div>
+
+          <fieldset class="campo campo--opciones">
+            <legend>¿Qué necesitás hoy? <span class="opcional">(opcional, podés elegir varios)</span></legend>
+            <div class="opciones">
+              <label class="opcion"><input type="checkbox" name="servicios" value="Diagnóstico y estrategia"><span>Diagnóstico y estrategia</span></label>
+              <label class="opcion"><input type="checkbox" name="servicios" value="Contenido audiovisual"><span>Contenido audiovisual</span></label>
+              <label class="opcion"><input type="checkbox" name="servicios" value="Publicidad en Meta Ads"><span>Publicidad en Meta Ads</span></label>
+            </div>
+          </fieldset>
+
+          <div class="campo">
+            <label for="presupuesto">¿Tenés un presupuesto mensual estimado en mente? <span class="opcional">(opcional)</span></label>
+            <select id="presupuesto" name="presupuesto">
+              <option>Prefiero charlarlo primero</option>
+              <option>Solo producción puntual</option>
+              <option>Inversión inicial / marca chica</option>
+              <option>Plan integral mensual</option>
             </select>
           </div>
 
           <div class="campo">
-            <label for="mensaje">Mensaje</label>
+            <label for="mensaje">Contame sobre tu proyecto</label>
             <textarea id="mensaje" name="mensaje" rows="6" required aria-describedby="mensaje-ayuda mensaje-error"></textarea>
             <p class="ayuda" id="mensaje-ayuda">Qué hace tu marca, dónde está hoy en redes y qué te gustaría lograr.</p>
             <p class="campo__error" id="mensaje-error" aria-live="polite"></p>
@@ -135,7 +155,7 @@
 
   <script src="js/main.js" defer></script>
   <script>
-    // Formulario de contacto: arma el mensaje y abre WhatsApp en una pestaña nueva.
+    // Formulario de diagnóstico: arma el mensaje y abre WhatsApp en una pestaña nueva.
     (function () {
       "use strict";
       var WHATSAPP = "5492494523694";
@@ -147,10 +167,13 @@
         nombre: function (v) {
           return v.trim() ? "" : "Escribí tu nombre para saber cómo llamarte.";
         },
+        marca: function (v) {
+          return v.trim() ? "" : "Contame el nombre de tu marca o tu cuenta de Instagram.";
+        },
         mensaje: function (v) {
           return v.trim().length >= 10
             ? ""
-            : "Contame un poco más sobre tu marca o lo que necesitás (al menos 10 caracteres).";
+            : "Contame un poco más sobre tu proyecto (al menos 10 caracteres).";
         }
       };
 
@@ -181,16 +204,22 @@
         });
         if (primeroInvalido) { primeroInvalido.focus(); return; }
 
-        var nombre = form.elements.nombre.value.trim();
-        var servicio = form.elements.servicio.value || "Todavía no sé";
-        var mensaje = form.elements.mensaje.value.trim();
+        var dato = function (nombre) { return form.elements[nombre].value.trim(); };
+        var servicios = Array.prototype.filter
+          .call(form.querySelectorAll('input[name="servicios"]'), function (c) { return c.checked; })
+          .map(function (c) { return c.value; });
 
-        var texto =
-          "Hola Celina, soy " + nombre + ". Te escribo desde tu web.\n" +
-          "Servicio que me interesa: " + servicio + "\n\n" +
-          mensaje;
+        var lineas = [
+          "Hola Celina, soy " + dato("nombre") + ". Te escribo desde tu web.",
+          "",
+          "Marca / Instagram: " + dato("marca")
+        ];
+        if (dato("rubro")) lineas.push("Rubro: " + dato("rubro"));
+        lineas.push("Qué necesito: " + (servicios.length ? servicios.join(", ") : "Todavía no sé"));
+        lineas.push("Presupuesto: " + dato("presupuesto"));
+        lineas.push("", "Sobre mi proyecto:", dato("mensaje"));
 
-        var url = "https://wa.me/" + WHATSAPP + "?text=" + encodeURIComponent(texto);
+        var url = "https://wa.me/" + WHATSAPP + "?text=" + encodeURIComponent(lineas.join("\n"));
         var ventana = window.open(url, "_blank");
         if (ventana) ventana.opener = null;
         else window.location.href = url; // por si el navegador bloquea la pestaña nueva

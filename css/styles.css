@@ -274,7 +274,8 @@ a:hover { color: var(--bosque-hover); text-decoration-thickness: 2px; }
   background-size: 20px 20px;
   color: var(--bosque);
 }
-.fotograma__cuadro img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; }
+.fotograma__cuadro img,
+.fotograma__cuadro video { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; }
 .fotograma__marcador {
   font-family: var(--f-mono); font-size: var(--t-xs);
   text-align: center; padding: var(--e-1) var(--e-2);
@@ -371,11 +372,10 @@ a:hover { color: var(--bosque-hover); text-decoration-thickness: 2px; }
   overflow: hidden;
   background: var(--superficie);
 }
-.tarjeta .fotograma__cuadro { border-radius: 0; border-bottom: 1.5px solid var(--linea); }
 .tarjeta__cuerpo {
   flex: 1; display: flex; flex-direction: column; align-items: center;
   text-align: center; gap: var(--e-1);
-  padding: var(--e-3) var(--e-3) var(--e-4);
+  padding: var(--e-4) var(--e-3);
 }
 .tarjeta__cuerpo h3 { font-family: var(--f-sans); font-weight: 600; font-size: var(--t-lg); letter-spacing: -0.01em; margin: 0; }
 .tarjeta__cuerpo p { font-size: 0.925rem; margin: 0; flex: 1; }
@@ -462,8 +462,9 @@ a:hover { color: var(--bosque-hover); text-decoration-thickness: 2px; }
   border-radius: var(--radio-chico);
   padding: 0.6rem 1rem;
 }
-/* Si el caso ya tiene foto, el logo pasa a la esquina para no taparla */
-.fotograma__cuadro:has(img:not(.caso__logo):not(.sin-foto)) img.caso__logo {
+/* Si el caso ya tiene foto o video, el logo pasa a la esquina para no taparlo */
+.fotograma__cuadro:has(img:not(.caso__logo):not(.sin-foto)) img.caso__logo,
+.fotograma__cuadro:has(video:not(.sin-video)) img.caso__logo {
   left: var(--e-2); top: auto; bottom: var(--e-2); transform: none;
   height: 42%; max-width: 40%; padding: 0.4rem 0.7rem;
 }
@@ -477,7 +478,8 @@ a:hover { color: var(--bosque-hover); text-decoration-thickness: 2px; }
 .caso h2 { font-size: var(--t-2xl); margin: 0; }
 .caso__lugar { font-family: var(--f-sans); font-size: 0.5em; color: var(--texto-2); letter-spacing: 0; white-space: nowrap; }
 /* Si la foto todavía no está cargada en img/, se oculta y queda el fondo cuadriculado */
-.fotograma__cuadro img.sin-foto { display: none; }
+.fotograma__cuadro img.sin-foto,
+.fotograma__cuadro video.sin-video { display: none; }
 
 /* ---------- Casos: fila de logos ---------- */
 .casos-logos {
@@ -577,6 +579,31 @@ a:hover { color: var(--bosque-hover); text-decoration-thickness: 2px; }
 
 .formulario__estado { margin: 0; padding: var(--e-2); border-radius: var(--radio-chico); background: var(--lima-claro); }
 .formulario__estado:empty { display: none; }
+
+/* Casillas de "¿Qué necesitás hoy?" con forma de pastilla */
+.campo--opciones { border: 0; padding: 0; margin: 0; min-width: 0; }
+.campo--opciones legend { font-weight: 600; font-size: 0.95rem; padding: 0; margin-bottom: 0.375rem; }
+.opciones { display: flex; flex-wrap: wrap; gap: var(--e-1); }
+.opcion { position: relative; cursor: pointer; }
+.opcion input { position: absolute; opacity: 0; width: 1px; height: 1px; }
+.opcion span {
+  display: inline-flex; align-items: center; gap: 0.5rem;
+  min-height: 44px; padding: 0.5rem 1rem;
+  background: var(--superficie);
+  border: 1.5px solid #9AA59D; border-radius: 999px;
+  font-size: 0.925rem; font-weight: 500;
+  transition: background-color 0.15s ease, border-color 0.15s ease;
+}
+.opcion span::before {
+  content: ""; flex: none; width: 14px; height: 14px; border-radius: 4px;
+  border: 1.5px solid var(--bosque); background: var(--superficie);
+}
+.opcion:hover span { border-color: var(--texto); }
+.opcion input:checked + span { background: var(--lima-claro); border-color: var(--bosque); }
+.opcion input:checked + span::before {
+  background: var(--bosque) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 12 12'%3E%3Cpath d='M2.5 6.2 5 8.6l4.5-5' fill='none' stroke='%23fff' stroke-width='1.8' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E") center / 10px no-repeat;
+}
+.opcion input:focus-visible + span { outline: 2px solid var(--bosque); outline-offset: 2px; }
 
 .contacto-datos {
   background: var(--bosque); color: #fff;
