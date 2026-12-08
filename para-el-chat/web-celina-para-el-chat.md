@@ -274,7 +274,7 @@ Información acumulada sobre el sitio de Celina Colombo. Se actualiza cada vez q
     <section class="cabecera-pagina">
       <div class="contenedor">
         <h1>Hago marketing para marcas que tienen una historia que contar</h1>
-        <p class="bajada">Y, primero los ayudo a ordenar esa historia</p>
+        <p class="bajada">Y primero los ayudo a ordenar esa historia</p>
       </div>
     </section>
 
