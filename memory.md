@@ -7,6 +7,7 @@ Información acumulada sobre el sitio de Celina Colombo. Se actualiza cada vez q
 - Cinco páginas: Home, Sobre mí, Servicios, Casos y Contacto.
 
 ## Contenido
+- Nunca usar la palabra "pauta" (08/12/2026): decir "publicidad digital" o "publicidad en Meta Ads", según el contexto. Aplica a la web y a cualquier texto.
 - Servicios: Diagnóstico y estrategia (entrevista, observación, análisis de público, estrategia escrita y calendario por etapa del embudo) · Creación de contenido audiovisual con mirada documental · Publicidad en Meta Ads (creación, optimización y reporte mensual de métricas clave).
 - Decisión 05/12/2026: ya no se ofrece Community Management. No volver a incluirlo en ningún texto (tampoco "Social Media Manager").
 - Sin testimonios (decisión 05/12/2026): se sacaron de la Home y de Casos.
@@ -45,5 +46,5 @@ Información acumulada sobre el sitio de Celina Colombo. Se actualiza cada vez q
 - ffmpeg está instalado en esta compu (winget, Gyan.FFmpeg) para preparar videos.
 - Pendiente: las 2 fotos [TU FOTO] que quedan (retrato vertical en Sobre mí y fotograma de un video en Servicios).
 - Simplificación (08/12/2026): cada página cuenta una sola cosa y la historia de Celina vive solo en Sobre mí. Inicio tiene una franja corta "Sobre mí" (foto cuadrada chica + "Miro las redes como socióloga y las filmo como realizadora" + botón "Conocé más sobre mí"). Se sacó "Cómo trabajo" de Sobre mí (repetía los servicios) y "Nombre" del recuadro de Contacto. Evitar repetir contenido entre páginas.
-- Textos acortados (08/12/2026): Servicios y Casos quedaron en versión corta (frases breves, cifras de impacto en negrita). La bajada de Servicios ("Diagnóstico, producción y pauta…") no se toca. Casos abre con una fila de 3 logos que llevan a cada caso.
+- Textos acortados (08/12/2026): Servicios y Casos quedaron en versión corta (frases breves, cifras de impacto en negrita). La bajada de Servicios ("Diagnóstico, producción y publicidad digital…") no se toca. Casos abre con una fila de 3 logos que llevan a cada caso.
 - Sin repeticiones entre Inicio y Servicios (08/12/2026): en Inicio, la bajada de servicios y las tarjetas 2 y 3 son ganchos cortos propios (no repiten las listas de servicios.html); el sticker del hero dice "Enfoque sociológico". En "Con qué trabajo" la pauta es solo Meta Ads (se sacó Google Ads). El menú cambia a escritorio en 900px, igual en CSS y JS.

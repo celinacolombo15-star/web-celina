@@ -18,6 +18,7 @@ Información acumulada sobre el sitio de Celina Colombo. Se actualiza cada vez q
 - Cinco páginas: Home, Sobre mí, Servicios, Casos y Contacto.
 
 ## Contenido
+- Nunca usar la palabra "pauta" (08/12/2026): decir "publicidad digital" o "publicidad en Meta Ads", según el contexto. Aplica a la web y a cualquier texto.
 - Servicios: Diagnóstico y estrategia (entrevista, observación, análisis de público, estrategia escrita y calendario por etapa del embudo) · Creación de contenido audiovisual con mirada documental · Publicidad en Meta Ads (creación, optimización y reporte mensual de métricas clave).
 - Decisión 05/12/2026: ya no se ofrece Community Management. No volver a incluirlo en ningún texto (tampoco "Social Media Manager").
 - Sin testimonios (decisión 05/12/2026): se sacaron de la Home y de Casos.
@@ -56,7 +57,7 @@ Información acumulada sobre el sitio de Celina Colombo. Se actualiza cada vez q
 - ffmpeg está instalado en esta compu (winget, Gyan.FFmpeg) para preparar videos.
 - Pendiente: las 2 fotos [TU FOTO] que quedan (retrato vertical en Sobre mí y fotograma de un video en Servicios).
 - Simplificación (08/12/2026): cada página cuenta una sola cosa y la historia de Celina vive solo en Sobre mí. Inicio tiene una franja corta "Sobre mí" (foto cuadrada chica + "Miro las redes como socióloga y las filmo como realizadora" + botón "Conocé más sobre mí"). Se sacó "Cómo trabajo" de Sobre mí (repetía los servicios) y "Nombre" del recuadro de Contacto. Evitar repetir contenido entre páginas.
-- Textos acortados (08/12/2026): Servicios y Casos quedaron en versión corta (frases breves, cifras de impacto en negrita). La bajada de Servicios ("Diagnóstico, producción y pauta…") no se toca. Casos abre con una fila de 3 logos que llevan a cada caso.
+- Textos acortados (08/12/2026): Servicios y Casos quedaron en versión corta (frases breves, cifras de impacto en negrita). La bajada de Servicios ("Diagnóstico, producción y publicidad digital…") no se toca. Casos abre con una fila de 3 logos que llevan a cada caso.
 - Sin repeticiones entre Inicio y Servicios (08/12/2026): en Inicio, la bajada de servicios y las tarjetas 2 y 3 son ganchos cortos propios (no repiten las listas de servicios.html); el sticker del hero dice "Enfoque sociológico". En "Con qué trabajo" la pauta es solo Meta Ads (se sacó Google Ads). El menú cambia a escritorio en 900px, igual en CSS y JS.
 
 
@@ -108,7 +109,7 @@ Información acumulada sobre el sitio de Celina Colombo. Se actualiza cada vez q
         <p class="sobretitulo">Estrategia · Audiovisual · Meta Ads</p>
         <h1>
           <span class="hero__sans">contenido</span>
-          <span class="hero__serif">con criterio y pauta con números</span>
+          <span class="hero__serif">con criterio y publicidad digital con números</span>
         </h1>
         <p class="bajada">Soy Celina Colombo. No vendo packs de contenido: diseño sistemas de comunicación a medida uniendo el análisis sociológico con la estética cinematográfica, para que tu marca deje de postear por postear y empiece a posicionarse.</p>
         <div class="acciones">
@@ -301,7 +302,7 @@ Información acumulada sobre el sitio de Celina Colombo. Se actualiza cada vez q
       <div class="contenedor dos-columnas">
         <h2 id="t-herramientas">Con qué trabajo</h2>
         <ul class="datos">
-          <li><strong>Pauta</strong><span>Meta Ads (Facebook e Instagram)</span></li>
+          <li><strong>Publicidad digital</strong><span>Meta Ads (Facebook e Instagram)</span></li>
           <li><strong>Grabación</strong><span>Sony ZV-E10, iPhone 15, estabilizador y micrófonos inalámbricos</span></li>
           <li><strong>Edición</strong><span>Premiere Pro, CapCut, Lightroom, Photoshop y Canva</span></li>
           <li><strong>Organización</strong><span>Notion, Google Drive y planillas de seguimiento compartidas con vos</span></li>
@@ -393,7 +394,7 @@ Información acumulada sobre el sitio de Celina Colombo. Se actualiza cada vez q
     <section class="cabecera-pagina">
       <div class="contenedor">
         <h1>Servicios</h1>
-        <p class="bajada">Diagnóstico, producción y pauta. Podés contratar un servicio puntual o combinarlos en un sistema completo donde el contenido alimenta los anuncios y los datos guían cada decisión.</p>
+        <p class="bajada">Diagnóstico, producción y publicidad digital. Podés contratar un servicio puntual o combinarlos en un sistema completo donde el contenido alimenta los anuncios y los datos guían cada decisión.</p>
       </div>
     </section>
 
@@ -593,7 +594,7 @@ Información acumulada sobre el sitio de Celina Colombo. Se actualiza cada vez q
             </div>
             <div>
               <h3>Impacto y entregables</h3>
-              <p><strong>97% del público objetivo local</strong> alcanzado (más de 22.200 personas), piezas institucionales y estructura de pauta comercial.</p>
+              <p><strong>97% del público objetivo local</strong> alcanzado (más de 22.200 personas), piezas institucionales y estructura de publicidad en Meta Ads.</p>
             </div>
           </div>
         </article>
@@ -647,7 +648,7 @@ Información acumulada sobre el sitio de Celina Colombo. Se actualiza cada vez q
             </div>
             <div>
               <h3>Impacto y entregables</h3>
-              <p><strong>Más de 39.000 visualizaciones y 34.500 cuentas</strong> en el primer mes. Branding completo, piezas audiovisuales y pauta.</p>
+              <p><strong>Más de 39.000 visualizaciones y 34.500 cuentas</strong> en el primer mes. Branding completo, piezas audiovisuales y publicidad en Meta Ads.</p>
             </div>
           </div>
         </article>
