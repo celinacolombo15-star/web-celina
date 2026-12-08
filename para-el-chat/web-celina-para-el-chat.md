@@ -111,7 +111,7 @@ Información acumulada sobre el sitio de Celina Colombo. Se actualiza cada vez q
           <span class="hero__sans">contenido</span>
           <span class="hero__serif">con criterio y publicidad digital con números</span>
         </h1>
-        <p class="bajada">Soy Celina Colombo. No vendo packs de contenido: diseño sistemas de comunicación a medida uniendo el análisis sociológico con la estética cinematográfica, para que tu marca deje de postear por postear y empiece a posicionarse.</p>
+        <p class="bajada">Soy Celina. No vendo packs de contenido: diseño sistemas de comunicación a medida uniendo el análisis sociológico con la estética cinematográfica, para que tu marca deje de postear por postear y empiece a posicionarse.</p>
         <div class="acciones">
           <a class="boton" href="contacto.html">Escribime</a>
         </div>
