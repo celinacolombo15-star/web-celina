@@ -36,6 +36,11 @@
       }
     });
 
+    // Al tocar una sección del menú en el celular, se cierra el menú.
+    lista.addEventListener("click", function (e) {
+      if (e.target.closest("a") && !escritorio.matches) cerrarMenu();
+    });
+
     escritorio.addEventListener("change", sincronizarMenu);
     sincronizarMenu();
   }
@@ -60,5 +65,5 @@
     else video.addEventListener("error", ocultar);
   });
 
-  // El formulario de contacto (WhatsApp) está en un script dentro de contacto.html.
+  // El formulario de contacto (WhatsApp) está en un script al final de index.html.
 })();

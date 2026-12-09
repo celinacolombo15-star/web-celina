@@ -4,7 +4,8 @@ Información acumulada sobre el sitio de Celina Colombo. Se actualiza cada vez q
 
 ## Proyecto
 - Sitio web profesional para Celina Colombo, marketer digital freelance (Tandil).
-- Cinco páginas: Home, Sobre mí, Servicios, Casos y Contacto.
+- Versión activa en `main` (09/12/2026): landing de una sola página, todo en `index.html`, con este orden: Hero (+ cinta) → Casos (`#casos`) → Qué hago (`#servicios`) → Sobre mí (`#sobre-mi`) → Contacto (`#contacto`). Se eliminaron sobre-mi.html, servicios.html, casos.html y contacto.html de `main`.
+- La versión anterior de 5 páginas quedó congelada en la rama `backup-5-paginas` y en el tag `v1-multipagina` (commit 57572e2). No tocarlos.
 
 ## Contenido
 - Nunca usar la palabra "pauta" (08/12/2026): decir "publicidad digital" o "publicidad en Meta Ads", según el contexto. Aplica a la web y a cualquier texto.
@@ -13,10 +14,9 @@ Información acumulada sobre el sitio de Celina Colombo. Se actualiza cada vez q
 - Sin testimonios (decisión 05/12/2026): se sacaron de la Home y de Casos.
 - Casos reales: Matafuegos Tandil (Industria y Seguridad B2B, en curso), 47 Street Tandil (Retail y Moda Juvenil), Foto Ya Verano, Mar del Plata (Lanzamiento de Marca y Turismo, temporada nov. 2025 – ene. 2026). Cada caso: El desafío / Estrategia y ejecución / Impacto y entregables. La lista "Marcas con las que trabajé" va arriba de todo en Casos (ya no está en la Home); abajo, los casos desarrollados con recuadro chico (4:1) que muestra un fragmento de Reel en loop, sin audio (img/reel-matafuegos.mp4, img/reel-47street.mp4, img/reel-fotoya.mp4). Si el video todavía no está en img/, se oculta y queda el fondo cuadriculado con el logo centrado; con video, el logo va a la esquina inferior izquierda.
 - Logotipo de texto: "CELINA COLOMBO" (en mayúsculas, serif), en el menú y el footer. Marca personal, no "Doble Hemisferio".
-- Nombres de servicios: Diagnóstico y estrategia (anchor `servicios.html#t-estrategia`) · Creación de contenido audiovisual · Publicidad en Meta Ads. En el formulario: "Diagnóstico y estrategia" y "Contenido audiovisual".
+- Nombres de servicios: Diagnóstico y estrategia  · Creación de contenido audiovisual · Publicidad en Meta Ads. En el formulario: "Diagnóstico y estrategia" y "Contenido audiovisual".
 - Diferencial: análisis sociológico + mirada documental/cinematográfica, enfocado en negocios construidos sobre la base de lo humano ("no vendo packs de contenido").
 - Footer sin Instagram: solo WhatsApp (pestaña nueva) y mail.
-- Bloque CTA lima solo al final de la Home.
 - Contacto: Celina Colombo, tel/WhatsApp 249 452-3694 (+54 9 249 452-3694), celina.colombo15@gmail.com, Tandil.
 - No inventar métricas ni testimonios: se marcan como [COMPLETAR].
 
@@ -27,7 +27,7 @@ Información acumulada sobre el sitio de Celina Colombo. Se actualiza cada vez q
 - Sin emojis decorativos. Fotos con bordes redondeados (ya no formato cine).
 
 ## Estructura y navegación
-- Menú y footer idénticos en todas las páginas (Inicio, Sobre mí, Servicios, Casos, Contacto), con la página actual marcada.
+- Menú y footer con anclas internas: Casos (#casos), Qué hago (#servicios), Sobre mí (#sobre-mi) y botón Contacto (#contacto). El logo lleva a #inicio. En el celular, el menú se cierra al tocar una sección.
 
 ## Técnico
 - HTML + CSS + JS sin frameworks: `css/styles.css`, `js/main.js`, `img/` para fotos.
@@ -40,12 +40,11 @@ Información acumulada sobre el sitio de Celina Colombo. Se actualiza cada vez q
 
 ## Decisiones y pendientes
 - Logos de casos cargados (05/12/2026): logo-matafuegos.png, logo-fotoya.png y logo-47street.png (este venía en blanco sobre transparente con una capa "COMODO STAMP" de más; se dejó solo "47 STREET" en oscuro).
-- img/caso-fotoya.jpg (Celina en la playa con su cámara) ahora se usa en la franja Sobre mí de la Home (encuadre 38% 35%), ya no en el caso Foto Ya.
+- img/caso-fotoya.jpg (Celina en la playa con su cámara; es el mismo archivo que foto-mia-grabando.webp) es la foto del bloque Sobre mí, en 4:3.
 - Reels de los casos (08/12/2026): se probaron fragmentos de los Reels originales, pero no son cinematográficos y contradicen lo que promete la web, así que se sacaron. Los casos muestran el logo centrado sobre el fondo cuadriculado. El código de video sigue en casos.html: si se guarda img/reel-*.mp4, aparece solo. Los recortes quedaron en la raíz (recorte-reel-*.mp4) y los originales también, sin subir a GitHub.
 - Plan para material audiovisual: 1) filmar B-roll nuevo en Matafuegos (proyecto en curso) con cámara y luz natural; 2) pieza propia de portfolio con un negocio de Tandil con oficio (filmar gratis a cambio de mostrarlo); 3) pedir permiso a la agencia para mostrar fragmentos de los Reels con cámara hechos para sus clientes. Cuando haya material nuevo, puede reemplazar al video de Servicios o sumarse a los casos.
 - ffmpeg está instalado en esta compu (winget, Gyan.FFmpeg) para preparar videos.
-- Video en Servicios (08/12/2026): el recuadro de "Creación de contenido audiovisual" muestra img/video-contenido.mp4, un loop de 16 s sin audio con 9 cortes de 1,8 s que alternan larroude.mp4 (cartel, llaves, autos, pared Renault, taller) con tomas solo de escenario de indica-site.mp4 (show en la Fiesta del Queso; sin el backstage de los músicos). Recortado a 4:3 (960×720), 2 MB. Los originales quedan en la raíz, sin subir.
-- Pendiente: el retrato vertical [TU FOTO] de Sobre mí.
+- Video de contenido (08/12/2026): img/video-contenido.mp4 está en el repo pero la landing no lo muestra (las tarjetas de Qué hago no llevan foto ni video). Es img/video-contenido.mp4, un loop de 16 s sin audio con 9 cortes de 1,8 s que alternan larroude.mp4 (cartel, llaves, autos, pared Renault, taller) con tomas solo de escenario de indica-site.mp4 (show en la Fiesta del Queso; sin el backstage de los músicos). Recortado a 4:3 (960×720), 2 MB. Los originales quedan en la raíz, sin subir.
 - Simplificación (08/12/2026): cada página cuenta una sola cosa y la historia de Celina vive solo en Sobre mí. Inicio tiene una franja corta "Sobre mí" (foto cuadrada chica + "Miro las redes como socióloga y las filmo como realizadora" + botón "Conocé más sobre mí"). Se sacó "Cómo trabajo" de Sobre mí (repetía los servicios) y "Nombre" del recuadro de Contacto. Evitar repetir contenido entre páginas.
 - Textos acortados (08/12/2026): Servicios y Casos quedaron en versión corta (frases breves, cifras de impacto en negrita). La bajada de Servicios ("Diagnóstico, producción y publicidad digital…") no se toca. Casos abre con una fila de 3 logos que llevan a cada caso.
 - Sin repeticiones entre Inicio y Servicios (08/12/2026): en Inicio, la bajada de servicios y las tarjetas 2 y 3 son ganchos cortos propios (no repiten las listas de servicios.html); el sticker del hero dice "Enfoque sociológico". En "Con qué trabajo" la pauta es solo Meta Ads (se sacó Google Ads). El menú cambia a escritorio en 900px, igual en CSS y JS.

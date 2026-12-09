@@ -391,6 +391,13 @@ a:hover { color: var(--bosque-hover); text-decoration-thickness: 2px; }
 @media (min-width: 900px) { .dos-columnas { grid-template-columns: 1fr 1fr; gap: var(--e-6); } }
 .dos-columnas .fotograma__cuadro { aspect-ratio: 4 / 5; }
 
+/* Landing de una sola página: secciones con ancla y bloque Sobre mí */
+section[id], .caso { scroll-margin-top: 6.5rem; }
+.sobre-mi { align-items: start; }
+.sobre-mi .fotograma__cuadro { aspect-ratio: 4 / 3; }
+@media (min-width: 900px) { .sobre-mi .fotograma { position: sticky; top: 7rem; } }
+.sobre-mi__subtitulo { font-size: var(--t-xl); margin: var(--e-5) 0 var(--e-2); }
+
 /* Franja corta "Sobre mí" en Inicio: foto chica + frase + botón */
 .franja-sobre { display: grid; gap: var(--e-3); align-items: center; }
 .franja-sobre .fotograma { max-width: 14rem; }
@@ -471,11 +478,12 @@ a:hover { color: var(--bosque-hover); text-decoration-thickness: 2px; }
 .caso__rubro { margin-bottom: var(--e-1); }
 .caso__detalle { display: grid; gap: var(--e-3); }
 @media (min-width: 768px) { .caso__detalle { grid-template-columns: repeat(3, 1fr); } }
-.caso__detalle h3 { font-family: var(--f-mono); font-size: var(--t-xs); text-transform: uppercase; letter-spacing: 0.06em; margin-bottom: var(--e-1); }
+.caso__detalle h4 { font-family: var(--f-mono); font-size: var(--t-xs); text-transform: uppercase; letter-spacing: 0.06em; margin-bottom: var(--e-1); }
 .caso__detalle p { color: var(--texto-2); margin: 0; }
 
 .caso__etiquetas { display: flex; flex-wrap: wrap; gap: var(--e-1); margin-bottom: var(--e-2); }
-.caso h2 { font-size: var(--t-2xl); margin: 0; }
+.caso__titulo { font-size: var(--t-2xl); margin: 0; }
+.casos-lista { margin-top: var(--e-5); }
 .caso__lugar { font-family: var(--f-sans); font-size: 0.5em; color: var(--texto-2); letter-spacing: 0; white-space: nowrap; }
 /* Si la foto todavía no está cargada en img/, se oculta y queda el fondo cuadriculado */
 .fotograma__cuadro img.sin-foto,
@@ -610,7 +618,7 @@ a:hover { color: var(--bosque-hover); text-decoration-thickness: 2px; }
   border-radius: var(--radio);
   padding: var(--e-4) var(--e-3);
 }
-.contacto-datos h2 { font-size: var(--t-2xl); color: #fff; }
+.contacto-datos h2, .contacto-datos h3 { font-size: var(--t-2xl); color: #fff; }
 .contacto-datos dl { margin: 0 0 var(--e-3); display: grid; gap: var(--e-2); }
 .contacto-datos dt { font-family: var(--f-mono); font-size: var(--t-xs); text-transform: uppercase; letter-spacing: 0.06em; color: var(--lima); }
 .contacto-datos dd { margin: 0; font-size: var(--t-lg); overflow-wrap: anywhere; }

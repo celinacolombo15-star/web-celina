@@ -1,6 +1,6 @@
 # Web de Celina Colombo — contexto completo para seguir trabajando
 
-Este archivo tiene todo lo necesario para entender mi sitio web: el contexto del proyecto, las decisiones tomadas y el código completo de las 5 páginas, el CSS y el JS.
+Este archivo tiene todo lo necesario para entender mi sitio web: el contexto del proyecto, las decisiones tomadas y el código completo de la landing (index.html), el CSS y el JS.
 
 **Qué te pido:** usalo como referencia para asesorarme sobre diseño, textos, estructura, fotos y publicación. Respondé en español. Si proponés cambios, decime en qué página y en qué bloque van, y respetá la estética actual (papel cuadriculado, serif editorial, verde bosque y resaltado lima).
 
@@ -15,7 +15,8 @@ Información acumulada sobre el sitio de Celina Colombo. Se actualiza cada vez q
 
 ## Proyecto
 - Sitio web profesional para Celina Colombo, marketer digital freelance (Tandil).
-- Cinco páginas: Home, Sobre mí, Servicios, Casos y Contacto.
+- Versión activa en `main` (09/12/2026): landing de una sola página, todo en `index.html`, con este orden: Hero (+ cinta) → Casos (`#casos`) → Qué hago (`#servicios`) → Sobre mí (`#sobre-mi`) → Contacto (`#contacto`). Se eliminaron sobre-mi.html, servicios.html, casos.html y contacto.html de `main`.
+- La versión anterior de 5 páginas quedó congelada en la rama `backup-5-paginas` y en el tag `v1-multipagina` (commit 57572e2). No tocarlos.
 
 ## Contenido
 - Nunca usar la palabra "pauta" (08/12/2026): decir "publicidad digital" o "publicidad en Meta Ads", según el contexto. Aplica a la web y a cualquier texto.
@@ -24,10 +25,9 @@ Información acumulada sobre el sitio de Celina Colombo. Se actualiza cada vez q
 - Sin testimonios (decisión 05/12/2026): se sacaron de la Home y de Casos.
 - Casos reales: Matafuegos Tandil (Industria y Seguridad B2B, en curso), 47 Street Tandil (Retail y Moda Juvenil), Foto Ya Verano, Mar del Plata (Lanzamiento de Marca y Turismo, temporada nov. 2025 – ene. 2026). Cada caso: El desafío / Estrategia y ejecución / Impacto y entregables. La lista "Marcas con las que trabajé" va arriba de todo en Casos (ya no está en la Home); abajo, los casos desarrollados con recuadro chico (4:1) que muestra un fragmento de Reel en loop, sin audio (img/reel-matafuegos.mp4, img/reel-47street.mp4, img/reel-fotoya.mp4). Si el video todavía no está en img/, se oculta y queda el fondo cuadriculado con el logo centrado; con video, el logo va a la esquina inferior izquierda.
 - Logotipo de texto: "CELINA COLOMBO" (en mayúsculas, serif), en el menú y el footer. Marca personal, no "Doble Hemisferio".
-- Nombres de servicios: Diagnóstico y estrategia (anchor `servicios.html#t-estrategia`) · Creación de contenido audiovisual · Publicidad en Meta Ads. En el formulario: "Diagnóstico y estrategia" y "Contenido audiovisual".
+- Nombres de servicios: Diagnóstico y estrategia  · Creación de contenido audiovisual · Publicidad en Meta Ads. En el formulario: "Diagnóstico y estrategia" y "Contenido audiovisual".
 - Diferencial: análisis sociológico + mirada documental/cinematográfica, enfocado en negocios construidos sobre la base de lo humano ("no vendo packs de contenido").
 - Footer sin Instagram: solo WhatsApp (pestaña nueva) y mail.
-- Bloque CTA lima solo al final de la Home.
 - Contacto: Celina Colombo, tel/WhatsApp 249 452-3694 (+54 9 249 452-3694), celina.colombo15@gmail.com, Tandil.
 - No inventar métricas ni testimonios: se marcan como [COMPLETAR].
 
@@ -38,7 +38,7 @@ Información acumulada sobre el sitio de Celina Colombo. Se actualiza cada vez q
 - Sin emojis decorativos. Fotos con bordes redondeados (ya no formato cine).
 
 ## Estructura y navegación
-- Menú y footer idénticos en todas las páginas (Inicio, Sobre mí, Servicios, Casos, Contacto), con la página actual marcada.
+- Menú y footer con anclas internas: Casos (#casos), Qué hago (#servicios), Sobre mí (#sobre-mi) y botón Contacto (#contacto). El logo lleva a #inicio. En el celular, el menú se cierra al tocar una sección.
 
 ## Técnico
 - HTML + CSS + JS sin frameworks: `css/styles.css`, `js/main.js`, `img/` para fotos.
@@ -51,12 +51,11 @@ Información acumulada sobre el sitio de Celina Colombo. Se actualiza cada vez q
 
 ## Decisiones y pendientes
 - Logos de casos cargados (05/12/2026): logo-matafuegos.png, logo-fotoya.png y logo-47street.png (este venía en blanco sobre transparente con una capa "COMODO STAMP" de más; se dejó solo "47 STREET" en oscuro).
-- img/caso-fotoya.jpg (Celina en la playa con su cámara) ahora se usa en la franja Sobre mí de la Home (encuadre 38% 35%), ya no en el caso Foto Ya.
+- img/caso-fotoya.jpg (Celina en la playa con su cámara; es el mismo archivo que foto-mia-grabando.webp) es la foto del bloque Sobre mí, en 4:3.
 - Reels de los casos (08/12/2026): se probaron fragmentos de los Reels originales, pero no son cinematográficos y contradicen lo que promete la web, así que se sacaron. Los casos muestran el logo centrado sobre el fondo cuadriculado. El código de video sigue en casos.html: si se guarda img/reel-*.mp4, aparece solo. Los recortes quedaron en la raíz (recorte-reel-*.mp4) y los originales también, sin subir a GitHub.
 - Plan para material audiovisual: 1) filmar B-roll nuevo en Matafuegos (proyecto en curso) con cámara y luz natural; 2) pieza propia de portfolio con un negocio de Tandil con oficio (filmar gratis a cambio de mostrarlo); 3) pedir permiso a la agencia para mostrar fragmentos de los Reels con cámara hechos para sus clientes. Cuando haya material nuevo, puede reemplazar al video de Servicios o sumarse a los casos.
 - ffmpeg está instalado en esta compu (winget, Gyan.FFmpeg) para preparar videos.
-- Video en Servicios (08/12/2026): el recuadro de "Creación de contenido audiovisual" muestra img/video-contenido.mp4, un loop de 16 s sin audio con 9 cortes de 1,8 s que alternan larroude.mp4 (cartel, llaves, autos, pared Renault, taller) con tomas solo de escenario de indica-site.mp4 (show en la Fiesta del Queso; sin el backstage de los músicos). Recortado a 4:3 (960×720), 2 MB. Los originales quedan en la raíz, sin subir.
-- Pendiente: el retrato vertical [TU FOTO] de Sobre mí.
+- Video de contenido (08/12/2026): img/video-contenido.mp4 está en el repo pero la landing no lo muestra (las tarjetas de Qué hago no llevan foto ni video). Es img/video-contenido.mp4, un loop de 16 s sin audio con 9 cortes de 1,8 s que alternan larroude.mp4 (cartel, llaves, autos, pared Renault, taller) con tomas solo de escenario de indica-site.mp4 (show en la Fiesta del Queso; sin el backstage de los músicos). Recortado a 4:3 (960×720), 2 MB. Los originales quedan en la raíz, sin subir.
 - Simplificación (08/12/2026): cada página cuenta una sola cosa y la historia de Celina vive solo en Sobre mí. Inicio tiene una franja corta "Sobre mí" (foto cuadrada chica + "Miro las redes como socióloga y las filmo como realizadora" + botón "Conocé más sobre mí"). Se sacó "Cómo trabajo" de Sobre mí (repetía los servicios) y "Nombre" del recuadro de Contacto. Evitar repetir contenido entre páginas.
 - Textos acortados (08/12/2026): Servicios y Casos quedaron en versión corta (frases breves, cifras de impacto en negrita). La bajada de Servicios ("Diagnóstico, producción y publicidad digital…") no se toca. Casos abre con una fila de 3 logos que llevan a cada caso.
 - Sin repeticiones entre Inicio y Servicios (08/12/2026): en Inicio, la bajada de servicios y las tarjetas 2 y 3 son ganchos cortos propios (no repiten las listas de servicios.html); el sticker del hero dice "Enfoque sociológico". En "Con qué trabajo" la pauta es solo Meta Ads (se sacó Google Ads). El menú cambia a escritorio en 900px, igual en CSS y JS.
@@ -80,22 +79,21 @@ Información acumulada sobre el sitio de Celina Colombo. Se actualiza cada vez q
 <body>
   <a class="skip-link" href="#contenido">Saltar al contenido</a>
 
-  <div class="aviso"><p>Estoy sumando marcas nuevas para 2027. <a href="contacto.html">Escribime y charlamos</a></p></div>
+  <div class="aviso"><p>Estoy sumando marcas nuevas para 2027. <a href="#contacto">Escribime y charlamos</a></p></div>
 
   <header class="encabezado">
     <div class="contenedor encabezado__fila">
-      <a class="marca" href="index.html">Celina Colombo</a>
+      <a class="marca" href="#inicio">Celina Colombo</a>
       <nav aria-label="Principal">
         <button class="menu__boton" type="button" aria-expanded="false" aria-controls="menu-lista">
           <span class="menu__icono" aria-hidden="true"></span>
           Menú
         </button>
         <ul class="menu__lista" id="menu-lista">
-          <li><a class="menu__enlace" href="index.html" aria-current="page">Inicio</a></li>
-          <li><a class="menu__enlace" href="sobre-mi.html">Sobre mí</a></li>
-          <li><a class="menu__enlace" href="servicios.html">Servicios</a></li>
-          <li><a class="menu__enlace" href="casos.html">Casos</a></li>
-          <li><a class="menu__enlace menu__enlace--cta" href="contacto.html">Contacto</a></li>
+          <li><a class="menu__enlace" href="#casos">Casos</a></li>
+          <li><a class="menu__enlace" href="#servicios">Qué hago</a></li>
+          <li><a class="menu__enlace" href="#sobre-mi">Sobre mí</a></li>
+          <li><a class="menu__enlace menu__enlace--cta" href="#contacto">Contacto</a></li>
         </ul>
       </nav>
     </div>
@@ -103,7 +101,7 @@ Información acumulada sobre el sitio de Celina Colombo. Se actualiza cada vez q
 
   <main id="contenido">
     <!-- Hero -->
-    <section class="hero cuadriculado">
+    <section class="hero cuadriculado" id="inicio">
       <div class="contenedor">
         <span class="etiqueta hero__sticker hero__sticker--1" aria-hidden="true">Enfoque<br>sociológico</span>
         <span class="etiqueta etiqueta--lima hero__sticker hero__sticker--2" aria-hidden="true">Desde Tandil</span>
@@ -114,7 +112,7 @@ Información acumulada sobre el sitio de Celina Colombo. Se actualiza cada vez q
         </h1>
         <p class="bajada">Soy Celina. No vendo packs de contenido: diseño sistemas de comunicación a medida uniendo el análisis sociológico con la estética cinematográfica, para que tu marca deje de postear por postear y empiece a posicionarse.</p>
         <div class="acciones">
-          <a class="boton" href="contacto.html">Escribime</a>
+          <a class="boton" href="#contacto">Escribime</a>
         </div>
       </div>
     </section>
@@ -130,8 +128,107 @@ Información acumulada sobre el sitio de Celina Colombo. Se actualiza cada vez q
       </div>
     </div>
 
-    <!-- Servicios -->
-    <section class="seccion" aria-labelledby="t-servicios">
+    <!-- Casos -->
+    <section class="seccion cuadriculado" id="casos" aria-labelledby="t-casos">
+      <div class="contenedor">
+        <div class="cabecera-seccion">
+          <p class="sobretitulo">Casos reales</p>
+          <h2 id="t-casos">Marcas con las que trabajé</h2>
+          <p class="bajada">Tres marcas reales: qué necesitaban, cómo lo encaramos y qué resultados dejó el trabajo.</p>
+        </div>
+        <ul class="casos-logos">
+          <li><a href="#caso-matafuegos"><img src="img/logo-matafuegos.png" alt="Matafuegos Tandil"></a></li>
+          <li><a href="#caso-47street"><img src="img/logo-47street.png" alt="47 Street Tandil"></a></li>
+          <li><a href="#caso-fotoya"><img src="img/logo-fotoya.png" alt="Foto Ya Verano"></a></li>
+        </ul>
+
+        <div class="casos-lista">
+            <article class="caso" id="caso-matafuegos" aria-labelledby="t-caso1">
+              <figure class="fotograma">
+                <div class="fotograma__cuadro">
+                  <video src="img/reel-matafuegos.mp4" autoplay muted loop playsinline preload="metadata" aria-label="Fragmento de un Reel para Matafuegos Tandil"></video>
+                  <img class="caso__logo" src="img/logo-matafuegos.png" alt="Logo de Matafuegos Tandil">
+                </div>
+              </figure>
+              <div>
+                <p class="caso__etiquetas"><span class="etiqueta">Caso 01</span><span class="etiqueta">Industria y Seguridad B2B</span><span class="etiqueta etiqueta--lima">Proyecto en curso</span></p>
+                <h3 class="caso__titulo" id="t-caso1">Matafuegos Tandil</h3>
+              </div>
+              <div class="caso__detalle">
+                <div>
+                  <h4>El desafío</h4>
+                  <p>Profesionalizar la presencia digital de una PyME familiar con 10 años en Tandil y diferenciar su certificación oficial (Sello IRAM, Norma 3517-II) de la competencia informal.</p>
+                </div>
+                <div>
+                  <h4>Estrategia y ejecución</h4>
+                  <p>Posicionamiento por autoridad técnica: taller propio y capacidad para licitaciones de gran escala. Campañas de Meta Ads enfocadas en consultas B2B, sin saturar.</p>
+                </div>
+                <div>
+                  <h4>Impacto y entregables</h4>
+                  <p><strong>97% del público objetivo local</strong> alcanzado (más de 22.200 personas), piezas institucionales y estructura de publicidad en Meta Ads.</p>
+                </div>
+              </div>
+            </article>
+
+            <article class="caso" id="caso-47street" aria-labelledby="t-caso2">
+              <figure class="fotograma">
+                <div class="fotograma__cuadro">
+                  <video src="img/reel-47street.mp4" autoplay muted loop playsinline preload="metadata" aria-label="Fragmento de un Reel para 47 Street Tandil"></video>
+                  <img class="caso__logo" src="img/logo-47street.png" alt="Logo de 47 Street Tandil">
+                </div>
+              </figure>
+              <div>
+                <p class="caso__etiquetas"><span class="etiqueta">Caso 02</span><span class="etiqueta">Retail y Moda Juvenil</span></p>
+                <h3 class="caso__titulo" id="t-caso2">47 Street Tandil</h3>
+              </div>
+              <div class="caso__detalle">
+                <div>
+                  <h4>El desafío</h4>
+                  <p>Mantener vigente una marca nacional de indumentaria juvenil, adaptada al público de Tandil.</p>
+                </div>
+                <div>
+                  <h4>Estrategia y ejecución</h4>
+                  <p>Lanzamientos de temporada, observación del consumo juvenil en el local y Reels para adolescentes, sin perder la coherencia de marca.</p>
+                </div>
+                <div>
+                  <h4>Impacto y entregables</h4>
+                  <p>Producción audiovisual en el local, cobertura de cada colección y comunicación orgánica con identidad local.</p>
+                </div>
+              </div>
+            </article>
+
+            <article class="caso" id="caso-fotoya" aria-labelledby="t-caso3">
+              <figure class="fotograma">
+                <div class="fotograma__cuadro">
+                  <video src="img/reel-fotoya.mp4" autoplay muted loop playsinline preload="metadata" aria-label="Fragmento de un Reel para Foto Ya Verano"></video>
+                  <img class="caso__logo" src="img/logo-fotoya.png" alt="Logo de Foto Ya Verano">
+                </div>
+              </figure>
+              <div>
+                <p class="caso__etiquetas"><span class="etiqueta">Caso 03</span><span class="etiqueta">Lanzamiento de Marca y Turismo</span><span class="etiqueta etiqueta--lima">Temporada Nov. 2025 – Ene. 2026</span></p>
+                <h3 class="caso__titulo" id="t-caso3">Foto Ya Verano <span class="caso__lugar">(Mar del Plata)</span></h3>
+              </div>
+              <div class="caso__detalle">
+                <div>
+                  <h4>El desafío</h4>
+                  <p>Lanzar desde cero un servicio de fotografía turística en Mar del Plata y conseguir reservas durante la temporada.</p>
+                </div>
+                <div>
+                  <h4>Estrategia y ejecución</h4>
+                  <p>Identidad visual para generar confianza, Reels del detrás de escena y Meta Ads para turistas y residentes.</p>
+                </div>
+                <div>
+                  <h4>Impacto y entregables</h4>
+                  <p><strong>Más de 39.000 visualizaciones y 34.500 cuentas</strong> en el primer mes. Branding completo, piezas audiovisuales y publicidad en Meta Ads.</p>
+                </div>
+              </div>
+            </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Qué hago -->
+    <section class="seccion seccion--borde" id="servicios" aria-labelledby="t-servicios">
       <div class="contenedor">
         <div class="cabecera-seccion cabecera-seccion--centro">
           <p class="sobretitulo">Qué hago por tu marca</p>
@@ -142,22 +239,19 @@ Información acumulada sobre el sitio de Celina Colombo. Se actualiza cada vez q
           <article class="tarjeta tarjeta--lima">
             <div class="tarjeta__cuerpo">
               <h3>Diagnóstico y estrategia</h3>
-              <p>Antes de filmar o armar las campañas de Meta Ads, entiendo tu negocio desde adentro: entrevista, observación y análisis de tu público. De ahí sale qué contar, cómo y a quién.</p>
-              <a class="boton" href="servicios.html#t-estrategia">Ver más</a>
+              <p>Entrevista en profundidad, tiempo en tu espacio y análisis de tus redes, tu competencia y tu público. Te llevás una estrategia escrita: qué contar, con qué tono y en qué orden.</p>
             </div>
           </article>
           <article class="tarjeta tarjeta--salvia">
             <div class="tarjeta__cuerpo">
               <h3>Creación de contenido audiovisual</h3>
-              <p>Mostrá el detrás de escena real de tu marca con piezas filmadas a medida para generar cercanía y diferenciarte en segundos.</p>
-              <a class="boton" href="servicios.html#t-contenido">Ver más</a>
+              <p>Reels, Stories y posteos con mirada documental: filmo el oficio, el equipo y tu espacio. Grabo y edito yo, y no hace falta que salgas en cámara.</p>
             </div>
           </article>
           <article class="tarjeta tarjeta--bosque">
             <div class="tarjeta__cuerpo">
               <h3>Publicidad en Meta Ads</h3>
-              <p>Hacemos que tu contenido llegue a personas con intención real de compra en Tandil y la zona, midiendo cada peso invertido.</p>
-              <a class="boton" href="servicios.html#t-ads">Ver más</a>
+              <p>Campañas en Facebook e Instagram con el objetivo justo, optimización continua y un reporte mensual claro: cuánto invertiste, cuántas consultas generaste y cuánto costó cada una.</p>
             </div>
           </article>
         </div>
@@ -165,661 +259,119 @@ Información acumulada sobre el sitio de Celina Colombo. Se actualiza cada vez q
     </section>
 
     <!-- Sobre mí -->
-    <section class="seccion seccion--borde seccion--superficie" aria-labelledby="t-sobre">
-      <div class="contenedor franja-sobre">
+    <section class="seccion seccion--borde seccion--superficie" id="sobre-mi" aria-labelledby="t-sobre">
+      <div class="contenedor dos-columnas sobre-mi">
         <figure class="fotograma">
           <div class="fotograma__cuadro">
-            <img src="img/caso-fotoya.jpg" alt="Celina Colombo trabajando con su cámara en la playa" width="1304" height="869" style="object-position: 38% 35%;">
+            <img src="img/caso-fotoya.jpg" alt="Celina Colombo trabajando con su cámara en la playa" width="1304" height="869" loading="lazy" style="object-position: 40% 50%;">
           </div>
         </figure>
         <div>
           <p class="sobretitulo">Sobre mí</p>
-          <h2 id="t-sobre">Miro las redes como socióloga y las filmo como realizadora</h2>
-          <div class="acciones">
-            <a class="boton" href="sobre-mi.html">Conocé más sobre mí</a>
-          </div>
-        </div>
-      </div>
-    </section>
-
-    <!-- CTA final -->
-    <section class="cta-final" aria-labelledby="t-cta">
-      <div class="contenedor">
-        <h2 id="t-cta">¿Tenés ganas de mostrar lo que hacés y que tu negocio crezca?</h2>
-        <p>Contame sobre tu marca y lo que estás buscando. Te respondo con una propuesta concreta, sin compromiso.</p>
-        <div class="acciones">
-          <a class="boton boton--primario" href="contacto.html">Escribime</a>
-        </div>
-      </div>
-    </section>
-  </main>
-
-  <footer class="pie">
-    <div class="contenedor">
-      <div class="pie__grilla">
-        <div>
-          <a class="marca" href="index.html">Celina Colombo</a>
-          <p>Estrategia digital, contenido audiovisual y Meta Ads para marcas de Tandil y la región.</p>
-        </div>
-        <nav aria-label="Pie de página">
-          <h2>Páginas</h2>
-          <ul>
-            <li><a href="index.html">Inicio</a></li>
-            <li><a href="sobre-mi.html">Sobre mí</a></li>
-            <li><a href="servicios.html">Servicios</a></li>
-            <li><a href="casos.html">Casos</a></li>
-            <li><a href="contacto.html">Contacto</a></li>
-          </ul>
-        </nav>
-        <div>
-          <h2>Contacto</h2>
-          <ul>
-            <li><a href="https://wa.me/5492494523694" target="_blank" rel="noopener">WhatsApp 249 452-3694</a></li>
-            <li><a href="mailto:celina.colombo15@gmail.com">celina.colombo15@gmail.com</a></li>
-          </ul>
-        </div>
-      </div>
-      <div class="pie__legal">
-        <p>© <span id="anio">2026</span> Celina Colombo, Tandil, Buenos Aires</p>
-      </div>
-    </div>
-  </footer>
-
-  <script src="js/main.js" defer></script>
-</body>
-</html>
-
-```
-
-
-## sobre-mi.html
-
-```html
-<!doctype html>
-<html lang="es-AR">
-<head>
-  <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Sobre mí | Celina Colombo</title>
-  <meta name="description" content="Quién es Celina Colombo: estratega de contenido, realizadora audiovisual y especialista en Meta Ads con formación en Sociología, en Tandil.">
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=DM+Serif+Display&family=Poppins:wght@400;500;600;700&family=Space+Mono:wght@400;700&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="css/styles.css">
-</head>
-<body>
-  <a class="skip-link" href="#contenido">Saltar al contenido</a>
-
-  <div class="aviso"><p>Estoy sumando marcas nuevas para 2027. <a href="contacto.html">Escribime y charlamos</a></p></div>
-
-  <header class="encabezado">
-    <div class="contenedor encabezado__fila">
-      <a class="marca" href="index.html">Celina Colombo</a>
-      <nav aria-label="Principal">
-        <button class="menu__boton" type="button" aria-expanded="false" aria-controls="menu-lista">
-          <span class="menu__icono" aria-hidden="true"></span>
-          Menú
-        </button>
-        <ul class="menu__lista" id="menu-lista">
-          <li><a class="menu__enlace" href="index.html">Inicio</a></li>
-          <li><a class="menu__enlace" href="sobre-mi.html" aria-current="page">Sobre mí</a></li>
-          <li><a class="menu__enlace" href="servicios.html">Servicios</a></li>
-          <li><a class="menu__enlace" href="casos.html">Casos</a></li>
-          <li><a class="menu__enlace menu__enlace--cta" href="contacto.html">Contacto</a></li>
-        </ul>
-      </nav>
-    </div>
-  </header>
-
-  <main id="contenido" class="cuadriculado">
-    <section class="cabecera-pagina">
-      <div class="contenedor">
-        <h1>Hago marketing para marcas que tienen una historia que contar</h1>
-        <p class="bajada">Y primero los ayudo a ordenar esa historia</p>
-      </div>
-    </section>
-
-    <section class="seccion seccion--borde" aria-labelledby="t-historia">
-      <div class="contenedor dos-columnas">
-        <figure class="fotograma">
-          <div class="fotograma__cuadro" style="aspect-ratio: 4 / 5;">
-            <!-- Reemplazar por: <img src="img/celina.jpg" alt="Celina Colombo con su cámara" width="800" height="1000"> -->
-            <span class="fotograma__marcador">[TU FOTO] Retrato tuyo, vertical, con luz natural</span>
-          </div>
-        </figure>
-        <div>
-          <h2 id="t-historia">De la sociología a la cámara</h2>
+          <h2 id="t-sobre">De la sociología a la cámara</h2>
           <p>Me formé en Sociología en la Universidad Nacional de Mar del Plata. Cinco años aprendiendo a observar cómo se comporta la gente, qué consume y por qué. Hoy aplico esa mirada para entender a quién le habla cada marca antes de decidir qué publicar.</p>
           <p>Complementé esa base con la carrera de Marketing Digital y Publicidad en CoderHouse y experiencia en producción fotográfica y gráfica, donde aprendí a cuidar la estética hasta el último detalle.</p>
           <div class="frase-tachada">
             <p>Hoy me enfoco en crear estrategias únicas, porque creo que cada negocio lo es.</p>
             <s class="frase-tachada__nota">fórmulas definitivas</s>
           </div>
-        </div>
-      </div>
-    </section>
 
-    <section class="seccion seccion--borde seccion--superficie" aria-labelledby="t-herramientas">
-      <div class="contenedor dos-columnas">
-        <h2 id="t-herramientas">Con qué trabajo</h2>
-        <ul class="datos">
-          <li><strong>Publicidad digital</strong><span>Meta Ads (Facebook e Instagram)</span></li>
-          <li><strong>Grabación</strong><span>Sony ZV-E10, iPhone 15, estabilizador y micrófonos inalámbricos</span></li>
-          <li><strong>Edición</strong><span>Premiere Pro, CapCut, Lightroom, Photoshop y Canva</span></li>
-          <li><strong>Organización</strong><span>Notion, Google Drive y planillas de seguimiento compartidas con vos</span></li>
-          <li><strong>Rubros</strong><span>Indumentaria, marca personal, cuidado personal, gastronomía.</span></li>
-        </ul>
-      </div>
-    </section>
-
-  </main>
-
-  <footer class="pie">
-    <div class="contenedor">
-      <div class="pie__grilla">
-        <div>
-          <a class="marca" href="index.html">Celina Colombo</a>
-          <p>Estrategia digital, contenido audiovisual y Meta Ads para marcas de Tandil y la región.</p>
-        </div>
-        <nav aria-label="Pie de página">
-          <h2>Páginas</h2>
-          <ul>
-            <li><a href="index.html">Inicio</a></li>
-            <li><a href="sobre-mi.html">Sobre mí</a></li>
-            <li><a href="servicios.html">Servicios</a></li>
-            <li><a href="casos.html">Casos</a></li>
-            <li><a href="contacto.html">Contacto</a></li>
-          </ul>
-        </nav>
-        <div>
-          <h2>Contacto</h2>
-          <ul>
-            <li><a href="https://wa.me/5492494523694" target="_blank" rel="noopener">WhatsApp 249 452-3694</a></li>
-            <li><a href="mailto:celina.colombo15@gmail.com">celina.colombo15@gmail.com</a></li>
+          <h3 class="sobre-mi__subtitulo">Con qué trabajo</h3>
+          <ul class="datos">
+            <li><strong>Publicidad digital</strong><span>Meta Ads (Facebook e Instagram)</span></li>
+            <li><strong>Grabación</strong><span>Sony ZV-E10, iPhone 15, estabilizador y micrófonos inalámbricos</span></li>
+            <li><strong>Edición</strong><span>Premiere Pro, CapCut, Lightroom, Photoshop y Canva</span></li>
+            <li><strong>Organización</strong><span>Notion, Google Drive y planillas de seguimiento compartidas con vos</span></li>
+            <li><strong>Rubros</strong><span>Indumentaria, marca personal, cuidado personal, gastronomía.</span></li>
           </ul>
         </div>
       </div>
-      <div class="pie__legal">
-        <p>© <span id="anio">2026</span> Celina Colombo, Tandil, Buenos Aires</p>
-      </div>
-    </div>
-  </footer>
-
-  <script src="js/main.js" defer></script>
-</body>
-</html>
-
-```
-
-
-## servicios.html
-
-```html
-<!doctype html>
-<html lang="es-AR">
-<head>
-  <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Servicios | Celina Colombo</title>
-  <meta name="description" content="Diagnóstico y estrategia, contenido audiovisual con mirada documental y campañas en Meta Ads con reporte mensual.">
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=DM+Serif+Display&family=Poppins:wght@400;500;600;700&family=Space+Mono:wght@400;700&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="css/styles.css">
-</head>
-<body>
-  <a class="skip-link" href="#contenido">Saltar al contenido</a>
-
-  <div class="aviso"><p>Estoy sumando marcas nuevas para 2027. <a href="contacto.html">Escribime y charlamos</a></p></div>
-
-  <header class="encabezado">
-    <div class="contenedor encabezado__fila">
-      <a class="marca" href="index.html">Celina Colombo</a>
-      <nav aria-label="Principal">
-        <button class="menu__boton" type="button" aria-expanded="false" aria-controls="menu-lista">
-          <span class="menu__icono" aria-hidden="true"></span>
-          Menú
-        </button>
-        <ul class="menu__lista" id="menu-lista">
-          <li><a class="menu__enlace" href="index.html">Inicio</a></li>
-          <li><a class="menu__enlace" href="sobre-mi.html">Sobre mí</a></li>
-          <li><a class="menu__enlace" href="servicios.html" aria-current="page">Servicios</a></li>
-          <li><a class="menu__enlace" href="casos.html">Casos</a></li>
-          <li><a class="menu__enlace menu__enlace--cta" href="contacto.html">Contacto</a></li>
-        </ul>
-      </nav>
-    </div>
-  </header>
-
-  <main id="contenido" class="cuadriculado">
-    <section class="cabecera-pagina">
-      <div class="contenedor">
-        <h1>Servicios</h1>
-        <p class="bajada">Diagnóstico, producción y publicidad digital. Podés contratar un servicio puntual o combinarlos en un sistema completo donde el contenido alimenta los anuncios y los datos guían cada decisión.</p>
-      </div>
     </section>
 
-    <section class="seccion seccion--borde">
-      <div class="contenedor">
-
-        <article class="servicio" aria-labelledby="t-estrategia">
-          <div>
-            <h2 id="t-estrategia">Diagnóstico y estrategia</h2>
-            <p>Para saber qué contar antes de salir a publicar.</p>
-          </div>
-          <div>
-            <p>Entrevista en profundidad, tiempo en tu espacio y análisis de tus redes, tu competencia y tu público. De ahí sale una estrategia escrita: qué contar, con qué tono y en qué orden:</p>
-            <ol class="embudo">
-              <li>
-                <div>
-                  <h3>Atracción</h3>
-                  <p>Que te conozca gente nueva.</p>
-                </div>
-              </li>
-              <li>
-                <div>
-                  <h3>Consideración</h3>
-                  <p>Que confíen en vos: cómo trabajás y quién es tu equipo.</p>
-                </div>
-              </li>
-              <li>
-                <div>
-                  <h3>Conversión</h3>
-                  <p>Que te escriban o te compren.</p>
-                </div>
-              </li>
-            </ol>
-          </div>
-        </article>
-
-        <article class="servicio" aria-labelledby="t-contenido">
-          <div>
-            <h2 id="t-contenido">Creación de contenido audiovisual</h2>
-            <p>Para que logres transmitir lo que querés.</p>
-          </div>
-          <div>
-            <figure class="fotograma">
-              <div class="fotograma__cuadro">
-                <video src="img/video-contenido.mp4" autoplay muted loop playsinline preload="metadata" aria-label="Fragmentos de videos producidos por Celina: Larroude Automotores y un show en vivo en la Fiesta del Queso"></video>
-              </div>
-            </figure>
-            <ul class="servicio__lista">
-              <li><strong>Mirada documental:</strong> filmo el oficio, el equipo y el espacio para contar una historia, no solo un producto.</li>
-              <li><strong>Reels, Stories y posteos</strong> pensados desde los primeros 3 segundos y con una línea visual coherente con tu marca.</li>
-              <li><strong>Grabo y edito yo</strong>, y no hace falta que salgas en cámara: la historia también la cuentan tu producto y tu espacio.</li>
-            </ul>
-          </div>
-        </article>
-
-        <article class="servicio" aria-labelledby="t-ads">
-          <div>
-            <h2 id="t-ads">Publicidad en Meta Ads</h2>
-            <p>Para transformar alcance en consultas calificadas, no solo en likes.</p>
-          </div>
-          <div>
-            <ul class="servicio__lista">
-              <li><strong>Campañas</strong> en Facebook e Instagram con el objetivo justo: mensajes, visitas, ventas o reconocimiento.</li>
-              <li><strong>Optimización continua</strong> de públicos, anuncios y presupuesto.</li>
-              <li><strong>Reporte mensual</strong> explicado de forma que lo entiendas: cuánto invertiste, a cuántos llegaste, cuántas consultas generaste y cuánto costó cada una.</li>
-            </ul>
-          </div>
-        </article>
-
-      </div>
-    </section>
-
-  </main>
-
-  <footer class="pie">
-    <div class="contenedor">
-      <div class="pie__grilla">
-        <div>
-          <a class="marca" href="index.html">Celina Colombo</a>
-          <p>Estrategia digital, contenido audiovisual y Meta Ads para marcas de Tandil y la región.</p>
-        </div>
-        <nav aria-label="Pie de página">
-          <h2>Páginas</h2>
-          <ul>
-            <li><a href="index.html">Inicio</a></li>
-            <li><a href="sobre-mi.html">Sobre mí</a></li>
-            <li><a href="servicios.html">Servicios</a></li>
-            <li><a href="casos.html">Casos</a></li>
-            <li><a href="contacto.html">Contacto</a></li>
-          </ul>
-        </nav>
-        <div>
-          <h2>Contacto</h2>
-          <ul>
-            <li><a href="https://wa.me/5492494523694" target="_blank" rel="noopener">WhatsApp 249 452-3694</a></li>
-            <li><a href="mailto:celina.colombo15@gmail.com">celina.colombo15@gmail.com</a></li>
-          </ul>
-        </div>
-      </div>
-      <div class="pie__legal">
-        <p>© <span id="anio">2026</span> Celina Colombo, Tandil, Buenos Aires</p>
-      </div>
-    </div>
-  </footer>
-
-  <script src="js/main.js" defer></script>
-</body>
-</html>
-
-```
-
-
-## casos.html
-
-```html
-<!doctype html>
-<html lang="es-AR">
-<head>
-  <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Casos | Celina Colombo</title>
-  <meta name="description" content="Casos reales de Celina Colombo: Matafuegos Tandil, 47 Street Tandil y Foto Ya Verano. Desafío, estrategia y resultados.">
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=DM+Serif+Display&family=Poppins:wght@400;500;600;700&family=Space+Mono:wght@400;700&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="css/styles.css">
-</head>
-<body>
-  <a class="skip-link" href="#contenido">Saltar al contenido</a>
-
-  <div class="aviso"><p>Estoy sumando marcas nuevas para 2027. <a href="contacto.html">Escribime y charlamos</a></p></div>
-
-  <header class="encabezado">
-    <div class="contenedor encabezado__fila">
-      <a class="marca" href="index.html">Celina Colombo</a>
-      <nav aria-label="Principal">
-        <button class="menu__boton" type="button" aria-expanded="false" aria-controls="menu-lista">
-          <span class="menu__icono" aria-hidden="true"></span>
-          Menú
-        </button>
-        <ul class="menu__lista" id="menu-lista">
-          <li><a class="menu__enlace" href="index.html">Inicio</a></li>
-          <li><a class="menu__enlace" href="sobre-mi.html">Sobre mí</a></li>
-          <li><a class="menu__enlace" href="servicios.html">Servicios</a></li>
-          <li><a class="menu__enlace" href="casos.html" aria-current="page">Casos</a></li>
-          <li><a class="menu__enlace menu__enlace--cta" href="contacto.html">Contacto</a></li>
-        </ul>
-      </nav>
-    </div>
-  </header>
-
-  <main id="contenido" class="cuadriculado">
-    <section class="cabecera-pagina">
-      <div class="contenedor">
-        <h1>Casos</h1>
-        <p class="bajada">Tres marcas reales: qué necesitaban, cómo lo encaramos y qué resultados dejó el trabajo.</p>
-      </div>
-    </section>
-
-    <!-- Marcas con las que trabajé -->
-    <section class="seccion seccion--borde" aria-labelledby="t-casos">
+    <!-- Contacto -->
+    <section class="seccion seccion--borde cuadriculado" id="contacto" aria-labelledby="t-contacto">
       <div class="contenedor">
         <div class="cabecera-seccion">
-          <p class="sobretitulo">Casos reales</p>
-          <h2 id="t-casos">Marcas con las que trabajé</h2>
+          <p class="sobretitulo">Contacto</p>
+          <h2 id="t-contacto">Contame de tu marca</h2>
+          <p class="bajada">Completá el formulario o escribime directo. Respondo de lunes a viernes, en general dentro del día.</p>
         </div>
-        <ul class="casos-logos">
-          <li><a href="#caso-matafuegos"><img src="img/logo-matafuegos.png" alt="Matafuegos Tandil"></a></li>
-          <li><a href="#caso-47street"><img src="img/logo-47street.png" alt="47 Street Tandil"></a></li>
-          <li><a href="#caso-fotoya"><img src="img/logo-fotoya.png" alt="Foto Ya Verano"></a></li>
-        </ul>
-      </div>
-    </section>
+        <div class="contacto-grilla">
 
-    <section class="seccion seccion--borde">
-      <div class="contenedor">
+          <form class="formulario" id="form-contacto" novalidate>
+            <p class="ayuda">Los campos sin la aclaración «opcional» son obligatorios.</p>
+  
+            <div class="campo">
+              <label for="nombre">Tu nombre</label>
+              <input id="nombre" name="nombre" type="text" autocomplete="name" required aria-describedby="nombre-error">
+              <p class="campo__error" id="nombre-error" aria-live="polite"></p>
+            </div>
+  
+            <div class="campo">
+              <label for="marca">Marca o cuenta de Instagram</label>
+              <input id="marca" name="marca" type="text" autocomplete="organization" placeholder="@tumarca" required aria-describedby="marca-ayuda marca-error">
+              <p class="ayuda" id="marca-ayuda">Así la miro antes de responderte.</p>
+              <p class="campo__error" id="marca-error" aria-live="polite"></p>
+            </div>
+  
+            <div class="campo">
+              <label for="rubro">Rubro o actividad <span class="opcional">(opcional)</span></label>
+              <input id="rubro" name="rubro" type="text" placeholder="Indumentaria, gastronomía, servicios profesionales, industria…">
+            </div>
+  
+            <fieldset class="campo campo--opciones">
+              <legend>¿Qué necesitás hoy? <span class="opcional">(opcional, podés elegir varios)</span></legend>
+              <div class="opciones">
+                <label class="opcion"><input type="checkbox" name="servicios" value="Diagnóstico y estrategia"><span>Diagnóstico y estrategia</span></label>
+                <label class="opcion"><input type="checkbox" name="servicios" value="Contenido audiovisual"><span>Contenido audiovisual</span></label>
+                <label class="opcion"><input type="checkbox" name="servicios" value="Publicidad en Meta Ads"><span>Publicidad en Meta Ads</span></label>
+              </div>
+            </fieldset>
+  
+            <div class="campo">
+              <label for="presupuesto">¿Tenés un presupuesto mensual estimado en mente? <span class="opcional">(opcional)</span></label>
+              <select id="presupuesto" name="presupuesto">
+                <option>Prefiero charlarlo primero</option>
+                <option>Solo producción puntual</option>
+                <option>Inversión inicial / marca chica</option>
+                <option>Plan integral mensual</option>
+              </select>
+            </div>
+  
+            <div class="campo">
+              <label for="mensaje">Contame sobre tu proyecto</label>
+              <textarea id="mensaje" name="mensaje" rows="6" required aria-describedby="mensaje-ayuda mensaje-error"></textarea>
+              <p class="ayuda" id="mensaje-ayuda">Qué hace tu marca, dónde está hoy en redes y qué te gustaría lograr.</p>
+              <p class="campo__error" id="mensaje-error" aria-live="polite"></p>
+            </div>
+  
+            <div>
+              <button class="boton boton--primario" type="submit">Enviar mensaje</button>
+            </div>
+            <p class="ayuda">Al enviar se abre WhatsApp con tu mensaje armado, listo para mandar.</p>
+            <p class="formulario__estado" id="form-estado" role="status" aria-live="polite"></p>
+          </form>
 
-        <article class="caso" id="caso-matafuegos" aria-labelledby="t-caso1">
-          <figure class="fotograma">
-            <div class="fotograma__cuadro">
-              <video src="img/reel-matafuegos.mp4" autoplay muted loop playsinline preload="metadata" aria-label="Fragmento de un Reel para Matafuegos Tandil"></video>
-              <img class="caso__logo" src="img/logo-matafuegos.png" alt="Logo de Matafuegos Tandil">
-            </div>
-          </figure>
-          <div>
-            <p class="caso__etiquetas"><span class="etiqueta">Caso 01</span><span class="etiqueta">Industria y Seguridad B2B</span><span class="etiqueta etiqueta--lima">Proyecto en curso</span></p>
-            <h2 id="t-caso1">Matafuegos Tandil</h2>
-          </div>
-          <div class="caso__detalle">
-            <div>
-              <h3>El desafío</h3>
-              <p>Profesionalizar la presencia digital de una PyME familiar con 10 años en Tandil y diferenciar su certificación oficial (Sello IRAM, Norma 3517-II) de la competencia informal.</p>
-            </div>
-            <div>
-              <h3>Estrategia y ejecución</h3>
-              <p>Posicionamiento por autoridad técnica: taller propio y capacidad para licitaciones de gran escala. Campañas de Meta Ads enfocadas en consultas B2B, sin saturar.</p>
-            </div>
-            <div>
-              <h3>Impacto y entregables</h3>
-              <p><strong>97% del público objetivo local</strong> alcanzado (más de 22.200 personas), piezas institucionales y estructura de publicidad en Meta Ads.</p>
-            </div>
-          </div>
-        </article>
+          <aside class="contacto-datos" aria-labelledby="t-datos">
+            <h3 id="t-datos">Datos de contacto</h3>
+            <dl>
+              <div>
+                <dt>Teléfono y WhatsApp</dt>
+                <dd><a href="tel:+5492494523694">249 452-3694</a></dd>
+              </div>
+              <div>
+                <dt>Email</dt>
+                <dd><a href="mailto:celina.colombo15@gmail.com">celina.colombo15@gmail.com</a></dd>
+              </div>
+              <div>
+                <dt>Ubicación</dt>
+                <dd>Tandil, Buenos Aires. Trabajo presencial en la zona y online con todo el país.</dd>
+              </div>
+            </dl>
+            <a class="boton boton--secundario" href="https://wa.me/5492494523694?text=Hola%20Celina%2C%20te%20escribo%20desde%20tu%20web" target="_blank" rel="noopener">Escribime por WhatsApp</a>
+          </aside>
 
-        <article class="caso" id="caso-47street" aria-labelledby="t-caso2">
-          <figure class="fotograma">
-            <div class="fotograma__cuadro">
-              <video src="img/reel-47street.mp4" autoplay muted loop playsinline preload="metadata" aria-label="Fragmento de un Reel para 47 Street Tandil"></video>
-              <img class="caso__logo" src="img/logo-47street.png" alt="Logo de 47 Street Tandil">
-            </div>
-          </figure>
-          <div>
-            <p class="caso__etiquetas"><span class="etiqueta">Caso 02</span><span class="etiqueta">Retail y Moda Juvenil</span></p>
-            <h2 id="t-caso2">47 Street Tandil</h2>
-          </div>
-          <div class="caso__detalle">
-            <div>
-              <h3>El desafío</h3>
-              <p>Mantener vigente una marca nacional de indumentaria juvenil, adaptada al público de Tandil.</p>
-            </div>
-            <div>
-              <h3>Estrategia y ejecución</h3>
-              <p>Lanzamientos de temporada, observación del consumo juvenil en el local y Reels para adolescentes, sin perder la coherencia de marca.</p>
-            </div>
-            <div>
-              <h3>Impacto y entregables</h3>
-              <p>Producción audiovisual en el local, cobertura de cada colección y comunicación orgánica con identidad local.</p>
-            </div>
-          </div>
-        </article>
-
-        <article class="caso" id="caso-fotoya" aria-labelledby="t-caso3">
-          <figure class="fotograma">
-            <div class="fotograma__cuadro">
-              <video src="img/reel-fotoya.mp4" autoplay muted loop playsinline preload="metadata" aria-label="Fragmento de un Reel para Foto Ya Verano"></video>
-              <img class="caso__logo" src="img/logo-fotoya.png" alt="Logo de Foto Ya Verano">
-            </div>
-          </figure>
-          <div>
-            <p class="caso__etiquetas"><span class="etiqueta">Caso 03</span><span class="etiqueta">Lanzamiento de Marca y Turismo</span><span class="etiqueta etiqueta--lima">Temporada Nov. 2025 – Ene. 2026</span></p>
-            <h2 id="t-caso3">Foto Ya Verano <span class="caso__lugar">(Mar del Plata)</span></h2>
-          </div>
-          <div class="caso__detalle">
-            <div>
-              <h3>El desafío</h3>
-              <p>Lanzar desde cero un servicio de fotografía turística en Mar del Plata y conseguir reservas durante la temporada.</p>
-            </div>
-            <div>
-              <h3>Estrategia y ejecución</h3>
-              <p>Identidad visual para generar confianza, Reels del detrás de escena y Meta Ads para turistas y residentes.</p>
-            </div>
-            <div>
-              <h3>Impacto y entregables</h3>
-              <p><strong>Más de 39.000 visualizaciones y 34.500 cuentas</strong> en el primer mes. Branding completo, piezas audiovisuales y publicidad en Meta Ads.</p>
-            </div>
-          </div>
-        </article>
-
-      </div>
-    </section>
-
-  </main>
-
-  <footer class="pie">
-    <div class="contenedor">
-      <div class="pie__grilla">
-        <div>
-          <a class="marca" href="index.html">Celina Colombo</a>
-          <p>Estrategia digital, contenido audiovisual y Meta Ads para marcas de Tandil y la región.</p>
         </div>
-        <nav aria-label="Pie de página">
-          <h2>Páginas</h2>
-          <ul>
-            <li><a href="index.html">Inicio</a></li>
-            <li><a href="sobre-mi.html">Sobre mí</a></li>
-            <li><a href="servicios.html">Servicios</a></li>
-            <li><a href="casos.html">Casos</a></li>
-            <li><a href="contacto.html">Contacto</a></li>
-          </ul>
-        </nav>
-        <div>
-          <h2>Contacto</h2>
-          <ul>
-            <li><a href="https://wa.me/5492494523694" target="_blank" rel="noopener">WhatsApp 249 452-3694</a></li>
-            <li><a href="mailto:celina.colombo15@gmail.com">celina.colombo15@gmail.com</a></li>
-          </ul>
-        </div>
-      </div>
-      <div class="pie__legal">
-        <p>© <span id="anio">2026</span> Celina Colombo, Tandil, Buenos Aires</p>
-      </div>
-    </div>
-  </footer>
-
-  <script src="js/main.js" defer></script>
-</body>
-</html>
-
-```
-
-
-## contacto.html
-
-```html
-<!doctype html>
-<html lang="es-AR">
-<head>
-  <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Contacto | Celina Colombo</title>
-  <meta name="description" content="Escribile a Celina Colombo: WhatsApp 249 452-3694 o celina.colombo15@gmail.com. Tandil, Buenos Aires.">
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=DM+Serif+Display&family=Poppins:wght@400;500;600;700&family=Space+Mono:wght@400;700&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="css/styles.css">
-</head>
-<body>
-  <a class="skip-link" href="#contenido">Saltar al contenido</a>
-
-  <div class="aviso"><p>Estoy sumando marcas nuevas para 2027. <a href="contacto.html">Escribime y charlamos</a></p></div>
-
-  <header class="encabezado">
-    <div class="contenedor encabezado__fila">
-      <a class="marca" href="index.html">Celina Colombo</a>
-      <nav aria-label="Principal">
-        <button class="menu__boton" type="button" aria-expanded="false" aria-controls="menu-lista">
-          <span class="menu__icono" aria-hidden="true"></span>
-          Menú
-        </button>
-        <ul class="menu__lista" id="menu-lista">
-          <li><a class="menu__enlace" href="index.html">Inicio</a></li>
-          <li><a class="menu__enlace" href="sobre-mi.html">Sobre mí</a></li>
-          <li><a class="menu__enlace" href="servicios.html">Servicios</a></li>
-          <li><a class="menu__enlace" href="casos.html">Casos</a></li>
-          <li><a class="menu__enlace menu__enlace--cta" href="contacto.html" aria-current="page">Contacto</a></li>
-        </ul>
-      </nav>
-    </div>
-  </header>
-
-  <main id="contenido" class="cuadriculado">
-    <section class="cabecera-pagina">
-      <div class="contenedor">
-        <h1>Contame de tu marca</h1>
-        <p class="bajada">Completá el formulario o escribime directo. Respondo de lunes a viernes, en general dentro del día.</p>
-      </div>
-    </section>
-
-    <section class="seccion seccion--borde">
-      <div class="contenedor contacto-grilla">
-
-        <form class="formulario" id="form-contacto" novalidate>
-          <p class="ayuda">Los campos sin la aclaración «opcional» son obligatorios.</p>
-
-          <div class="campo">
-            <label for="nombre">Tu nombre</label>
-            <input id="nombre" name="nombre" type="text" autocomplete="name" required aria-describedby="nombre-error">
-            <p class="campo__error" id="nombre-error" aria-live="polite"></p>
-          </div>
-
-          <div class="campo">
-            <label for="marca">Marca o cuenta de Instagram</label>
-            <input id="marca" name="marca" type="text" autocomplete="organization" placeholder="@tumarca" required aria-describedby="marca-ayuda marca-error">
-            <p class="ayuda" id="marca-ayuda">Así la miro antes de responderte.</p>
-            <p class="campo__error" id="marca-error" aria-live="polite"></p>
-          </div>
-
-          <div class="campo">
-            <label for="rubro">Rubro o actividad <span class="opcional">(opcional)</span></label>
-            <input id="rubro" name="rubro" type="text" placeholder="Indumentaria, gastronomía, servicios profesionales, industria…">
-          </div>
-
-          <fieldset class="campo campo--opciones">
-            <legend>¿Qué necesitás hoy? <span class="opcional">(opcional, podés elegir varios)</span></legend>
-            <div class="opciones">
-              <label class="opcion"><input type="checkbox" name="servicios" value="Diagnóstico y estrategia"><span>Diagnóstico y estrategia</span></label>
-              <label class="opcion"><input type="checkbox" name="servicios" value="Contenido audiovisual"><span>Contenido audiovisual</span></label>
-              <label class="opcion"><input type="checkbox" name="servicios" value="Publicidad en Meta Ads"><span>Publicidad en Meta Ads</span></label>
-            </div>
-          </fieldset>
-
-          <div class="campo">
-            <label for="presupuesto">¿Tenés un presupuesto mensual estimado en mente? <span class="opcional">(opcional)</span></label>
-            <select id="presupuesto" name="presupuesto">
-              <option>Prefiero charlarlo primero</option>
-              <option>Solo producción puntual</option>
-              <option>Inversión inicial / marca chica</option>
-              <option>Plan integral mensual</option>
-            </select>
-          </div>
-
-          <div class="campo">
-            <label for="mensaje">Contame sobre tu proyecto</label>
-            <textarea id="mensaje" name="mensaje" rows="6" required aria-describedby="mensaje-ayuda mensaje-error"></textarea>
-            <p class="ayuda" id="mensaje-ayuda">Qué hace tu marca, dónde está hoy en redes y qué te gustaría lograr.</p>
-            <p class="campo__error" id="mensaje-error" aria-live="polite"></p>
-          </div>
-
-          <div>
-            <button class="boton boton--primario" type="submit">Enviar mensaje</button>
-          </div>
-          <p class="ayuda">Al enviar se abre WhatsApp con tu mensaje armado, listo para mandar.</p>
-          <p class="formulario__estado" id="form-estado" role="status" aria-live="polite"></p>
-        </form>
-
-        <aside class="contacto-datos" aria-labelledby="t-datos">
-          <h2 id="t-datos">Datos de contacto</h2>
-          <dl>
-            <div>
-              <dt>Teléfono y WhatsApp</dt>
-              <dd><a href="tel:+5492494523694">249 452-3694</a></dd>
-            </div>
-            <div>
-              <dt>Email</dt>
-              <dd><a href="mailto:celina.colombo15@gmail.com">celina.colombo15@gmail.com</a></dd>
-            </div>
-            <div>
-              <dt>Ubicación</dt>
-              <dd>Tandil, Buenos Aires. Trabajo presencial en la zona y online con todo el país.</dd>
-            </div>
-          </dl>
-          <a class="boton boton--secundario" href="https://wa.me/5492494523694?text=Hola%20Celina%2C%20te%20escribo%20desde%20tu%20web" target="_blank" rel="noopener">Escribime por WhatsApp</a>
-        </aside>
-
       </div>
     </section>
   </main>
@@ -828,17 +380,16 @@ Información acumulada sobre el sitio de Celina Colombo. Se actualiza cada vez q
     <div class="contenedor">
       <div class="pie__grilla">
         <div>
-          <a class="marca" href="index.html">Celina Colombo</a>
+          <a class="marca" href="#inicio">Celina Colombo</a>
           <p>Estrategia digital, contenido audiovisual y Meta Ads para marcas de Tandil y la región.</p>
         </div>
-        <nav aria-label="Pie de página">
-          <h2>Páginas</h2>
+        <nav aria-label="Secciones">
+          <h2>Secciones</h2>
           <ul>
-            <li><a href="index.html">Inicio</a></li>
-            <li><a href="sobre-mi.html">Sobre mí</a></li>
-            <li><a href="servicios.html">Servicios</a></li>
-            <li><a href="casos.html">Casos</a></li>
-            <li><a href="contacto.html">Contacto</a></li>
+            <li><a href="#casos">Casos</a></li>
+            <li><a href="#servicios">Qué hago</a></li>
+            <li><a href="#sobre-mi">Sobre mí</a></li>
+            <li><a href="#contacto">Contacto</a></li>
           </ul>
         </nav>
         <div>
@@ -1333,6 +884,13 @@ a:hover { color: var(--bosque-hover); text-decoration-thickness: 2px; }
 @media (min-width: 900px) { .dos-columnas { grid-template-columns: 1fr 1fr; gap: var(--e-6); } }
 .dos-columnas .fotograma__cuadro { aspect-ratio: 4 / 5; }
 
+/* Landing de una sola página: secciones con ancla y bloque Sobre mí */
+section[id], .caso { scroll-margin-top: 6.5rem; }
+.sobre-mi { align-items: start; }
+.sobre-mi .fotograma__cuadro { aspect-ratio: 4 / 3; }
+@media (min-width: 900px) { .sobre-mi .fotograma { position: sticky; top: 7rem; } }
+.sobre-mi__subtitulo { font-size: var(--t-xl); margin: var(--e-5) 0 var(--e-2); }
+
 /* Franja corta "Sobre mí" en Inicio: foto chica + frase + botón */
 .franja-sobre { display: grid; gap: var(--e-3); align-items: center; }
 .franja-sobre .fotograma { max-width: 14rem; }
@@ -1413,11 +971,12 @@ a:hover { color: var(--bosque-hover); text-decoration-thickness: 2px; }
 .caso__rubro { margin-bottom: var(--e-1); }
 .caso__detalle { display: grid; gap: var(--e-3); }
 @media (min-width: 768px) { .caso__detalle { grid-template-columns: repeat(3, 1fr); } }
-.caso__detalle h3 { font-family: var(--f-mono); font-size: var(--t-xs); text-transform: uppercase; letter-spacing: 0.06em; margin-bottom: var(--e-1); }
+.caso__detalle h4 { font-family: var(--f-mono); font-size: var(--t-xs); text-transform: uppercase; letter-spacing: 0.06em; margin-bottom: var(--e-1); }
 .caso__detalle p { color: var(--texto-2); margin: 0; }
 
 .caso__etiquetas { display: flex; flex-wrap: wrap; gap: var(--e-1); margin-bottom: var(--e-2); }
-.caso h2 { font-size: var(--t-2xl); margin: 0; }
+.caso__titulo { font-size: var(--t-2xl); margin: 0; }
+.casos-lista { margin-top: var(--e-5); }
 .caso__lugar { font-family: var(--f-sans); font-size: 0.5em; color: var(--texto-2); letter-spacing: 0; white-space: nowrap; }
 /* Si la foto todavía no está cargada en img/, se oculta y queda el fondo cuadriculado */
 .fotograma__cuadro img.sin-foto,
@@ -1552,7 +1111,7 @@ a:hover { color: var(--bosque-hover); text-decoration-thickness: 2px; }
   border-radius: var(--radio);
   padding: var(--e-4) var(--e-3);
 }
-.contacto-datos h2 { font-size: var(--t-2xl); color: #fff; }
+.contacto-datos h2, .contacto-datos h3 { font-size: var(--t-2xl); color: #fff; }
 .contacto-datos dl { margin: 0 0 var(--e-3); display: grid; gap: var(--e-2); }
 .contacto-datos dt { font-family: var(--f-mono); font-size: var(--t-xs); text-transform: uppercase; letter-spacing: 0.06em; color: var(--lima); }
 .contacto-datos dd { margin: 0; font-size: var(--t-lg); overflow-wrap: anywhere; }
@@ -1630,6 +1189,11 @@ a:hover { color: var(--bosque-hover); text-decoration-thickness: 2px; }
       }
     });
 
+    // Al tocar una sección del menú en el celular, se cierra el menú.
+    lista.addEventListener("click", function (e) {
+      if (e.target.closest("a") && !escritorio.matches) cerrarMenu();
+    });
+
     escritorio.addEventListener("change", sincronizarMenu);
     sincronizarMenu();
   }
@@ -1654,7 +1218,7 @@ a:hover { color: var(--bosque-hover); text-decoration-thickness: 2px; }
     else video.addEventListener("error", ocultar);
   });
 
-  // El formulario de contacto (WhatsApp) está en un script dentro de contacto.html.
+  // El formulario de contacto (WhatsApp) está en un script al final de index.html.
 })();
 
 ```
