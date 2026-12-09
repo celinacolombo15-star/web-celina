@@ -448,8 +448,12 @@ section[id], .caso { scroll-margin-top: 6.5rem; }
   background: var(--bosque); color: #fff;
   font-family: var(--f-mono); font-weight: 700;
 }
-.embudo h3 { font-family: var(--f-sans); font-size: var(--t-lg); font-weight: 600; margin-bottom: 0.15rem; }
+.embudo h3, .embudo h4 { font-family: var(--f-sans); font-size: var(--t-lg); font-weight: 600; margin-bottom: 0.15rem; }
 .embudo p { margin: 0; color: var(--texto-2); }
+/* Pasos del servicio dentro de la caja lima */
+.pasos { width: 100%; max-width: 44rem; margin-top: var(--e-1); text-align: left; }
+.pasos li { align-items: start; border-color: var(--linea); }
+.pasos h4 { margin: 0.4rem 0 0.25rem; }
 
 /* ---------- Casos ---------- */
 .caso {

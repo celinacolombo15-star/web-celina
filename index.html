@@ -63,15 +63,17 @@
     <section class="seccion" id="servicios" aria-labelledby="t-servicios">
       <div class="contenedor">
         <div class="cabecera-seccion cabecera-seccion--centro">
-          <h2 id="t-servicios">Para negocios y marcas que quieren dejar de postear por postear y empezar a posicionarse.</h2>
-          <p class="bajada">Un sistema pensado para proyectos con identidad propia: ordenamos qué decir, lo filmamos sin poses forzadas y lo llevamos a quien te está buscando.</p>
+          <h2 id="t-servicios">Ordenamos qué decir, lo filmamos sin poses forzadas y lo llevamos a quien te está buscando.</h2>
+          <p class="bajada">Un sistema pensado para proyectos con identidad propia.</p>
         </div>
         <article class="tarjeta tarjeta--lima tarjeta--ancha">
           <div class="tarjeta__cuerpo">
             <h3>Contenido audiovisual y Meta Ads</h3>
-            <p>Entrevista en profundidad, tiempo en tu espacio y análisis de tus redes, tu competencia y tu público.</p>
-            <p>Piezas de contenido sin poses forzadas: filmo lo que hacen, el equipo y el espacio. Grabo y edito cuidando los detalles, y no hace falta que salgas en cámara.</p>
-            <p>Campañas en Facebook e Instagram con el objetivo justo, optimización continua y un reporte mensual claro: cuánto invertiste, cuántas consultas o ventas lograste y cuánto costó cada una.</p>
+            <ol class="embudo pasos">
+              <li><div><h4>Entiendo tu negocio</h4><p>Entrevista en profundidad, tiempo en tu espacio y análisis de tus redes, tu competencia y tu público.</p></div></li>
+              <li><div><h4>Lo filmo</h4><p>Piezas de contenido sin poses forzadas: filmo lo que hacen, el equipo y el espacio. Grabo y edito cuidando los detalles, y no hace falta que salgas en cámara.</p></div></li>
+              <li><div><h4>Lo pauto y te muestro los números</h4><p>Campañas en Facebook e Instagram con el objetivo justo, optimización continua y un reporte mensual claro: cuánto invertiste, cuántas consultas o ventas lograste y cuánto costó cada una.</p></div></li>
+            </ol>
           </div>
         </article>
       </div>
@@ -90,10 +92,6 @@
           <h2 id="t-sobre">De la sociología a la cámara</h2>
           <p>Me formé en Sociología en la Universidad Nacional de Mar del Plata. Cinco años aprendiendo a observar cómo se comporta la gente, qué consume y por qué. Hoy aplico esa mirada para entender a quién le habla cada marca antes de decidir qué publicar.</p>
           <p>Complementé esa base con la carrera de Marketing Digital y Publicidad en CoderHouse y experiencia en producción fotográfica y gráfica, donde aprendí a cuidar la estética hasta el último detalle.</p>
-          <div class="frase-tachada">
-            <p>Hoy me enfoco en crear estrategias únicas, porque creo que cada negocio lo es.</p>
-            <s class="frase-tachada__nota">fórmulas definitivas</s>
-          </div>
 
           <h3 class="sobre-mi__subtitulo">Con qué trabajo</h3>
           <ul class="datos">
@@ -101,7 +99,7 @@
             <li><strong>Edición</strong><span>Premiere Pro, CapCut, Lightroom, Photoshop y Canva</span></li>
             <li><strong>Organización</strong><span>Notion, Google Drive y planillas de seguimiento compartidas con vos</span></li>
             <li><strong>Publicidad digital</strong><span>Meta Ads (Facebook e Instagram)</span></li>
-            <li><strong>Rubros</strong><span>Indumentaria, marca personal, cuidado personal, gastronomía.</span></li>
+            <li><strong>Rubros</strong><span>Indumentaria, marca personal, cuidado personal, gastronomía, turismo, industria y pymes.</span></li>
           </ul>
         </div>
       </div>
@@ -246,7 +244,7 @@
             </fieldset>
   
             <div class="campo">
-              <label for="presupuesto">¿Tenés un presupuesto mensual estimado en mente? <span class="opcional">(opcional)</span></label>
+              <label for="presupuesto">¿Qué tipo de resultados buscás? <span class="opcional">(opcional)</span></label>
               <select id="presupuesto" name="presupuesto">
                 <option>Prefiero charlarlo primero</option>
                 <option>Solo producción puntual</option>
@@ -386,7 +384,7 @@
         ];
         if (dato("rubro")) lineas.push("Rubro: " + dato("rubro"));
         lineas.push("Qué necesito: " + (servicios.length ? servicios.join(", ") : "Todavía no sé"));
-        lineas.push("Presupuesto: " + dato("presupuesto"));
+        lineas.push("Resultados que busco: " + dato("presupuesto"));
         lineas.push("", "Sobre mi proyecto:", dato("mensaje"));
 
         var url = "https://wa.me/" + WHATSAPP + "?text=" + encodeURIComponent(lineas.join("\n"));

@@ -19,11 +19,13 @@ Información acumulada sobre el sitio de Celina Colombo. Se actualiza cada vez q
 - La versión anterior de 5 páginas quedó congelada en la rama `backup-5-paginas` y en el tag `v1-multipagina` (commit 57572e2). No tocarlos.
 
 ## Contenido
+- Sobre mí (09/12/2026): se sacaron la frase "Hoy me enfoco en crear estrategias únicas…" y la etiqueta tachada "fórmulas definitivas"; el texto termina en "…hasta el último detalle." Rubros: indumentaria, marca personal, cuidado personal, gastronomía, turismo, industria y pymes.
+- Formulario (09/12/2026): la pregunta del select es "¿Qué tipo de resultados buscás? (opcional)", con las mismas opciones de antes; en el WhatsApp sale como "Resultados que busco:".
 - No usar "documental" ni "mirada documental" (09/12/2026): puede sonar aburrido y el contenido es para que funcione en redes. En su lugar usar frases que ya están en la web: "estética cinematográfica" o "sin poses forzadas".
 - Al pedir cambios de servicio o enfoque, Celina prefiere reutilizar textos existentes (reordenar, fusionar, recortar) antes que escribir nuevos; si falta una frase, marcar [FALTA TEXTO] y avisar. Mostrar "texto actual → texto propuesto" y esperar su ok.
 - "Negocio" y "marca" (09/12/2026): Celina trabaja sobre todo con negocios locales, que muchas veces no son marcas. Mezclar las dos palabras según el contexto y, ante la duda, preferir "negocio". "Marca" queda para lo propio de una marca (coherencia de marca, marca personal, marca nacional, logos).
-- Nunca usar la palabra "pauta" (08/12/2026): decir "publicidad digital" o "publicidad en Meta Ads", según el contexto. Aplica a la web y a cualquier texto.
-- Servicio único (09/12/2026): la landing se centra en Publicidad en Meta Ads con contenido audiovisual propio. En Qué hago hay una sola tarjeta ancha, "Contenido audiovisual y Meta Ads", armada con los textos que ya existían: cómo arranca (entrevista en profundidad, tiempo en tu espacio y análisis de redes, competencia y público), las piezas de contenido y las campañas con reporte mensual. "Diagnóstico y estrategia" ya no es un servicio aparte.
+- Nunca usar la palabra "pauta" (08/12/2026): decir "publicidad digital" o "publicidad en Meta Ads", según el contexto. Aplica a la web y a cualquier texto. Excepción aprobada por Celina (09/12/2026): la etiqueta del paso 3 "Lo pauto y te muestro los números".
+- Servicio único (09/12/2026): la landing se centra en Publicidad en Meta Ads con contenido audiovisual propio. En Qué hago hay una sola tarjeta ancha, "Contenido audiovisual y Meta Ads", armada con los textos que ya existían: cómo arranca (entrevista en profundidad, tiempo en tu espacio y análisis de redes, competencia y público), las piezas de contenido y las campañas con reporte mensual. "Diagnóstico y estrategia" ya no es un servicio aparte. Los tres párrafos van como pasos numerados (estilo .embudo): 1. Entiendo tu negocio, 2. Lo filmo, 3. Lo pauto y te muestro los números. Título de la sección: "Ordenamos qué decir, lo filmamos sin poses forzadas y lo llevamos a quien te está buscando."; subtítulo: "Un sistema pensado para proyectos con identidad propia."
 - Decisión 05/12/2026: ya no se ofrece Community Management. No volver a incluirlo en ningún texto (tampoco "Social Media Manager").
 - Sin testimonios (decisión 05/12/2026): se sacaron de la Home y de Casos.
 - Casos reales: Matafuegos Tandil (Industria y Seguridad B2B, en curso), 47 Street Tandil (Retail y Moda Juvenil), Foto Ya Verano, Mar del Plata (Lanzamiento de Marca y Turismo, temporada nov. 2025 – ene. 2026). Cada caso: El desafío / Estrategia y ejecución / Impacto y entregables. La lista "Marcas con las que trabajé" va arriba de todo en Casos (ya no está en la Home); abajo, los casos desarrollados con recuadro chico (4:1) que muestra un fragmento de Reel en loop, sin audio (img/reel-matafuegos.mp4, img/reel-47street.mp4, img/reel-fotoya.mp4). Si el video todavía no está en img/, se oculta y queda el fondo cuadriculado con el logo centrado; con video, el logo va a la esquina inferior izquierda.
@@ -134,15 +136,17 @@ Información acumulada sobre el sitio de Celina Colombo. Se actualiza cada vez q
     <section class="seccion" id="servicios" aria-labelledby="t-servicios">
       <div class="contenedor">
         <div class="cabecera-seccion cabecera-seccion--centro">
-          <h2 id="t-servicios">Para negocios y marcas que quieren dejar de postear por postear y empezar a posicionarse.</h2>
-          <p class="bajada">Un sistema pensado para proyectos con identidad propia: ordenamos qué decir, lo filmamos sin poses forzadas y lo llevamos a quien te está buscando.</p>
+          <h2 id="t-servicios">Ordenamos qué decir, lo filmamos sin poses forzadas y lo llevamos a quien te está buscando.</h2>
+          <p class="bajada">Un sistema pensado para proyectos con identidad propia.</p>
         </div>
         <article class="tarjeta tarjeta--lima tarjeta--ancha">
           <div class="tarjeta__cuerpo">
             <h3>Contenido audiovisual y Meta Ads</h3>
-            <p>Entrevista en profundidad, tiempo en tu espacio y análisis de tus redes, tu competencia y tu público.</p>
-            <p>Piezas de contenido sin poses forzadas: filmo lo que hacen, el equipo y el espacio. Grabo y edito cuidando los detalles, y no hace falta que salgas en cámara.</p>
-            <p>Campañas en Facebook e Instagram con el objetivo justo, optimización continua y un reporte mensual claro: cuánto invertiste, cuántas consultas o ventas lograste y cuánto costó cada una.</p>
+            <ol class="embudo pasos">
+              <li><div><h4>Entiendo tu negocio</h4><p>Entrevista en profundidad, tiempo en tu espacio y análisis de tus redes, tu competencia y tu público.</p></div></li>
+              <li><div><h4>Lo filmo</h4><p>Piezas de contenido sin poses forzadas: filmo lo que hacen, el equipo y el espacio. Grabo y edito cuidando los detalles, y no hace falta que salgas en cámara.</p></div></li>
+              <li><div><h4>Lo pauto y te muestro los números</h4><p>Campañas en Facebook e Instagram con el objetivo justo, optimización continua y un reporte mensual claro: cuánto invertiste, cuántas consultas o ventas lograste y cuánto costó cada una.</p></div></li>
+            </ol>
           </div>
         </article>
       </div>
@@ -161,10 +165,6 @@ Información acumulada sobre el sitio de Celina Colombo. Se actualiza cada vez q
           <h2 id="t-sobre">De la sociología a la cámara</h2>
           <p>Me formé en Sociología en la Universidad Nacional de Mar del Plata. Cinco años aprendiendo a observar cómo se comporta la gente, qué consume y por qué. Hoy aplico esa mirada para entender a quién le habla cada marca antes de decidir qué publicar.</p>
           <p>Complementé esa base con la carrera de Marketing Digital y Publicidad en CoderHouse y experiencia en producción fotográfica y gráfica, donde aprendí a cuidar la estética hasta el último detalle.</p>
-          <div class="frase-tachada">
-            <p>Hoy me enfoco en crear estrategias únicas, porque creo que cada negocio lo es.</p>
-            <s class="frase-tachada__nota">fórmulas definitivas</s>
-          </div>
 
           <h3 class="sobre-mi__subtitulo">Con qué trabajo</h3>
           <ul class="datos">
@@ -172,7 +172,7 @@ Información acumulada sobre el sitio de Celina Colombo. Se actualiza cada vez q
             <li><strong>Edición</strong><span>Premiere Pro, CapCut, Lightroom, Photoshop y Canva</span></li>
             <li><strong>Organización</strong><span>Notion, Google Drive y planillas de seguimiento compartidas con vos</span></li>
             <li><strong>Publicidad digital</strong><span>Meta Ads (Facebook e Instagram)</span></li>
-            <li><strong>Rubros</strong><span>Indumentaria, marca personal, cuidado personal, gastronomía.</span></li>
+            <li><strong>Rubros</strong><span>Indumentaria, marca personal, cuidado personal, gastronomía, turismo, industria y pymes.</span></li>
           </ul>
         </div>
       </div>
@@ -317,7 +317,7 @@ Información acumulada sobre el sitio de Celina Colombo. Se actualiza cada vez q
             </fieldset>
   
             <div class="campo">
-              <label for="presupuesto">¿Tenés un presupuesto mensual estimado en mente? <span class="opcional">(opcional)</span></label>
+              <label for="presupuesto">¿Qué tipo de resultados buscás? <span class="opcional">(opcional)</span></label>
               <select id="presupuesto" name="presupuesto">
                 <option>Prefiero charlarlo primero</option>
                 <option>Solo producción puntual</option>
@@ -457,7 +457,7 @@ Información acumulada sobre el sitio de Celina Colombo. Se actualiza cada vez q
         ];
         if (dato("rubro")) lineas.push("Rubro: " + dato("rubro"));
         lineas.push("Qué necesito: " + (servicios.length ? servicios.join(", ") : "Todavía no sé"));
-        lineas.push("Presupuesto: " + dato("presupuesto"));
+        lineas.push("Resultados que busco: " + dato("presupuesto"));
         lineas.push("", "Sobre mi proyecto:", dato("mensaje"));
 
         var url = "https://wa.me/" + WHATSAPP + "?text=" + encodeURIComponent(lineas.join("\n"));
@@ -929,8 +929,12 @@ section[id], .caso { scroll-margin-top: 6.5rem; }
   background: var(--bosque); color: #fff;
   font-family: var(--f-mono); font-weight: 700;
 }
-.embudo h3 { font-family: var(--f-sans); font-size: var(--t-lg); font-weight: 600; margin-bottom: 0.15rem; }
+.embudo h3, .embudo h4 { font-family: var(--f-sans); font-size: var(--t-lg); font-weight: 600; margin-bottom: 0.15rem; }
 .embudo p { margin: 0; color: var(--texto-2); }
+/* Pasos del servicio dentro de la caja lima */
+.pasos { width: 100%; max-width: 44rem; margin-top: var(--e-1); text-align: left; }
+.pasos li { align-items: start; border-color: var(--linea); }
+.pasos h4 { margin: 0.4rem 0 0.25rem; }
 
 /* ---------- Casos ---------- */
 .caso {
