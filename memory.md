@@ -28,7 +28,7 @@ Información acumulada sobre el sitio de Celina Colombo. Se actualiza cada vez q
 - Sin emojis decorativos. Fotos con bordes redondeados (ya no formato cine).
 
 ## Estructura y navegación
-- La sección Qué hago no lleva sobretítulo (se sacó "Qué hago por tu marca", 09/12/2026). El sobretítulo del hero es "Estrategia · Contenido · Meta Ads".
+- La sección Qué hago no lleva sobretítulo (se sacó "Qué hago por tu marca", 09/12/2026). El sobretítulo del hero es "Estrategia · Producción · Meta Ads" (para no repetir "contenido" del titular). El hero no lleva botón "Escribime" (09/12/2026).
 - En "Con qué trabajo" el orden es: Grabación, Edición, Organización, Publicidad digital, Rubros.
 - Menú y footer con anclas internas, en el mismo orden que la página: Qué hago (#servicios), Sobre mí (#sobre-mi), Casos (#casos) y botón Contacto (#contacto). El logo lleva a #inicio. En el celular, el menú se cierra al tocar una sección.
 
