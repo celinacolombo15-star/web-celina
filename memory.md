@@ -8,6 +8,7 @@ Información acumulada sobre el sitio de Celina Colombo. Se actualiza cada vez q
 - La versión anterior de 5 páginas quedó congelada en la rama `backup-5-paginas` y en el tag `v1-multipagina` (commit 57572e2). No tocarlos.
 
 ## Contenido
+- "Negocio" y "marca" (09/12/2026): Celina trabaja sobre todo con negocios locales, que muchas veces no son marcas. Mezclar las dos palabras según el contexto y, ante la duda, preferir "negocio". "Marca" queda para lo propio de una marca (coherencia de marca, marca personal, marca nacional, logos).
 - Nunca usar la palabra "pauta" (08/12/2026): decir "publicidad digital" o "publicidad en Meta Ads", según el contexto. Aplica a la web y a cualquier texto.
 - Servicios: Diagnóstico y estrategia (entrevista, observación, análisis de público, estrategia escrita y calendario por etapa del embudo) · Creación de contenido audiovisual con mirada documental · Publicidad en Meta Ads (creación, optimización y reporte mensual de métricas clave).
 - Decisión 05/12/2026: ya no se ofrece Community Management. No volver a incluirlo en ningún texto (tampoco "Social Media Manager").
@@ -27,6 +28,8 @@ Información acumulada sobre el sitio de Celina Colombo. Se actualiza cada vez q
 - Sin emojis decorativos. Fotos con bordes redondeados (ya no formato cine).
 
 ## Estructura y navegación
+- La sección Qué hago no lleva sobretítulo (se sacó "Qué hago por tu marca", 09/12/2026). El sobretítulo del hero es "Estrategia · Contenido · Meta Ads".
+- En "Con qué trabajo" el orden es: Grabación, Edición, Organización, Publicidad digital, Rubros.
 - Menú y footer con anclas internas, en el mismo orden que la página: Qué hago (#servicios), Sobre mí (#sobre-mi), Casos (#casos) y botón Contacto (#contacto). El logo lleva a #inicio. En el celular, el menú se cierra al tocar una sección.
 
 ## Técnico

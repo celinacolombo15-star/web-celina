@@ -19,6 +19,7 @@ Información acumulada sobre el sitio de Celina Colombo. Se actualiza cada vez q
 - La versión anterior de 5 páginas quedó congelada en la rama `backup-5-paginas` y en el tag `v1-multipagina` (commit 57572e2). No tocarlos.
 
 ## Contenido
+- "Negocio" y "marca" (09/12/2026): Celina trabaja sobre todo con negocios locales, que muchas veces no son marcas. Mezclar las dos palabras según el contexto y, ante la duda, preferir "negocio". "Marca" queda para lo propio de una marca (coherencia de marca, marca personal, marca nacional, logos).
 - Nunca usar la palabra "pauta" (08/12/2026): decir "publicidad digital" o "publicidad en Meta Ads", según el contexto. Aplica a la web y a cualquier texto.
 - Servicios: Diagnóstico y estrategia (entrevista, observación, análisis de público, estrategia escrita y calendario por etapa del embudo) · Creación de contenido audiovisual con mirada documental · Publicidad en Meta Ads (creación, optimización y reporte mensual de métricas clave).
 - Decisión 05/12/2026: ya no se ofrece Community Management. No volver a incluirlo en ningún texto (tampoco "Social Media Manager").
@@ -38,6 +39,8 @@ Información acumulada sobre el sitio de Celina Colombo. Se actualiza cada vez q
 - Sin emojis decorativos. Fotos con bordes redondeados (ya no formato cine).
 
 ## Estructura y navegación
+- La sección Qué hago no lleva sobretítulo (se sacó "Qué hago por tu marca", 09/12/2026). El sobretítulo del hero es "Estrategia · Contenido · Meta Ads".
+- En "Con qué trabajo" el orden es: Grabación, Edición, Organización, Publicidad digital, Rubros.
 - Menú y footer con anclas internas, en el mismo orden que la página: Qué hago (#servicios), Sobre mí (#sobre-mi), Casos (#casos) y botón Contacto (#contacto). El logo lleva a #inicio. En el celular, el menú se cierra al tocar una sección.
 
 ## Técnico
@@ -79,7 +82,7 @@ Información acumulada sobre el sitio de Celina Colombo. Se actualiza cada vez q
 <body>
   <a class="skip-link" href="#contenido">Saltar al contenido</a>
 
-  <div class="aviso"><p>Estoy sumando marcas nuevas para 2027. <a href="#contacto">Escribime y charlamos</a></p></div>
+  <div class="aviso"><p>Estoy sumando negocios nuevos para 2027. <a href="#contacto">Escribime y charlamos</a></p></div>
 
   <header class="encabezado">
     <div class="contenedor encabezado__fila">
@@ -105,12 +108,12 @@ Información acumulada sobre el sitio de Celina Colombo. Se actualiza cada vez q
       <div class="contenedor">
         <span class="etiqueta hero__sticker hero__sticker--1" aria-hidden="true">Enfoque<br>sociológico</span>
         <span class="etiqueta etiqueta--lima hero__sticker hero__sticker--2" aria-hidden="true">Desde Tandil</span>
-        <p class="sobretitulo">Estrategia · Audiovisual · Meta Ads</p>
+        <p class="sobretitulo">Estrategia · Contenido · Meta Ads</p>
         <h1>
           <span class="hero__sans">contenido</span>
           <span class="hero__serif">con criterio y publicidad digital con números</span>
         </h1>
-        <p class="bajada">Soy Celina. No vendo packs de contenido: diseño sistemas de comunicación a medida uniendo el análisis sociológico con la estética cinematográfica, para que tu marca deje de postear por postear y empiece a posicionarse.</p>
+        <p class="bajada">Soy Celina. No vendo packs de contenido: diseño sistemas de comunicación a medida uniendo el análisis sociológico con la estética cinematográfica, para que tu negocio deje de postear por postear y empiece a posicionarse.</p>
         <div class="acciones">
           <a class="boton" href="#contacto">Escribime</a>
         </div>
@@ -132,27 +135,26 @@ Información acumulada sobre el sitio de Celina Colombo. Se actualiza cada vez q
     <section class="seccion" id="servicios" aria-labelledby="t-servicios">
       <div class="contenedor">
         <div class="cabecera-seccion cabecera-seccion--centro">
-          <p class="sobretitulo">Qué hago por tu marca</p>
-          <h2 id="t-servicios">Para marcas que quieren dejar de postear por postear y empezar a posicionarse.</h2>
-          <p class="bajada">Un sistema pensado para negocios con identidad propia: ordenamos qué decir, lo filmamos sin poses forzadas y lo llevamos a quien te está buscando.</p>
+          <h2 id="t-servicios">Para negocios y marcas que quieren dejar de postear por postear y empezar a posicionarse.</h2>
+          <p class="bajada">Un sistema pensado para proyectos con identidad propia: ordenamos qué decir, lo filmamos sin poses forzadas y lo llevamos a quien te está buscando.</p>
         </div>
         <div class="grilla grilla--3">
           <article class="tarjeta tarjeta--lima">
             <div class="tarjeta__cuerpo">
               <h3>Diagnóstico y estrategia</h3>
-              <p>Entrevista en profundidad, tiempo en tu espacio y análisis de tus redes, tu competencia y tu público. Te llevás una estrategia escrita: qué contar, con qué tono y en qué orden.</p>
+              <p>Entrevista en profundidad, tiempo en tu espacio y análisis de tus redes, tu competencia y tu público. Te llevás una estrategia escrita: qué contar, en qué tono y en qué formatos.</p>
             </div>
           </article>
           <article class="tarjeta tarjeta--salvia">
             <div class="tarjeta__cuerpo">
               <h3>Creación de contenido audiovisual</h3>
-              <p>Reels, Stories y posteos con mirada documental: filmo el oficio, el equipo y tu espacio. Grabo y edito yo, y no hace falta que salgas en cámara.</p>
+              <p>Piezas de contenido con mirada documental: filmo lo que hacen, el equipo y el espacio. Grabo y edito cuidando los detalles, y no hace falta que salgas en cámara.</p>
             </div>
           </article>
           <article class="tarjeta tarjeta--bosque">
             <div class="tarjeta__cuerpo">
               <h3>Publicidad en Meta Ads</h3>
-              <p>Campañas en Facebook e Instagram con el objetivo justo, optimización continua y un reporte mensual claro: cuánto invertiste, cuántas consultas generaste y cuánto costó cada una.</p>
+              <p>Campañas en Facebook e Instagram con el objetivo justo, optimización continua y un reporte mensual claro: cuánto invertiste, cuántas consultas o ventas lograste y cuánto costó cada una.</p>
             </div>
           </article>
         </div>
@@ -179,10 +181,10 @@ Información acumulada sobre el sitio de Celina Colombo. Se actualiza cada vez q
 
           <h3 class="sobre-mi__subtitulo">Con qué trabajo</h3>
           <ul class="datos">
-            <li><strong>Publicidad digital</strong><span>Meta Ads (Facebook e Instagram)</span></li>
             <li><strong>Grabación</strong><span>Sony ZV-E10, iPhone 15, estabilizador y micrófonos inalámbricos</span></li>
             <li><strong>Edición</strong><span>Premiere Pro, CapCut, Lightroom, Photoshop y Canva</span></li>
             <li><strong>Organización</strong><span>Notion, Google Drive y planillas de seguimiento compartidas con vos</span></li>
+            <li><strong>Publicidad digital</strong><span>Meta Ads (Facebook e Instagram)</span></li>
             <li><strong>Rubros</strong><span>Indumentaria, marca personal, cuidado personal, gastronomía.</span></li>
           </ul>
         </div>
@@ -195,7 +197,7 @@ Información acumulada sobre el sitio de Celina Colombo. Se actualiza cada vez q
         <div class="cabecera-seccion">
           <p class="sobretitulo">Casos reales</p>
           <h2 id="t-casos">Marcas con las que trabajé</h2>
-          <p class="bajada">Tres marcas reales: qué necesitaban, cómo lo encaramos y qué resultados dejó el trabajo.</p>
+          <p class="bajada">Tres negocios reales: qué necesitaban, cómo lo encaramos y qué resultados dejó el trabajo.</p>
         </div>
         <ul class="casos-logos">
           <li><a href="#caso-matafuegos"><img src="img/logo-matafuegos.png" alt="Matafuegos Tandil"></a></li>
@@ -293,7 +295,7 @@ Información acumulada sobre el sitio de Celina Colombo. Se actualiza cada vez q
       <div class="contenedor">
         <div class="cabecera-seccion">
           <p class="sobretitulo">Contacto</p>
-          <h2 id="t-contacto">Contame de tu marca</h2>
+          <h2 id="t-contacto">Contame de tu negocio</h2>
           <p class="bajada">Completá el formulario o escribime directo. Respondo de lunes a viernes, en general dentro del día.</p>
         </div>
         <div class="contacto-grilla">
@@ -308,8 +310,8 @@ Información acumulada sobre el sitio de Celina Colombo. Se actualiza cada vez q
             </div>
   
             <div class="campo">
-              <label for="marca">Marca o cuenta de Instagram</label>
-              <input id="marca" name="marca" type="text" autocomplete="organization" placeholder="@tumarca" required aria-describedby="marca-ayuda marca-error">
+              <label for="marca">Nombre del negocio o cuenta de Instagram</label>
+              <input id="marca" name="marca" type="text" autocomplete="organization" placeholder="@tunegocio" required aria-describedby="marca-ayuda marca-error">
               <p class="ayuda" id="marca-ayuda">Así la miro antes de responderte.</p>
               <p class="campo__error" id="marca-error" aria-live="polite"></p>
             </div>
@@ -333,7 +335,7 @@ Información acumulada sobre el sitio de Celina Colombo. Se actualiza cada vez q
               <select id="presupuesto" name="presupuesto">
                 <option>Prefiero charlarlo primero</option>
                 <option>Solo producción puntual</option>
-                <option>Inversión inicial / marca chica</option>
+                <option>Inversión inicial / negocio chico</option>
                 <option>Plan integral mensual</option>
               </select>
             </div>
@@ -341,7 +343,7 @@ Información acumulada sobre el sitio de Celina Colombo. Se actualiza cada vez q
             <div class="campo">
               <label for="mensaje">Contame sobre tu proyecto</label>
               <textarea id="mensaje" name="mensaje" rows="6" required aria-describedby="mensaje-ayuda mensaje-error"></textarea>
-              <p class="ayuda" id="mensaje-ayuda">Qué hace tu marca, dónde está hoy en redes y qué te gustaría lograr.</p>
+              <p class="ayuda" id="mensaje-ayuda">Qué hace tu negocio, dónde está hoy en redes y qué te gustaría lograr.</p>
               <p class="campo__error" id="mensaje-error" aria-live="polite"></p>
             </div>
   
@@ -381,7 +383,7 @@ Información acumulada sobre el sitio de Celina Colombo. Se actualiza cada vez q
       <div class="pie__grilla">
         <div>
           <a class="marca" href="#inicio">Celina Colombo</a>
-          <p>Estrategia digital, contenido audiovisual y Meta Ads para marcas de Tandil y la región.</p>
+          <p>Estrategia digital, contenido audiovisual y Meta Ads para negocios y marcas de Tandil y la región.</p>
         </div>
         <nav aria-label="Secciones">
           <h2>Secciones</h2>
@@ -421,7 +423,7 @@ Información acumulada sobre el sitio de Celina Colombo. Se actualiza cada vez q
           return v.trim() ? "" : "Escribí tu nombre para saber cómo llamarte.";
         },
         marca: function (v) {
-          return v.trim() ? "" : "Contame el nombre de tu marca o tu cuenta de Instagram.";
+          return v.trim() ? "" : "Contame el nombre de tu negocio o tu cuenta de Instagram.";
         },
         mensaje: function (v) {
           return v.trim().length >= 10
@@ -465,7 +467,7 @@ Información acumulada sobre el sitio de Celina Colombo. Se actualiza cada vez q
         var lineas = [
           "Hola Celina, soy " + dato("nombre") + ". Te escribo desde tu web.",
           "",
-          "Marca / Instagram: " + dato("marca")
+          "Negocio / Instagram: " + dato("marca")
         ];
         if (dato("rubro")) lineas.push("Rubro: " + dato("rubro"));
         lineas.push("Qué necesito: " + (servicios.length ? servicios.join(", ") : "Todavía no sé"));
