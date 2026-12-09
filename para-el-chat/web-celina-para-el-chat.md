@@ -19,6 +19,7 @@ Información acumulada sobre el sitio de Celina Colombo. Se actualiza cada vez q
 - La versión anterior de 5 páginas quedó congelada en la rama `backup-5-paginas` y en el tag `v1-multipagina` (commit 57572e2). No tocarlos.
 
 ## Contenido
+- Aviso de arriba (09/12/2026): "Estoy sumando proyectos para 2027. Escribime y charlamos".
 - Sobre mí (09/12/2026): se sacaron la frase "Hoy me enfoco en crear estrategias únicas…" y la etiqueta tachada "fórmulas definitivas"; el texto termina en "…hasta el último detalle." Rubros: indumentaria, marca personal, cuidado personal, gastronomía, turismo, industria y pymes.
 - Formulario (09/12/2026): la pregunta del select es "¿Qué tipo de resultados buscás? (opcional)", con las mismas opciones de antes; en el WhatsApp sale como "Resultados que busco:".
 - No usar "documental" ni "mirada documental" (09/12/2026): puede sonar aburrido y el contenido es para que funcione en redes. En su lugar usar frases que ya están en la web: "estética cinematográfica" o "sin poses forzadas".
@@ -86,7 +87,7 @@ Información acumulada sobre el sitio de Celina Colombo. Se actualiza cada vez q
 <body>
   <a class="skip-link" href="#contenido">Saltar al contenido</a>
 
-  <div class="aviso"><p>Estoy sumando negocios nuevos para 2027. <a href="#contacto">Escribime y charlamos</a></p></div>
+  <div class="aviso"><p>Estoy sumando proyectos para 2027. <a href="#contacto">Escribime y charlamos</a></p></div>
 
   <header class="encabezado">
     <div class="contenedor encabezado__fila">
