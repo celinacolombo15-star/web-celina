@@ -38,7 +38,7 @@ Información acumulada sobre el sitio de Celina Colombo. Se actualiza cada vez q
 - Sin emojis decorativos. Fotos con bordes redondeados (ya no formato cine).
 
 ## Estructura y navegación
-- Menú y footer con anclas internas: Casos (#casos), Qué hago (#servicios), Sobre mí (#sobre-mi) y botón Contacto (#contacto). El logo lleva a #inicio. En el celular, el menú se cierra al tocar una sección.
+- Menú y footer con anclas internas, en el mismo orden que la página: Qué hago (#servicios), Sobre mí (#sobre-mi), Casos (#casos) y botón Contacto (#contacto). El logo lleva a #inicio. En el celular, el menú se cierra al tocar una sección.
 
 ## Técnico
 - HTML + CSS + JS sin frameworks: `css/styles.css`, `js/main.js`, `img/` para fotos.
@@ -90,9 +90,9 @@ Información acumulada sobre el sitio de Celina Colombo. Se actualiza cada vez q
           Menú
         </button>
         <ul class="menu__lista" id="menu-lista">
-          <li><a class="menu__enlace" href="#casos">Casos</a></li>
           <li><a class="menu__enlace" href="#servicios">Qué hago</a></li>
           <li><a class="menu__enlace" href="#sobre-mi">Sobre mí</a></li>
+          <li><a class="menu__enlace" href="#casos">Casos</a></li>
           <li><a class="menu__enlace menu__enlace--cta" href="#contacto">Contacto</a></li>
         </ul>
       </nav>
@@ -386,9 +386,9 @@ Información acumulada sobre el sitio de Celina Colombo. Se actualiza cada vez q
         <nav aria-label="Secciones">
           <h2>Secciones</h2>
           <ul>
-            <li><a href="#casos">Casos</a></li>
             <li><a href="#servicios">Qué hago</a></li>
             <li><a href="#sobre-mi">Sobre mí</a></li>
+            <li><a href="#casos">Casos</a></li>
             <li><a href="#contacto">Contacto</a></li>
           </ul>
         </nav>
