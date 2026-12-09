@@ -4,7 +4,7 @@ Información acumulada sobre el sitio de Celina Colombo. Se actualiza cada vez q
 
 ## Proyecto
 - Sitio web profesional para Celina Colombo, marketer digital freelance (Tandil).
-- Versión activa en `main` (09/12/2026): landing de una sola página, todo en `index.html`, con este orden: Hero (+ cinta) → Casos (`#casos`) → Qué hago (`#servicios`) → Sobre mí (`#sobre-mi`) → Contacto (`#contacto`). Se eliminaron sobre-mi.html, servicios.html, casos.html y contacto.html de `main`.
+- Versión activa en `main` (09/12/2026): landing de una sola página, todo en `index.html`, con este orden: Hero (+ cinta) → Qué hago (`#servicios`) → Sobre mí (`#sobre-mi`) → Casos (`#casos`) → Contacto (`#contacto`). Casos va al final, justo antes de Contacto (09/12/2026). Se eliminaron sobre-mi.html, servicios.html, casos.html y contacto.html de `main`.
 - La versión anterior de 5 páginas quedó congelada en la rama `backup-5-paginas` y en el tag `v1-multipagina` (commit 57572e2). No tocarlos.
 
 ## Contenido
