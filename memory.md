@@ -8,15 +8,17 @@ Información acumulada sobre el sitio de Celina Colombo. Se actualiza cada vez q
 - La versión anterior de 5 páginas quedó congelada en la rama `backup-5-paginas` y en el tag `v1-multipagina` (commit 57572e2). No tocarlos.
 
 ## Contenido
+- No usar "documental" ni "mirada documental" (09/12/2026): puede sonar aburrido y el contenido es para que funcione en redes. En su lugar usar frases que ya están en la web: "estética cinematográfica" o "sin poses forzadas".
+- Al pedir cambios de servicio o enfoque, Celina prefiere reutilizar textos existentes (reordenar, fusionar, recortar) antes que escribir nuevos; si falta una frase, marcar [FALTA TEXTO] y avisar. Mostrar "texto actual → texto propuesto" y esperar su ok.
 - "Negocio" y "marca" (09/12/2026): Celina trabaja sobre todo con negocios locales, que muchas veces no son marcas. Mezclar las dos palabras según el contexto y, ante la duda, preferir "negocio". "Marca" queda para lo propio de una marca (coherencia de marca, marca personal, marca nacional, logos).
 - Nunca usar la palabra "pauta" (08/12/2026): decir "publicidad digital" o "publicidad en Meta Ads", según el contexto. Aplica a la web y a cualquier texto.
-- Servicios: Diagnóstico y estrategia (entrevista, observación, análisis de público, estrategia escrita y calendario por etapa del embudo) · Creación de contenido audiovisual con mirada documental · Publicidad en Meta Ads (creación, optimización y reporte mensual de métricas clave).
+- Servicio único (09/12/2026): la landing se centra en Publicidad en Meta Ads con contenido audiovisual propio. En Qué hago hay una sola tarjeta ancha, "Contenido audiovisual y Meta Ads", armada con los textos que ya existían: cómo arranca (entrevista en profundidad, tiempo en tu espacio y análisis de redes, competencia y público), las piezas de contenido y las campañas con reporte mensual. "Diagnóstico y estrategia" ya no es un servicio aparte.
 - Decisión 05/12/2026: ya no se ofrece Community Management. No volver a incluirlo en ningún texto (tampoco "Social Media Manager").
 - Sin testimonios (decisión 05/12/2026): se sacaron de la Home y de Casos.
 - Casos reales: Matafuegos Tandil (Industria y Seguridad B2B, en curso), 47 Street Tandil (Retail y Moda Juvenil), Foto Ya Verano, Mar del Plata (Lanzamiento de Marca y Turismo, temporada nov. 2025 – ene. 2026). Cada caso: El desafío / Estrategia y ejecución / Impacto y entregables. La lista "Marcas con las que trabajé" va arriba de todo en Casos (ya no está en la Home); abajo, los casos desarrollados con recuadro chico (4:1) que muestra un fragmento de Reel en loop, sin audio (img/reel-matafuegos.mp4, img/reel-47street.mp4, img/reel-fotoya.mp4). Si el video todavía no está en img/, se oculta y queda el fondo cuadriculado con el logo centrado; con video, el logo va a la esquina inferior izquierda.
 - Logotipo de texto: "CELINA COLOMBO" (en mayúsculas, serif), en el menú y el footer. Marca personal, no "Doble Hemisferio".
-- Nombres de servicios: Diagnóstico y estrategia  · Creación de contenido audiovisual · Publicidad en Meta Ads. En el formulario: "Diagnóstico y estrategia" y "Contenido audiovisual".
-- Diferencial: análisis sociológico + mirada documental/cinematográfica, enfocado en negocios construidos sobre la base de lo humano ("no vendo packs de contenido").
+- En el formulario, "¿Qué necesitás hoy?" tiene dos opciones: "Contenido audiovisual" y "Publicidad en Meta Ads".
+- Diferencial: análisis sociológico + estética cinematográfica, enfocado en negocios construidos sobre la base de lo humano ("no vendo packs de contenido").
 - Footer sin Instagram: solo WhatsApp (pestaña nueva) y mail.
 - Contacto: Celina Colombo, tel/WhatsApp 249 452-3694 (+54 9 249 452-3694), celina.colombo15@gmail.com, Tandil.
 - No inventar métricas ni testimonios: se marcan como [COMPLETAR].
@@ -34,7 +36,7 @@ Información acumulada sobre el sitio de Celina Colombo. Se actualiza cada vez q
 
 ## Técnico
 - HTML + CSS + JS sin frameworks: `css/styles.css`, `js/main.js`, `img/` para fotos.
-- Formulario de contacto (diagnóstico, 08/12/2026): nombre, marca o Instagram, rubro (opcional), qué necesita (casillas, se pueden marcar varios servicios), presupuesto mensual estimado (opcional: Prefiero charlarlo primero / Solo producción puntual / Inversión inicial / marca chica / Plan integral mensual) y mensaje. Queda preparado para sumar un cotizador más adelante. Abre WhatsApp en pestaña nueva con el mensaje armado; el script está dentro de `contacto.html`.
+- Formulario de contacto (08/12/2026): nombre, marca o Instagram, rubro (opcional), qué necesita (casillas, se pueden marcar varios servicios), presupuesto mensual estimado (opcional: Prefiero charlarlo primero / Solo producción puntual / Inversión inicial / marca chica / Plan integral mensual) y mensaje. Queda preparado para sumar un cotizador más adelante. Abre WhatsApp en pestaña nueva con el mensaje armado; el script está dentro de `contacto.html`.
 - Vista previa local: servidor PowerShell `.claude/serve.ps1` (configuración `web-celina` en `.claude/launch.json`), en http://localhost:8080.
 
 ## Preferencias de trabajo

@@ -19,15 +19,17 @@ Información acumulada sobre el sitio de Celina Colombo. Se actualiza cada vez q
 - La versión anterior de 5 páginas quedó congelada en la rama `backup-5-paginas` y en el tag `v1-multipagina` (commit 57572e2). No tocarlos.
 
 ## Contenido
+- No usar "documental" ni "mirada documental" (09/12/2026): puede sonar aburrido y el contenido es para que funcione en redes. En su lugar usar frases que ya están en la web: "estética cinematográfica" o "sin poses forzadas".
+- Al pedir cambios de servicio o enfoque, Celina prefiere reutilizar textos existentes (reordenar, fusionar, recortar) antes que escribir nuevos; si falta una frase, marcar [FALTA TEXTO] y avisar. Mostrar "texto actual → texto propuesto" y esperar su ok.
 - "Negocio" y "marca" (09/12/2026): Celina trabaja sobre todo con negocios locales, que muchas veces no son marcas. Mezclar las dos palabras según el contexto y, ante la duda, preferir "negocio". "Marca" queda para lo propio de una marca (coherencia de marca, marca personal, marca nacional, logos).
 - Nunca usar la palabra "pauta" (08/12/2026): decir "publicidad digital" o "publicidad en Meta Ads", según el contexto. Aplica a la web y a cualquier texto.
-- Servicios: Diagnóstico y estrategia (entrevista, observación, análisis de público, estrategia escrita y calendario por etapa del embudo) · Creación de contenido audiovisual con mirada documental · Publicidad en Meta Ads (creación, optimización y reporte mensual de métricas clave).
+- Servicio único (09/12/2026): la landing se centra en Publicidad en Meta Ads con contenido audiovisual propio. En Qué hago hay una sola tarjeta ancha, "Contenido audiovisual y Meta Ads", armada con los textos que ya existían: cómo arranca (entrevista en profundidad, tiempo en tu espacio y análisis de redes, competencia y público), las piezas de contenido y las campañas con reporte mensual. "Diagnóstico y estrategia" ya no es un servicio aparte.
 - Decisión 05/12/2026: ya no se ofrece Community Management. No volver a incluirlo en ningún texto (tampoco "Social Media Manager").
 - Sin testimonios (decisión 05/12/2026): se sacaron de la Home y de Casos.
 - Casos reales: Matafuegos Tandil (Industria y Seguridad B2B, en curso), 47 Street Tandil (Retail y Moda Juvenil), Foto Ya Verano, Mar del Plata (Lanzamiento de Marca y Turismo, temporada nov. 2025 – ene. 2026). Cada caso: El desafío / Estrategia y ejecución / Impacto y entregables. La lista "Marcas con las que trabajé" va arriba de todo en Casos (ya no está en la Home); abajo, los casos desarrollados con recuadro chico (4:1) que muestra un fragmento de Reel en loop, sin audio (img/reel-matafuegos.mp4, img/reel-47street.mp4, img/reel-fotoya.mp4). Si el video todavía no está en img/, se oculta y queda el fondo cuadriculado con el logo centrado; con video, el logo va a la esquina inferior izquierda.
 - Logotipo de texto: "CELINA COLOMBO" (en mayúsculas, serif), en el menú y el footer. Marca personal, no "Doble Hemisferio".
-- Nombres de servicios: Diagnóstico y estrategia  · Creación de contenido audiovisual · Publicidad en Meta Ads. En el formulario: "Diagnóstico y estrategia" y "Contenido audiovisual".
-- Diferencial: análisis sociológico + mirada documental/cinematográfica, enfocado en negocios construidos sobre la base de lo humano ("no vendo packs de contenido").
+- En el formulario, "¿Qué necesitás hoy?" tiene dos opciones: "Contenido audiovisual" y "Publicidad en Meta Ads".
+- Diferencial: análisis sociológico + estética cinematográfica, enfocado en negocios construidos sobre la base de lo humano ("no vendo packs de contenido").
 - Footer sin Instagram: solo WhatsApp (pestaña nueva) y mail.
 - Contacto: Celina Colombo, tel/WhatsApp 249 452-3694 (+54 9 249 452-3694), celina.colombo15@gmail.com, Tandil.
 - No inventar métricas ni testimonios: se marcan como [COMPLETAR].
@@ -45,7 +47,7 @@ Información acumulada sobre el sitio de Celina Colombo. Se actualiza cada vez q
 
 ## Técnico
 - HTML + CSS + JS sin frameworks: `css/styles.css`, `js/main.js`, `img/` para fotos.
-- Formulario de contacto (diagnóstico, 08/12/2026): nombre, marca o Instagram, rubro (opcional), qué necesita (casillas, se pueden marcar varios servicios), presupuesto mensual estimado (opcional: Prefiero charlarlo primero / Solo producción puntual / Inversión inicial / marca chica / Plan integral mensual) y mensaje. Queda preparado para sumar un cotizador más adelante. Abre WhatsApp en pestaña nueva con el mensaje armado; el script está dentro de `contacto.html`.
+- Formulario de contacto (08/12/2026): nombre, marca o Instagram, rubro (opcional), qué necesita (casillas, se pueden marcar varios servicios), presupuesto mensual estimado (opcional: Prefiero charlarlo primero / Solo producción puntual / Inversión inicial / marca chica / Plan integral mensual) y mensaje. Queda preparado para sumar un cotizador más adelante. Abre WhatsApp en pestaña nueva con el mensaje armado; el script está dentro de `contacto.html`.
 - Vista previa local: servidor PowerShell `.claude/serve.ps1` (configuración `web-celina` en `.claude/launch.json`), en http://localhost:8080.
 
 ## Preferencias de trabajo
@@ -73,7 +75,7 @@ Información acumulada sobre el sitio de Celina Colombo. Se actualiza cada vez q
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Celina Colombo | Marketing digital en Tandil</title>
-  <meta name="description" content="Celina Colombo, estratega de contenido en Tandil. Diagnóstico y estrategia, contenido audiovisual con mirada documental y campañas en Meta Ads.">
+  <meta name="description" content="Celina Colombo, estratega de contenido en Tandil. Contenido audiovisual con estética cinematográfica y campañas en Meta Ads.">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=DM+Serif+Display&family=Poppins:wght@400;500;600;700&family=Space+Mono:wght@400;700&display=swap" rel="stylesheet">
@@ -119,12 +121,12 @@ Información acumulada sobre el sitio de Celina Colombo. Se actualiza cada vez q
 
     <!-- Cinta -->
     <div class="cinta">
-      <p class="visually-hidden">Diagnóstico, contenido audiovisual, Meta Ads y mirada documental.</p>
+      <p class="visually-hidden">Contenido audiovisual, Meta Ads y estética cinematográfica.</p>
       <div class="cinta__pista" aria-hidden="true">
-        <span>Diagnóstico</span><span>|</span><span>Contenido audiovisual</span><span>|</span><span>Meta Ads</span><span>|</span><span>Mirada documental</span><span>|</span>
-        <span>Diagnóstico</span><span>|</span><span>Contenido audiovisual</span><span>|</span><span>Meta Ads</span><span>|</span><span>Mirada documental</span><span>|</span>
-        <span>Diagnóstico</span><span>|</span><span>Contenido audiovisual</span><span>|</span><span>Meta Ads</span><span>|</span><span>Mirada documental</span><span>|</span>
-        <span>Diagnóstico</span><span>|</span><span>Contenido audiovisual</span><span>|</span><span>Meta Ads</span><span>|</span><span>Mirada documental</span><span>|</span>
+        <span>Contenido audiovisual</span><span>|</span><span>Meta Ads</span><span>|</span><span>Estética cinematográfica</span><span>|</span>
+        <span>Contenido audiovisual</span><span>|</span><span>Meta Ads</span><span>|</span><span>Estética cinematográfica</span><span>|</span>
+        <span>Contenido audiovisual</span><span>|</span><span>Meta Ads</span><span>|</span><span>Estética cinematográfica</span><span>|</span>
+        <span>Contenido audiovisual</span><span>|</span><span>Meta Ads</span><span>|</span><span>Estética cinematográfica</span><span>|</span>
       </div>
     </div>
 
@@ -135,26 +137,14 @@ Información acumulada sobre el sitio de Celina Colombo. Se actualiza cada vez q
           <h2 id="t-servicios">Para negocios y marcas que quieren dejar de postear por postear y empezar a posicionarse.</h2>
           <p class="bajada">Un sistema pensado para proyectos con identidad propia: ordenamos qué decir, lo filmamos sin poses forzadas y lo llevamos a quien te está buscando.</p>
         </div>
-        <div class="grilla grilla--3">
-          <article class="tarjeta tarjeta--lima">
-            <div class="tarjeta__cuerpo">
-              <h3>Diagnóstico y estrategia</h3>
-              <p>Entrevista en profundidad, tiempo en tu espacio y análisis de tus redes, tu competencia y tu público. Te llevás una estrategia escrita: qué contar, en qué tono y en qué formatos.</p>
-            </div>
-          </article>
-          <article class="tarjeta tarjeta--salvia">
-            <div class="tarjeta__cuerpo">
-              <h3>Creación de contenido audiovisual</h3>
-              <p>Piezas de contenido con mirada documental: filmo lo que hacen, el equipo y el espacio. Grabo y edito cuidando los detalles, y no hace falta que salgas en cámara.</p>
-            </div>
-          </article>
-          <article class="tarjeta tarjeta--bosque">
-            <div class="tarjeta__cuerpo">
-              <h3>Publicidad en Meta Ads</h3>
-              <p>Campañas en Facebook e Instagram con el objetivo justo, optimización continua y un reporte mensual claro: cuánto invertiste, cuántas consultas o ventas lograste y cuánto costó cada una.</p>
-            </div>
-          </article>
-        </div>
+        <article class="tarjeta tarjeta--lima tarjeta--ancha">
+          <div class="tarjeta__cuerpo">
+            <h3>Contenido audiovisual y Meta Ads</h3>
+            <p>Entrevista en profundidad, tiempo en tu espacio y análisis de tus redes, tu competencia y tu público.</p>
+            <p>Piezas de contenido sin poses forzadas: filmo lo que hacen, el equipo y el espacio. Grabo y edito cuidando los detalles, y no hace falta que salgas en cámara.</p>
+            <p>Campañas en Facebook e Instagram con el objetivo justo, optimización continua y un reporte mensual claro: cuánto invertiste, cuántas consultas o ventas lograste y cuánto costó cada una.</p>
+          </div>
+        </article>
       </div>
     </section>
 
@@ -321,8 +311,7 @@ Información acumulada sobre el sitio de Celina Colombo. Se actualiza cada vez q
             <fieldset class="campo campo--opciones">
               <legend>¿Qué necesitás hoy? <span class="opcional">(opcional, podés elegir varios)</span></legend>
               <div class="opciones">
-                <label class="opcion"><input type="checkbox" name="servicios" value="Diagnóstico y estrategia"><span>Diagnóstico y estrategia</span></label>
-                <label class="opcion"><input type="checkbox" name="servicios" value="Contenido audiovisual"><span>Contenido audiovisual</span></label>
+                  <label class="opcion"><input type="checkbox" name="servicios" value="Contenido audiovisual"><span>Contenido audiovisual</span></label>
                 <label class="opcion"><input type="checkbox" name="servicios" value="Publicidad en Meta Ads"><span>Publicidad en Meta Ads</span></label>
               </div>
             </fieldset>
@@ -407,7 +396,7 @@ Información acumulada sobre el sitio de Celina Colombo. Se actualiza cada vez q
 
   <script src="js/main.js" defer></script>
   <script>
-    // Formulario de diagnóstico: arma el mensaje y abre WhatsApp en una pestaña nueva.
+    // Formulario de contacto: arma el mensaje y abre WhatsApp en una pestaña nueva.
     (function () {
       "use strict";
       var WHATSAPP = "5492494523694";
@@ -876,6 +865,11 @@ a:hover { color: var(--bosque-hover); text-decoration-thickness: 2px; }
 .tarjeta--salvia .tarjeta__cuerpo { background: var(--salvia); }
 .tarjeta--bosque .tarjeta__cuerpo { background: var(--bosque); color: #fff; }
 .tarjeta--bosque .tarjeta__cuerpo p { color: #E4EBE6; }
+/* Servicio único: una sola tarjeta ancha */
+.tarjeta--ancha { max-width: 52rem; margin-inline: auto; }
+.tarjeta--ancha .tarjeta__cuerpo { gap: var(--e-2); padding: var(--e-5) var(--e-4); }
+.tarjeta--ancha .tarjeta__cuerpo h3 { font-size: var(--t-xl); }
+.tarjeta--ancha .tarjeta__cuerpo p { flex: none; font-size: var(--t-base); max-width: 44rem; }
 
 
 /* ---------- Dos columnas ---------- */

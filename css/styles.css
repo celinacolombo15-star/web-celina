@@ -384,6 +384,11 @@ a:hover { color: var(--bosque-hover); text-decoration-thickness: 2px; }
 .tarjeta--salvia .tarjeta__cuerpo { background: var(--salvia); }
 .tarjeta--bosque .tarjeta__cuerpo { background: var(--bosque); color: #fff; }
 .tarjeta--bosque .tarjeta__cuerpo p { color: #E4EBE6; }
+/* Servicio único: una sola tarjeta ancha */
+.tarjeta--ancha { max-width: 52rem; margin-inline: auto; }
+.tarjeta--ancha .tarjeta__cuerpo { gap: var(--e-2); padding: var(--e-5) var(--e-4); }
+.tarjeta--ancha .tarjeta__cuerpo h3 { font-size: var(--t-xl); }
+.tarjeta--ancha .tarjeta__cuerpo p { flex: none; font-size: var(--t-base); max-width: 44rem; }
 
 
 /* ---------- Dos columnas ---------- */
