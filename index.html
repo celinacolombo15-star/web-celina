@@ -384,7 +384,7 @@
         ];
         if (dato("rubro")) lineas.push("Rubro: " + dato("rubro"));
         lineas.push("Qué necesito: " + (servicios.length ? servicios.join(", ") : "Todavía no sé"));
-        lineas.push("Resultados que busco: " + dato("presupuesto"));
+        lineas.push("Servicio que busco: " + dato("presupuesto"));
         lineas.push("", "Sobre mi proyecto:", dato("mensaje"));
 
         var url = "https://wa.me/" + WHATSAPP + "?text=" + encodeURIComponent(lineas.join("\n"));
