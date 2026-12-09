@@ -19,6 +19,7 @@ Información acumulada sobre el sitio de Celina Colombo. Se actualiza cada vez q
 - La versión anterior de 5 páginas quedó congelada en la rama `backup-5-paginas` y en el tag `v1-multipagina` (commit 57572e2). No tocarlos.
 
 ## Contenido
+- Matafuegos (09/12/2026): campaña de reconocimiento en Meta Ads, abril de 2026. Datos reales del Administrador de anuncios: 22.719 personas alcanzadas (97% del público objetivo local), inversión $17.957,51, $790,42 cada mil personas, 38.490 impresiones, frecuencia 1,7. En la web van en negrita "22.719 personas" y "$17.957".
 - Aviso de arriba (09/12/2026): "Estoy sumando proyectos para 2027. Escribime y charlamos".
 - Sobre mí (09/12/2026): se sacaron la frase "Hoy me enfoco en crear estrategias únicas…" y la etiqueta tachada "fórmulas definitivas"; el texto termina en "…hasta el último detalle." Rubros: indumentaria, marca personal, cuidado personal, gastronomía, turismo, industria y pymes.
 - Formulario (09/12/2026): la pregunta del select es "¿Qué tipo de servicio buscás? (opcional)", con las mismas opciones de antes; en el WhatsApp sale como "Servicio que busco:".
@@ -212,11 +213,11 @@ Información acumulada sobre el sitio de Celina Colombo. Se actualiza cada vez q
                 </div>
                 <div>
                   <h4>Estrategia y ejecución</h4>
-                  <p>Posicionamiento por autoridad técnica: taller propio y capacidad para licitaciones de gran escala. Campañas de Meta Ads enfocadas en consultas B2B, sin saturar.</p>
+                  <p>Posicionamiento por autoridad técnica: taller propio y capacidad para licitaciones de gran escala. Campaña de reconocimiento en Meta Ads para llegar a todo el público local, sin saturar.</p>
                 </div>
                 <div>
                   <h4>Impacto y entregables</h4>
-                  <p><strong>97% del público objetivo local</strong> alcanzado (más de 22.200 personas), piezas institucionales y estructura de publicidad en Meta Ads.</p>
+                  <p>97% del público objetivo local alcanzado: <strong>22.719 personas</strong> en Tandil con una inversión de <strong>$17.957</strong> (abril de 2026). Menos de $800 cada mil personas y una frecuencia de 1,7. Piezas institucionales y estructura de publicidad en Meta Ads.</p>
                 </div>
               </div>
             </article>
