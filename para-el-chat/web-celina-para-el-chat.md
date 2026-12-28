@@ -19,7 +19,7 @@ Información acumulada sobre el sitio de Celina Colombo. Se actualiza cada vez q
 - La versión anterior de 5 páginas quedó congelada en la rama `backup-5-paginas` y en el tag `v1-multipagina` (commit 57572e2). No tocarlos.
 
 ## Contenido
-- Matafuegos: campaña de reconocimiento en Meta Ads, abril de 2026. Datos reales del Administrador de anuncios: 22.719 personas alcanzadas, inversión $17.957,51, 38.490 impresiones, frecuencia 1,7. Ojo: $790,42 es el costo cada mil personas alcanzadas, NO el CPM (el CPM, sobre impresiones, es de unos $467). En la web va "$790 cada mil personas alcanzadas" (28/12/2026).
+- Matafuegos: campaña de reconocimiento en Meta Ads, abril de 2026. Datos reales del Administrador de anuncios: 22.719 personas alcanzadas, inversión $17.957,51, 38.490 impresiones, frecuencia 1,7. Ojo: $790,42 es el costo cada mil personas alcanzadas, NO el CPM (el CPM, sobre impresiones, es de unos $467). En la web va "$467 CPM promedio optimizado" (elegido por Celina, 28/12/2026).
 - Aviso de arriba (09/12/2026): "Estoy sumando proyectos para 2027. Escribime y charlamos".
 - Sobre mí (09/12/2026): se sacaron la frase "Hoy me enfoco en crear estrategias únicas…" y la etiqueta tachada "fórmulas definitivas"; después de "…hasta el último detalle." va un párrafo sobre el trabajo actual: contenido y estrategias digitales para marcas comerciales e institucionales, sin nombrar agencias (28/12/2026). Rubros: indumentaria, marca personal, cuidado personal, gastronomía, turismo, industria y pymes.
 - Formulario (09/12/2026): la pregunta del select es "¿Qué tipo de servicio buscás? (opcional)", con las mismas opciones de antes; en el WhatsApp sale como "Servicio que busco:".
@@ -204,7 +204,7 @@ Información acumulada sobre el sitio de Celina Colombo. Se actualiza cada vez q
               <ul class="caso__bloque caso__bloque--metricas">
                 <li><strong>22.719</strong> <span>personas alcanzadas en Tandil y zona</span></li>
                 <li><strong>38.490</strong> <span>impresiones totales</span></li>
-                <li><strong>$790</strong> <span>cada mil personas alcanzadas</span></li>
+                <li><strong>$467</strong> <span>CPM promedio optimizado</span></li>
               </ul>
             </div>
           </article>
