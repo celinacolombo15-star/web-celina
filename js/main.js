@@ -1,4 +1,4 @@
-// Menú mobile, año del footer y fotos o videos pendientes.
+// Menú mobile, año del footer y fotos pendientes y carrusel de casos.
 (function () {
   "use strict";
 
@@ -57,12 +57,50 @@
     else img.addEventListener("error", ocultar);
   });
 
-  // ---------- Reels de los casos que todavía no están en img/ ----------
-  // Si el .mp4 no existe, se oculta y queda el fondo cuadriculado con el logo centrado.
-  Array.prototype.forEach.call(document.querySelectorAll(".fotograma__cuadro video"), function (video) {
-    function ocultar() { video.classList.add("sin-video"); }
-    if (video.error || video.networkState === video.NETWORK_NO_SOURCE) ocultar();
-    else video.addEventListener("error", ocultar);
+  // ---------- Mini-carrusel de casos ----------
+  Array.prototype.forEach.call(document.querySelectorAll("[data-carrusel]"), function (caso) {
+    var pista = caso.querySelector(".carrusel__pista");
+    var flechas = caso.querySelectorAll("[data-paso]");
+    var placas = caso.querySelectorAll("[data-placa]");
+    var ultima = pista.children.length - 1;
+    var sinMovimiento = window.matchMedia("(prefers-reduced-motion: reduce)");
+    var indice = 0;
+    var espera;
+
+    // Actualiza flechas e indicadores.
+    function marcar(n) {
+      indice = n;
+      Array.prototype.forEach.call(placas, function (b) {
+        if (Number(b.dataset.placa) === n) b.setAttribute("aria-current", "true");
+        else b.removeAttribute("aria-current");
+      });
+      Array.prototype.forEach.call(flechas, function (b) {
+        var destino = n + Number(b.dataset.paso);
+        b.disabled = destino < 0 || destino > ultima;
+      });
+    }
+
+    function irA(n) {
+      n = Math.max(0, Math.min(ultima, n));
+      marcar(n);
+      pista.scrollTo({ left: pista.children[n].offsetLeft, behavior: sinMovimiento.matches ? "auto" : "smooth" });
+    }
+
+    Array.prototype.forEach.call(flechas, function (b) {
+      b.addEventListener("click", function () { irA(indice + Number(b.dataset.paso)); });
+    });
+    Array.prototype.forEach.call(placas, function (b) {
+      b.addEventListener("click", function () { irA(Number(b.dataset.placa)); });
+    });
+    // Al deslizar con el dedo: recién cuando el movimiento termina, para no interrumpirlo.
+    pista.addEventListener("scroll", function () {
+      clearTimeout(espera);
+      espera = setTimeout(function () {
+        var n = Math.round(pista.scrollLeft / pista.clientWidth) || 0;
+        if (n !== indice) marcar(n);
+      }, 120);
+    }, { passive: true });
+    marcar(0);
   });
 
   // El formulario de contacto (WhatsApp) está en un script al final de index.html.

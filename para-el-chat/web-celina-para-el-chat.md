@@ -19,20 +19,20 @@ Información acumulada sobre el sitio de Celina Colombo. Se actualiza cada vez q
 - La versión anterior de 5 páginas quedó congelada en la rama `backup-5-paginas` y en el tag `v1-multipagina` (commit 57572e2). No tocarlos.
 
 ## Contenido
-- Matafuegos (09/12/2026): campaña de reconocimiento en Meta Ads, abril de 2026. Datos reales del Administrador de anuncios: 22.719 personas alcanzadas (97% del público objetivo local), inversión $17.957,51, $790,42 cada mil personas, 38.490 impresiones, frecuencia 1,7. En la web van en negrita "22.719 personas" y "$17.957".
+- Matafuegos: campaña de reconocimiento en Meta Ads, abril de 2026. Datos reales del Administrador de anuncios: 22.719 personas alcanzadas, inversión $17.957,51, 38.490 impresiones, frecuencia 1,7. Ojo: $790,42 es el costo cada mil personas alcanzadas, NO el CPM (el CPM, sobre impresiones, es de unos $467). En la web va "$790 cada mil personas alcanzadas" (28/12/2026).
 - Aviso de arriba (09/12/2026): "Estoy sumando proyectos para 2027. Escribime y charlamos".
-- Sobre mí (09/12/2026): se sacaron la frase "Hoy me enfoco en crear estrategias únicas…" y la etiqueta tachada "fórmulas definitivas"; el texto termina en "…hasta el último detalle." Rubros: indumentaria, marca personal, cuidado personal, gastronomía, turismo, industria y pymes.
+- Sobre mí (09/12/2026): se sacaron la frase "Hoy me enfoco en crear estrategias únicas…" y la etiqueta tachada "fórmulas definitivas"; después de "…hasta el último detalle." va un párrafo sobre el trabajo actual: contenido y estrategias digitales para marcas comerciales e institucionales, sin nombrar agencias (28/12/2026). Rubros: indumentaria, marca personal, cuidado personal, gastronomía, turismo, industria y pymes.
 - Formulario (09/12/2026): la pregunta del select es "¿Qué tipo de servicio buscás? (opcional)", con las mismas opciones de antes; en el WhatsApp sale como "Servicio que busco:".
 - No usar "documental" ni "mirada documental" (09/12/2026): puede sonar aburrido y el contenido es para que funcione en redes. En su lugar usar frases que ya están en la web: "estética cinematográfica" o "sin poses forzadas".
 - Al pedir cambios de servicio o enfoque, Celina prefiere reutilizar textos existentes (reordenar, fusionar, recortar) antes que escribir nuevos; si falta una frase, marcar [FALTA TEXTO] y avisar. Mostrar "texto actual → texto propuesto" y esperar su ok.
 - "Negocio" y "marca" (09/12/2026): Celina trabaja sobre todo con negocios locales, que muchas veces no son marcas. Mezclar las dos palabras según el contexto y, ante la duda, preferir "negocio". "Marca" queda para lo propio de una marca (coherencia de marca, marca personal, marca nacional, logos).
 - Nunca usar la palabra "pauta" (08/12/2026): decir "publicidad digital" o "publicidad en Meta Ads", según el contexto. Aplica a la web y a cualquier texto. Excepción aprobada por Celina (09/12/2026): la etiqueta del paso 3 "Lo pauto y te muestro los números".
-- Servicio único (09/12/2026): la landing se centra en Publicidad en Meta Ads con contenido audiovisual propio. En Qué hago hay una sola tarjeta ancha, "Contenido audiovisual y Meta Ads", armada con los textos que ya existían: cómo arranca (entrevista en profundidad, tiempo en tu espacio y análisis de redes, competencia y público), las piezas de contenido y las campañas con reporte mensual. "Diagnóstico y estrategia" ya no es un servicio aparte. Los tres párrafos van como pasos numerados (estilo .embudo): 1. Entiendo tu negocio, 2. Lo filmo, 3. Lo pauto y te muestro los números. Título de la sección: "Ordenamos qué decir, lo filmamos sin poses forzadas y lo llevamos a quien te está buscando."; subtítulo: "Un sistema pensado para proyectos con identidad propia."
-- Decisión 05/12/2026: ya no se ofrece Community Management. No volver a incluirlo en ningún texto (tampoco "Social Media Manager").
+- Servicio único (09/12/2026): la landing se centra en Publicidad en Meta Ads con contenido audiovisual propio. En Qué hago hay una sola tarjeta ancha, "Contenido audiovisual y Meta Ads", armada con los textos que ya existían: cómo arranca (entrevista en profundidad, tiempo en tu espacio y análisis de redes, competencia y público), las piezas de contenido y las campañas con reporte mensual. "Diagnóstico y estrategia" ya no es un servicio aparte. Los tres párrafos van como pasos numerados (estilo .embudo): 1. Entiendo tu negocio, 2. Lo filmo ("Piezas audiovisuales y creativos diseñados para frenar el scroll…"; "sin poses forzadas" queda solo en el título de la sección), 3. Lo pauto y te muestro los números, 4. Programación y publicación mensual opcional (28/12/2026). Título de la sección: "Ordenamos qué decir, lo filmamos sin poses forzadas y lo llevamos a quien te está buscando."; subtítulo: "Un sistema pensado para proyectos con identidad propia."
+- Decisión 05/12/2026: ya no se ofrece Community Management. No volver a incluirlo en ningún texto (tampoco "Social Media Manager"). Lo único que se ofrece de esa parte, como opcional, es la programación y publicación mensual para quien no tiene equipo interno (28/12/2026).
 - Sin testimonios (decisión 05/12/2026): se sacaron de la Home y de Casos.
-- Casos reales: Matafuegos Tandil (Industria y Seguridad B2B, en curso), 47 Street Tandil (Retail y Moda Juvenil), Foto Ya Verano, Mar del Plata (Lanzamiento de Marca y Turismo, temporada nov. 2025 – ene. 2026). Cada caso: El desafío / Estrategia y ejecución / Impacto y entregables. La lista "Marcas con las que trabajé" va arriba de todo en Casos (ya no está en la Home); abajo, los casos desarrollados con recuadro chico (4:1) que muestra un fragmento de Reel en loop, sin audio (img/reel-matafuegos.mp4, img/reel-47street.mp4, img/reel-fotoya.mp4). Si el video todavía no está en img/, se oculta y queda el fondo cuadriculado con el logo centrado; con video, el logo va a la esquina inferior izquierda.
+- Casos reales (28/12/2026): grilla de 3 tarjetas con imagen 4:5, etiqueta de rol, título, bajada corta y bloque de datos en CSS. 1. Matafuegos Tandil (3 métricas), 2. Herrería El Cerro (3 pilares del sistema: 01, 02, 03), 3. 47 Street Tandil (mini-carrusel con dos placas). Sin logos sueltos, sin capturas de Ads Manager y sin videos. Foto Ya Verano salió de Casos.
 - Logotipo de texto: "CELINA COLOMBO" (en mayúsculas, serif), en el menú y el footer. Marca personal, no "Doble Hemisferio".
-- En el formulario, "¿Qué necesitás hoy?" tiene dos opciones: "Contenido audiovisual" y "Publicidad en Meta Ads".
+- En el formulario, "¿Qué necesitás hoy?" tiene tres opciones: "Contenido audiovisual", "Publicidad en Meta Ads" y "Programación y publicación" (28/12/2026).
 - Diferencial: análisis sociológico + estética cinematográfica, enfocado en negocios construidos sobre la base de lo humano ("no vendo packs de contenido").
 - Footer sin Instagram: solo WhatsApp (pestaña nueva) y mail.
 - Contacto: Celina Colombo, tel/WhatsApp 249 452-3694 (+54 9 249 452-3694), celina.colombo15@gmail.com, Tandil.
@@ -53,20 +53,22 @@ Información acumulada sobre el sitio de Celina Colombo. Se actualiza cada vez q
 - HTML + CSS + JS sin frameworks: `css/styles.css`, `js/main.js`, `img/` para fotos.
 - Formulario de contacto (08/12/2026): nombre, marca o Instagram, rubro (opcional), qué necesita (casillas, se pueden marcar varios servicios), presupuesto mensual estimado (opcional: Prefiero charlarlo primero / Solo producción puntual / Inversión inicial / marca chica / Plan integral mensual) y mensaje. Queda preparado para sumar un cotizador más adelante. Abre WhatsApp en pestaña nueva con el mensaje armado; el script está dentro de `contacto.html`.
 - Vista previa local: servidor PowerShell `.claude/serve.ps1` (configuración `web-celina` en `.claude/launch.json`), en http://localhost:8080.
+- Carrusel de 47 Street: se desliza con el dedo (scroll-snap); flechas y lista de placas se manejan en `js/main.js` (atributo `data-carrusel`).
 
 ## Preferencias de trabajo
 - Responder siempre en español.
 - Cambiar solo lo que Celina indica; todo lo demás queda igual.
 
 ## Decisiones y pendientes
-- Logos de casos cargados (05/12/2026): logo-matafuegos.png, logo-fotoya.png y logo-47street.png (este venía en blanco sobre transparente con una capa "COMODO STAMP" de más; se dejó solo "47 STREET" en oscuro).
+- Los logos de casos (img/logo-*.png) ya no se muestran en la web; los archivos siguen en img/.
+- Imágenes de casos (28/12/2026): img/matafuegos-tandil.jpg, img/el-cerro-herreria.jpg, img/47-street-1.jpg y img/47-street-2.jpg, en 900×1125 (4:5). Los originales están en la raíz (con doble extensión, ej. .jpg.png) y no se suben a GitHub.
 - img/caso-fotoya.jpg (Celina en la playa con su cámara; es el mismo archivo que foto-mia-grabando.webp) es la foto del bloque Sobre mí, en 4:3.
-- Reels de los casos (08/12/2026): se probaron fragmentos de los Reels originales, pero no son cinematográficos y contradicen lo que promete la web, así que se sacaron. Los casos muestran el logo centrado sobre el fondo cuadriculado. El código de video sigue en casos.html: si se guarda img/reel-*.mp4, aparece solo. Los recortes quedaron en la raíz (recorte-reel-*.mp4) y los originales también, sin subir a GitHub.
+- Reels de los casos (08/12/2026): se probaron fragmentos de los Reels originales, pero no son cinematográficos y contradicen lo que promete la web. El código de video se eliminó el 28/12/2026. Los recortes (recorte-reel-*.mp4) y los originales siguen en la raíz, sin subir a GitHub.
 - Plan para material audiovisual: 1) filmar B-roll nuevo en Matafuegos (proyecto en curso) con cámara y luz natural; 2) pieza propia de portfolio con un negocio de Tandil con oficio (filmar gratis a cambio de mostrarlo); 3) pedir permiso a la agencia para mostrar fragmentos de los Reels con cámara hechos para sus clientes. Cuando haya material nuevo, puede reemplazar al video de Servicios o sumarse a los casos.
 - ffmpeg está instalado en esta compu (winget, Gyan.FFmpeg) para preparar videos.
 - Video de contenido (08/12/2026): img/video-contenido.mp4 está en el repo pero la landing no lo muestra (las tarjetas de Qué hago no llevan foto ni video). Es img/video-contenido.mp4, un loop de 16 s sin audio con 9 cortes de 1,8 s que alternan larroude.mp4 (cartel, llaves, autos, pared Renault, taller) con tomas solo de escenario de indica-site.mp4 (show en la Fiesta del Queso; sin el backstage de los músicos). Recortado a 4:3 (960×720), 2 MB. Los originales quedan en la raíz, sin subir.
 - Simplificación (08/12/2026): cada página cuenta una sola cosa y la historia de Celina vive solo en Sobre mí. Inicio tiene una franja corta "Sobre mí" (foto cuadrada chica + "Miro las redes como socióloga y las filmo como realizadora" + botón "Conocé más sobre mí"). Se sacó "Cómo trabajo" de Sobre mí (repetía los servicios) y "Nombre" del recuadro de Contacto. Evitar repetir contenido entre páginas.
-- Textos acortados (08/12/2026): Servicios y Casos quedaron en versión corta (frases breves, cifras de impacto en negrita). La bajada de Servicios ("Diagnóstico, producción y publicidad digital…") no se toca. Casos abre con una fila de 3 logos que llevan a cada caso.
+- Textos acortados (08/12/2026): Servicios y Casos quedaron en versión corta (frases breves, cifras de impacto en negrita). La bajada de Servicios ("Diagnóstico, producción y publicidad digital…") no se toca.
 - Sin repeticiones entre Inicio y Servicios (08/12/2026): en Inicio, la bajada de servicios y las tarjetas 2 y 3 son ganchos cortos propios (no repiten las listas de servicios.html); el sticker del hero dice "Enfoque sociológico". En "Con qué trabajo" la pauta es solo Meta Ads (se sacó Google Ads). El menú cambia a escritorio en 900px, igual en CSS y JS.
 
 
@@ -146,8 +148,9 @@ Información acumulada sobre el sitio de Celina Colombo. Se actualiza cada vez q
             <h3>Contenido audiovisual y Meta Ads</h3>
             <ol class="embudo pasos">
               <li><div><h4>Entiendo tu negocio</h4><p>Entrevista en profundidad, tiempo en tu espacio y análisis de tus redes, tu competencia y tu público.</p></div></li>
-              <li><div><h4>Lo filmo</h4><p>Piezas de contenido sin poses forzadas: filmo lo que hacen, el equipo y el espacio. Grabo y edito cuidando los detalles, y no hace falta que salgas en cámara.</p></div></li>
+              <li><div><h4>Lo filmo</h4><p>Piezas audiovisuales y creativos diseñados para frenar el scroll, mostrar el valor real de tu marca y convertir visitas en consultas.</p></div></li>
               <li><div><h4>Lo pauto y te muestro los números</h4><p>Campañas en Facebook e Instagram con el objetivo justo, optimización continua y un reporte mensual claro: cuánto invertiste, cuántas consultas o ventas lograste y cuánto costó cada una.</p></div></li>
+              <li><div><h4>Programación y publicación mensual opcional</h4><p>Si no tenés equipo interno, dejamos todo el calendario armado y publicado para que no tengas que ocuparte de la parte operativa.</p></div></li>
             </ol>
           </div>
         </article>
@@ -167,6 +170,7 @@ Información acumulada sobre el sitio de Celina Colombo. Se actualiza cada vez q
           <h2 id="t-sobre">De la sociología a la cámara</h2>
           <p>Me formé en Sociología en la Universidad Nacional de Mar del Plata. Cinco años aprendiendo a observar cómo se comporta la gente, qué consume y por qué. Hoy aplico esa mirada para entender a quién le habla cada marca antes de decidir qué publicar.</p>
           <p>Complementé esa base con la carrera de Marketing Digital y Publicidad en CoderHouse y experiencia en producción fotográfica y gráfica, donde aprendí a cuidar la estética hasta el último detalle.</p>
+          <p>Actualmente trabajo produciendo contenido y estrategias digitales para marcas comerciales e institucionales. Sumo esa experiencia real en el mercado local a mi formación en Sociología y publicidad.</p>
 
           <h3 class="sobre-mi__subtitulo">Con qué trabajo</h3>
           <ul class="datos">
@@ -188,93 +192,58 @@ Información acumulada sobre el sitio de Celina Colombo. Se actualiza cada vez q
           <h2 id="t-casos">Marcas con las que trabajé</h2>
           <p class="bajada">Tres negocios reales: qué necesitaban, cómo lo encaramos y qué resultados dejó el trabajo.</p>
         </div>
-        <ul class="casos-logos">
-          <li><a href="#caso-matafuegos"><img src="img/logo-matafuegos.png" alt="Matafuegos Tandil"></a></li>
-          <li><a href="#caso-47street"><img src="img/logo-47street.png" alt="47 Street Tandil"></a></li>
-          <li><a href="#caso-fotoya"><img src="img/logo-fotoya.png" alt="Foto Ya Verano"></a></li>
-        </ul>
+        <div class="casos-grilla">
+          <article class="caso" id="caso-matafuegos" aria-labelledby="t-caso1">
+            <div class="caso__foto">
+              <img src="img/matafuegos-tandil.jpg" alt="Placa de Matafuegos Tandil: «¿Salís a la ruta? Que tu seguridad no se quede en el garaje», con un auto y equipaje de vacaciones" width="900" height="1125" loading="lazy">
+            </div>
+            <div class="caso__cuerpo">
+              <p class="caso__etiquetas"><span class="etiqueta">Estrategia + Meta Ads + Posicionamiento B2B</span></p>
+              <h3 class="caso__titulo" id="t-caso1">Matafuegos Tandil</h3>
+              <p class="caso__bajada">Campaña de reconocimiento y segmentación local para posicionar servicios técnicos y certificación preventiva ante empresas, comercios y consorcios.</p>
+              <ul class="caso__bloque caso__bloque--metricas">
+                <li><strong>22.719</strong> <span>personas alcanzadas en Tandil y zona</span></li>
+                <li><strong>38.490</strong> <span>impresiones totales</span></li>
+                <li><strong>$790</strong> <span>cada mil personas alcanzadas</span></li>
+              </ul>
+            </div>
+          </article>
 
-        <div class="casos-lista">
-            <article class="caso" id="caso-matafuegos" aria-labelledby="t-caso1">
-              <figure class="fotograma">
-                <div class="fotograma__cuadro">
-                  <video src="img/reel-matafuegos.mp4" autoplay muted loop playsinline preload="metadata" aria-label="Fragmento de un Reel para Matafuegos Tandil"></video>
-                  <img class="caso__logo" src="img/logo-matafuegos.png" alt="Logo de Matafuegos Tandil">
-                </div>
-              </figure>
-              <div>
-                <p class="caso__etiquetas"><span class="etiqueta">Caso 01</span><span class="etiqueta">Industria y Seguridad B2B</span><span class="etiqueta etiqueta--lima">Proyecto en curso</span></p>
-                <h3 class="caso__titulo" id="t-caso1">Matafuegos Tandil</h3>
-              </div>
-              <div class="caso__detalle">
-                <div>
-                  <h4>El desafío</h4>
-                  <p>Profesionalizar la presencia digital de una PyME familiar con 10 años en Tandil y diferenciar su certificación oficial (Sello IRAM, Norma 3517-II) de la competencia informal.</p>
-                </div>
-                <div>
-                  <h4>Estrategia y ejecución</h4>
-                  <p>Posicionamiento por autoridad técnica: taller propio y capacidad para licitaciones de gran escala. Campaña de reconocimiento en Meta Ads para llegar a todo el público local, sin saturar.</p>
-                </div>
-                <div>
-                  <h4>Impacto y entregables</h4>
-                  <p>97% del público objetivo local alcanzado: <strong>22.719 personas</strong> en Tandil con una inversión de <strong>$17.957</strong> (abril de 2026). Menos de $800 cada mil personas y una frecuencia de 1,7. Piezas institucionales y estructura de publicidad en Meta Ads.</p>
-                </div>
-              </div>
-            </article>
+          <article class="caso" id="caso-el-cerro" aria-labelledby="t-caso2">
+            <div class="caso__foto">
+              <img src="img/el-cerro-herreria.jpg" alt="Foto de catálogo de Herrería El Cerro: mueble de hierro y madera con cajones, puertas y botellero" width="900" height="1125" loading="lazy">
+            </div>
+            <div class="caso__cuerpo">
+              <p class="caso__etiquetas"><span class="etiqueta">Estrategia de Embudo + Foto de Producto + Meta Ads</span></p>
+              <h3 class="caso__titulo" id="t-caso2">Herrería El Cerro</h3>
+              <p class="caso__bajada">Transformación de un taller artesanal en una vitrina digital pensada para captar consultas de proyectos a medida.</p>
+              <ol class="caso__bloque">
+                <li><b aria-hidden="true">01</b> <span>Testeo orgánico en Reels de taller y proceso</span></li>
+                <li><b aria-hidden="true">02</b> <span>Foto de catálogo con fondo desenfocado para elevar percepción de valor</span></li>
+                <li><b aria-hidden="true">03</b> <span>Embudo en Meta Ads (Alcance en Tandil + Retargeting directo a WhatsApp)</span></li>
+              </ol>
+            </div>
+          </article>
 
-            <article class="caso" id="caso-47street" aria-labelledby="t-caso2">
-              <figure class="fotograma">
-                <div class="fotograma__cuadro">
-                  <video src="img/reel-47street.mp4" autoplay muted loop playsinline preload="metadata" aria-label="Fragmento de un Reel para 47 Street Tandil"></video>
-                  <img class="caso__logo" src="img/logo-47street.png" alt="Logo de 47 Street Tandil">
-                </div>
-              </figure>
-              <div>
-                <p class="caso__etiquetas"><span class="etiqueta">Caso 02</span><span class="etiqueta">Retail y Moda Juvenil</span></p>
-                <h3 class="caso__titulo" id="t-caso2">47 Street Tandil</h3>
+          <article class="caso" id="caso-47street" aria-labelledby="t-caso3" data-carrusel>
+            <div class="caso__foto">
+              <div class="carrusel__pista" id="placas-47street" tabindex="0" role="group" aria-label="Placas de 47 Street, deslizá para ver las dos">
+                <img src="img/47-street-1.jpg" alt="Placa de 47 Street: campera inflable violeta sobre un paisaje serrano con escarcha" width="900" height="1125" loading="lazy">
+                <img src="img/47-street-2.jpg" alt="Placa de 47 Street: buzo con capucha y estrellas sobre el mismo paisaje serrano" width="900" height="1125" loading="lazy">
               </div>
-              <div class="caso__detalle">
-                <div>
-                  <h4>El desafío</h4>
-                  <p>Mantener vigente una marca nacional de indumentaria juvenil, adaptada al público de Tandil.</p>
-                </div>
-                <div>
-                  <h4>Estrategia y ejecución</h4>
-                  <p>Lanzamientos de temporada, observación del consumo juvenil en el local y Reels para adolescentes, sin perder la coherencia de marca.</p>
-                </div>
-                <div>
-                  <h4>Impacto y entregables</h4>
-                  <p>Producción audiovisual en el local, cobertura de cada colección y comunicación orgánica con identidad local.</p>
-                </div>
-              </div>
-            </article>
-
-            <article class="caso" id="caso-fotoya" aria-labelledby="t-caso3">
-              <figure class="fotograma">
-                <div class="fotograma__cuadro">
-                  <video src="img/reel-fotoya.mp4" autoplay muted loop playsinline preload="metadata" aria-label="Fragmento de un Reel para Foto Ya Verano"></video>
-                  <img class="caso__logo" src="img/logo-fotoya.png" alt="Logo de Foto Ya Verano">
-                </div>
-              </figure>
-              <div>
-                <p class="caso__etiquetas"><span class="etiqueta">Caso 03</span><span class="etiqueta">Lanzamiento de Marca y Turismo</span><span class="etiqueta etiqueta--lima">Temporada Nov. 2025 – Ene. 2026</span></p>
-                <h3 class="caso__titulo" id="t-caso3">Foto Ya Verano <span class="caso__lugar">(Mar del Plata)</span></h3>
-              </div>
-              <div class="caso__detalle">
-                <div>
-                  <h4>El desafío</h4>
-                  <p>Lanzar desde cero un servicio de fotografía turística en Mar del Plata y conseguir reservas durante la temporada.</p>
-                </div>
-                <div>
-                  <h4>Estrategia y ejecución</h4>
-                  <p>Identidad visual para generar confianza, Reels del detrás de escena y Meta Ads para turistas y residentes.</p>
-                </div>
-                <div>
-                  <h4>Impacto y entregables</h4>
-                  <p><strong>Más de 39.000 visualizaciones y 34.500 cuentas</strong> en el primer mes. Branding completo, piezas audiovisuales y publicidad en Meta Ads.</p>
-                </div>
-              </div>
-            </article>
+              <button class="carrusel__flecha carrusel__flecha--ant" type="button" data-paso="-1" aria-controls="placas-47street" aria-label="Placa anterior"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M15 5l-7 7 7 7"/></svg></button>
+              <button class="carrusel__flecha carrusel__flecha--sig" type="button" data-paso="1" aria-controls="placas-47street" aria-label="Placa siguiente"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 5l7 7-7 7"/></svg></button>
+            </div>
+            <div class="caso__cuerpo">
+              <p class="caso__etiquetas"><span class="etiqueta">Dirección de Arte + Fotomontaje + Diseño Editorial</span></p>
+              <h3 class="caso__titulo" id="t-caso3">47 Street Tandil</h3>
+              <p class="caso__bajada">Concepto visual y composición de producto contextualizada en paisaje serrano para lanzamiento de temporada en redes.</p>
+              <ul class="caso__bloque caso__bloque--placas" aria-label="Elegir placa">
+                <li><button type="button" data-placa="0" aria-controls="placas-47street" aria-current="true"><b aria-hidden="true">01</b> <span>Campera inflable</span></button></li>
+                <li><button type="button" data-placa="1" aria-controls="placas-47street"><b aria-hidden="true">02</b> <span>Buzo con capucha</span></button></li>
+              </ul>
+            </div>
+          </article>
         </div>
       </div>
     </section>
@@ -315,6 +284,7 @@ Información acumulada sobre el sitio de Celina Colombo. Se actualiza cada vez q
               <div class="opciones">
                   <label class="opcion"><input type="checkbox" name="servicios" value="Contenido audiovisual"><span>Contenido audiovisual</span></label>
                 <label class="opcion"><input type="checkbox" name="servicios" value="Publicidad en Meta Ads"><span>Publicidad en Meta Ads</span></label>
+                <label class="opcion"><input type="checkbox" name="servicios" value="Programación y publicación"><span>Programación y publicación</span></label>
               </div>
             </fieldset>
   
@@ -757,8 +727,7 @@ a:hover { color: var(--bosque-hover); text-decoration-thickness: 2px; }
   background-size: 20px 20px;
   color: var(--bosque);
 }
-.fotograma__cuadro img,
-.fotograma__cuadro video { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; }
+.fotograma__cuadro img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; }
 .fotograma__marcador {
   font-family: var(--f-mono); font-size: var(--t-xs);
   text-align: center; padding: var(--e-1) var(--e-2);
@@ -939,67 +908,97 @@ section[id], .caso { scroll-margin-top: 6.5rem; }
 .pasos h4 { margin: 0.4rem 0 0.25rem; }
 
 /* ---------- Casos ---------- */
+/* Celular: apiladas. Tablet: foto al costado. Escritorio: tres columnas con las filas alineadas. */
+.casos-grilla { display: grid; gap: var(--e-3); }
 .caso {
-  display: grid; gap: var(--e-3);
-  padding: var(--e-3);
-  margin-bottom: var(--e-4);
+  display: grid; min-width: 0;
   background: var(--superficie);
   border: 1.5px solid var(--linea);
   border-radius: var(--radio);
+  overflow: hidden;
 }
-@media (min-width: 768px) { .caso { padding: var(--e-4); } }
-.caso .fotograma__cuadro { aspect-ratio: 5 / 2; }
-@media (min-width: 768px) { .caso .fotograma__cuadro { aspect-ratio: 4 / 1; } }
-/* Logo de la marca: centrado, sin ocupar todo el recuadro */
-.fotograma__cuadro img.caso__logo {
-  position: absolute; inset: auto; z-index: 1;
-  left: 50%; top: 50%; transform: translate(-50%, -50%);
-  width: auto; height: 70%; max-width: 40%;
-  object-fit: contain;
-  background: var(--superficie);
-  border: 1.5px solid var(--linea);
-  border-radius: var(--radio-chico);
-  padding: 0.6rem 1rem;
+.caso__foto {
+  position: relative; min-width: 0;
+  aspect-ratio: 4 / 5; overflow: hidden;
+  background: var(--salvia);
+  border-bottom: 1.5px solid var(--linea);
 }
-/* Si el caso ya tiene foto o video, el logo pasa a la esquina para no taparlo */
-.fotograma__cuadro:has(img:not(.caso__logo):not(.sin-foto)) img.caso__logo,
-.fotograma__cuadro:has(video:not(.sin-video)) img.caso__logo {
-  left: var(--e-2); top: auto; bottom: var(--e-2); transform: none;
-  height: 42%; max-width: 40%; padding: 0.4rem 0.7rem;
-}
-.caso__rubro { margin-bottom: var(--e-1); }
-.caso__detalle { display: grid; gap: var(--e-3); }
-@media (min-width: 768px) { .caso__detalle { grid-template-columns: repeat(3, 1fr); } }
-.caso__detalle h4 { font-family: var(--f-mono); font-size: var(--t-xs); text-transform: uppercase; letter-spacing: 0.06em; margin-bottom: var(--e-1); }
-.caso__detalle p { color: var(--texto-2); margin: 0; }
+.caso__foto img { display: block; width: 100%; height: 100%; object-fit: cover; }
+.caso__cuerpo { display: grid; gap: var(--e-2); align-content: start; min-width: 0; padding: var(--e-3); }
+.caso__etiquetas { margin: 0; }
+.caso__titulo { font-size: 1.75rem; margin: 0; }
+.caso__bajada { margin: 0; color: var(--texto-2); font-size: 0.95rem; }
 
-.caso__etiquetas { display: flex; flex-wrap: wrap; gap: var(--e-1); margin-bottom: var(--e-2); }
-.caso__titulo { font-size: var(--t-2xl); margin: 0; }
-.casos-lista { margin-top: var(--e-5); }
-.caso__lugar { font-family: var(--f-sans); font-size: 0.5em; color: var(--texto-2); letter-spacing: 0; white-space: nowrap; }
-/* Si la foto todavía no está cargada en img/, se oculta y queda el fondo cuadriculado */
-.fotograma__cuadro img.sin-foto,
-.fotograma__cuadro video.sin-video { display: none; }
-
-/* ---------- Casos: fila de logos ---------- */
-.casos-logos {
-  list-style: none; padding: 0; margin: 0;
-  display: grid; grid-template-columns: repeat(3, 1fr); gap: var(--e-2);
-}
-.casos-logos a {
-  display: flex; align-items: center; justify-content: center;
-  height: 100%; min-height: 6rem; padding: var(--e-2);
-  background: var(--superficie);
+/* Bloque de datos: mono, borde fino y acento lima */
+.caso__bloque {
+  list-style: none; margin: var(--e-1) 0 0; padding: 0;
+  display: grid;
   border: 1.5px solid var(--linea); border-radius: var(--radio-chico);
-  transition: transform 0.2s ease, background-color 0.2s ease;
+  overflow: hidden;
+  font-family: var(--f-mono); font-size: 0.8125rem; line-height: 1.45;
 }
-.casos-logos a:hover, .casos-logos a:focus-visible { transform: translateY(-3px); background: var(--lima-claro); }
-.casos-logos img { max-height: 4.5rem; max-width: min(100%, 9rem); width: auto; height: auto; object-fit: contain; }
-@media (max-width: 520px) {
-  .casos-logos { gap: var(--e-1); }
-  .casos-logos a { min-height: 4.5rem; padding: var(--e-1); }
-  .casos-logos img { max-height: 3rem; }
+.caso__bloque li { display: grid; min-width: 0; }
+.caso__bloque li + li { border-top: 1px solid var(--linea); }
+.caso__bloque span { overflow-wrap: break-word; min-width: 0; }
+.caso__bloque b {
+  display: grid; place-items: center;
+  background: var(--lima); border-right: 1px solid var(--linea);
 }
+.caso__bloque:not(.caso__bloque--metricas):not(.caso__bloque--placas) li,
+.caso__bloque--placas button { grid-template-columns: 2.75rem 1fr; }
+.caso__bloque li > span, .caso__bloque button > span { align-self: center; padding: 0.7rem 0.8rem; }
+
+.caso__bloque--metricas { background: var(--lima); }
+.caso__bloque--metricas li { align-content: center; padding: 0.7rem 0.9rem; }
+.caso__bloque--metricas li > span { padding: 0; }
+.caso__bloque--metricas strong { font-size: 1.6rem; line-height: 1.15; letter-spacing: -0.03em; }
+
+.caso__bloque--placas button {
+  display: grid; width: 100%; min-height: 44px; padding: 0;
+  font: inherit; color: inherit; text-align: left;
+  background: transparent; border: 0; cursor: pointer;
+}
+.caso__bloque--placas b { background: var(--superficie); }
+.caso__bloque--placas button:hover { background: var(--lima-claro); }
+.caso__bloque--placas [aria-current] { background: var(--lima-claro); }
+.caso__bloque--placas [aria-current] b { background: var(--lima); }
+.caso__bloque--placas button:focus-visible { outline-offset: -4px; }
+
+/* Mini-carrusel: se desliza con el dedo; las flechas y las placas lo mueven con js/main.js */
+.carrusel__pista {
+  display: flex; height: 100%;
+  overflow-x: auto; overscroll-behavior-x: contain;
+  scroll-snap-type: x mandatory; scrollbar-width: none;
+}
+.carrusel__pista::-webkit-scrollbar { display: none; }
+.carrusel__pista:focus-visible { outline-offset: -5px; }
+.carrusel__pista img { flex: 0 0 100%; scroll-snap-align: start; scroll-snap-stop: always; }
+.carrusel__flecha {
+  position: absolute; top: 50%; transform: translateY(-50%);
+  display: grid; place-items: center;
+  width: 44px; height: 44px; padding: 0;
+  background: var(--papel); color: var(--texto);
+  border: 1.5px solid var(--linea); border-radius: 50%;
+  cursor: pointer; transition: background-color 0.2s ease, opacity 0.2s ease;
+}
+.carrusel__flecha--ant { left: 0.75rem; }
+.carrusel__flecha--sig { right: 0.75rem; }
+.carrusel__flecha:hover { background: var(--lima); }
+.carrusel__flecha:disabled { opacity: 0; pointer-events: none; }
+.carrusel__flecha svg { width: 20px; height: 20px; fill: none; stroke: currentColor; stroke-width: 2; stroke-linecap: round; stroke-linejoin: round; }
+
+@media (min-width: 640px) and (max-width: 999px) {
+  .caso { grid-template-columns: 1fr 1fr; }
+  .caso__foto { width: 100%; min-height: 100%; border-bottom: 0; border-right: 1.5px solid var(--linea); }
+}
+@media (min-width: 1000px) {
+  .casos-grilla { grid-template-columns: repeat(3, minmax(0, 1fr)); grid-template-rows: auto auto auto auto 1fr; row-gap: 0; }
+  .caso { grid-row: span 5; grid-template-rows: subgrid; }
+  .caso__cuerpo { grid-row: span 4; grid-template-rows: subgrid; row-gap: var(--e-2); align-content: stretch; }
+}
+
+/* Si una foto todavía no está cargada en img/, se oculta y queda el fondo cuadriculado */
+.fotograma__cuadro img.sin-foto { display: none; }
 
 /* ---------- Sobre mí ---------- */
 .datos { list-style: none; padding: 0; margin: 0; display: grid; }
@@ -1150,7 +1149,7 @@ section[id], .caso { scroll-margin-top: 6.5rem; }
 ## js/main.js
 
 ```js
-// Menú mobile, año del footer y fotos o videos pendientes.
+// Menú mobile, año del footer y fotos pendientes y carrusel de casos.
 (function () {
   "use strict";
 
@@ -1209,12 +1208,50 @@ section[id], .caso { scroll-margin-top: 6.5rem; }
     else img.addEventListener("error", ocultar);
   });
 
-  // ---------- Reels de los casos que todavía no están en img/ ----------
-  // Si el .mp4 no existe, se oculta y queda el fondo cuadriculado con el logo centrado.
-  Array.prototype.forEach.call(document.querySelectorAll(".fotograma__cuadro video"), function (video) {
-    function ocultar() { video.classList.add("sin-video"); }
-    if (video.error || video.networkState === video.NETWORK_NO_SOURCE) ocultar();
-    else video.addEventListener("error", ocultar);
+  // ---------- Mini-carrusel de casos ----------
+  Array.prototype.forEach.call(document.querySelectorAll("[data-carrusel]"), function (caso) {
+    var pista = caso.querySelector(".carrusel__pista");
+    var flechas = caso.querySelectorAll("[data-paso]");
+    var placas = caso.querySelectorAll("[data-placa]");
+    var ultima = pista.children.length - 1;
+    var sinMovimiento = window.matchMedia("(prefers-reduced-motion: reduce)");
+    var indice = 0;
+    var espera;
+
+    // Actualiza flechas e indicadores.
+    function marcar(n) {
+      indice = n;
+      Array.prototype.forEach.call(placas, function (b) {
+        if (Number(b.dataset.placa) === n) b.setAttribute("aria-current", "true");
+        else b.removeAttribute("aria-current");
+      });
+      Array.prototype.forEach.call(flechas, function (b) {
+        var destino = n + Number(b.dataset.paso);
+        b.disabled = destino < 0 || destino > ultima;
+      });
+    }
+
+    function irA(n) {
+      n = Math.max(0, Math.min(ultima, n));
+      marcar(n);
+      pista.scrollTo({ left: pista.children[n].offsetLeft, behavior: sinMovimiento.matches ? "auto" : "smooth" });
+    }
+
+    Array.prototype.forEach.call(flechas, function (b) {
+      b.addEventListener("click", function () { irA(indice + Number(b.dataset.paso)); });
+    });
+    Array.prototype.forEach.call(placas, function (b) {
+      b.addEventListener("click", function () { irA(Number(b.dataset.placa)); });
+    });
+    // Al deslizar con el dedo: recién cuando el movimiento termina, para no interrumpirlo.
+    pista.addEventListener("scroll", function () {
+      clearTimeout(espera);
+      espera = setTimeout(function () {
+        var n = Math.round(pista.scrollLeft / pista.clientWidth) || 0;
+        if (n !== indice) marcar(n);
+      }, 120);
+    }, { passive: true });
+    marcar(0);
   });
 
   // El formulario de contacto (WhatsApp) está en un script al final de index.html.

@@ -274,8 +274,7 @@ a:hover { color: var(--bosque-hover); text-decoration-thickness: 2px; }
   background-size: 20px 20px;
   color: var(--bosque);
 }
-.fotograma__cuadro img,
-.fotograma__cuadro video { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; }
+.fotograma__cuadro img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; }
 .fotograma__marcador {
   font-family: var(--f-mono); font-size: var(--t-xs);
   text-align: center; padding: var(--e-1) var(--e-2);
@@ -456,67 +455,97 @@ section[id], .caso { scroll-margin-top: 6.5rem; }
 .pasos h4 { margin: 0.4rem 0 0.25rem; }
 
 /* ---------- Casos ---------- */
+/* Celular: apiladas. Tablet: foto al costado. Escritorio: tres columnas con las filas alineadas. */
+.casos-grilla { display: grid; gap: var(--e-3); }
 .caso {
-  display: grid; gap: var(--e-3);
-  padding: var(--e-3);
-  margin-bottom: var(--e-4);
+  display: grid; min-width: 0;
   background: var(--superficie);
   border: 1.5px solid var(--linea);
   border-radius: var(--radio);
+  overflow: hidden;
 }
-@media (min-width: 768px) { .caso { padding: var(--e-4); } }
-.caso .fotograma__cuadro { aspect-ratio: 5 / 2; }
-@media (min-width: 768px) { .caso .fotograma__cuadro { aspect-ratio: 4 / 1; } }
-/* Logo de la marca: centrado, sin ocupar todo el recuadro */
-.fotograma__cuadro img.caso__logo {
-  position: absolute; inset: auto; z-index: 1;
-  left: 50%; top: 50%; transform: translate(-50%, -50%);
-  width: auto; height: 70%; max-width: 40%;
-  object-fit: contain;
-  background: var(--superficie);
-  border: 1.5px solid var(--linea);
-  border-radius: var(--radio-chico);
-  padding: 0.6rem 1rem;
+.caso__foto {
+  position: relative; min-width: 0;
+  aspect-ratio: 4 / 5; overflow: hidden;
+  background: var(--salvia);
+  border-bottom: 1.5px solid var(--linea);
 }
-/* Si el caso ya tiene foto o video, el logo pasa a la esquina para no taparlo */
-.fotograma__cuadro:has(img:not(.caso__logo):not(.sin-foto)) img.caso__logo,
-.fotograma__cuadro:has(video:not(.sin-video)) img.caso__logo {
-  left: var(--e-2); top: auto; bottom: var(--e-2); transform: none;
-  height: 42%; max-width: 40%; padding: 0.4rem 0.7rem;
-}
-.caso__rubro { margin-bottom: var(--e-1); }
-.caso__detalle { display: grid; gap: var(--e-3); }
-@media (min-width: 768px) { .caso__detalle { grid-template-columns: repeat(3, 1fr); } }
-.caso__detalle h4 { font-family: var(--f-mono); font-size: var(--t-xs); text-transform: uppercase; letter-spacing: 0.06em; margin-bottom: var(--e-1); }
-.caso__detalle p { color: var(--texto-2); margin: 0; }
+.caso__foto img { display: block; width: 100%; height: 100%; object-fit: cover; }
+.caso__cuerpo { display: grid; gap: var(--e-2); align-content: start; min-width: 0; padding: var(--e-3); }
+.caso__etiquetas { margin: 0; }
+.caso__titulo { font-size: 1.75rem; margin: 0; }
+.caso__bajada { margin: 0; color: var(--texto-2); font-size: 0.95rem; }
 
-.caso__etiquetas { display: flex; flex-wrap: wrap; gap: var(--e-1); margin-bottom: var(--e-2); }
-.caso__titulo { font-size: var(--t-2xl); margin: 0; }
-.casos-lista { margin-top: var(--e-5); }
-.caso__lugar { font-family: var(--f-sans); font-size: 0.5em; color: var(--texto-2); letter-spacing: 0; white-space: nowrap; }
-/* Si la foto todavía no está cargada en img/, se oculta y queda el fondo cuadriculado */
-.fotograma__cuadro img.sin-foto,
-.fotograma__cuadro video.sin-video { display: none; }
-
-/* ---------- Casos: fila de logos ---------- */
-.casos-logos {
-  list-style: none; padding: 0; margin: 0;
-  display: grid; grid-template-columns: repeat(3, 1fr); gap: var(--e-2);
-}
-.casos-logos a {
-  display: flex; align-items: center; justify-content: center;
-  height: 100%; min-height: 6rem; padding: var(--e-2);
-  background: var(--superficie);
+/* Bloque de datos: mono, borde fino y acento lima */
+.caso__bloque {
+  list-style: none; margin: var(--e-1) 0 0; padding: 0;
+  display: grid;
   border: 1.5px solid var(--linea); border-radius: var(--radio-chico);
-  transition: transform 0.2s ease, background-color 0.2s ease;
+  overflow: hidden;
+  font-family: var(--f-mono); font-size: 0.8125rem; line-height: 1.45;
 }
-.casos-logos a:hover, .casos-logos a:focus-visible { transform: translateY(-3px); background: var(--lima-claro); }
-.casos-logos img { max-height: 4.5rem; max-width: min(100%, 9rem); width: auto; height: auto; object-fit: contain; }
-@media (max-width: 520px) {
-  .casos-logos { gap: var(--e-1); }
-  .casos-logos a { min-height: 4.5rem; padding: var(--e-1); }
-  .casos-logos img { max-height: 3rem; }
+.caso__bloque li { display: grid; min-width: 0; }
+.caso__bloque li + li { border-top: 1px solid var(--linea); }
+.caso__bloque span { overflow-wrap: break-word; min-width: 0; }
+.caso__bloque b {
+  display: grid; place-items: center;
+  background: var(--lima); border-right: 1px solid var(--linea);
 }
+.caso__bloque:not(.caso__bloque--metricas):not(.caso__bloque--placas) li,
+.caso__bloque--placas button { grid-template-columns: 2.75rem 1fr; }
+.caso__bloque li > span, .caso__bloque button > span { align-self: center; padding: 0.7rem 0.8rem; }
+
+.caso__bloque--metricas { background: var(--lima); }
+.caso__bloque--metricas li { align-content: center; padding: 0.7rem 0.9rem; }
+.caso__bloque--metricas li > span { padding: 0; }
+.caso__bloque--metricas strong { font-size: 1.6rem; line-height: 1.15; letter-spacing: -0.03em; }
+
+.caso__bloque--placas button {
+  display: grid; width: 100%; min-height: 44px; padding: 0;
+  font: inherit; color: inherit; text-align: left;
+  background: transparent; border: 0; cursor: pointer;
+}
+.caso__bloque--placas b { background: var(--superficie); }
+.caso__bloque--placas button:hover { background: var(--lima-claro); }
+.caso__bloque--placas [aria-current] { background: var(--lima-claro); }
+.caso__bloque--placas [aria-current] b { background: var(--lima); }
+.caso__bloque--placas button:focus-visible { outline-offset: -4px; }
+
+/* Mini-carrusel: se desliza con el dedo; las flechas y las placas lo mueven con js/main.js */
+.carrusel__pista {
+  display: flex; height: 100%;
+  overflow-x: auto; overscroll-behavior-x: contain;
+  scroll-snap-type: x mandatory; scrollbar-width: none;
+}
+.carrusel__pista::-webkit-scrollbar { display: none; }
+.carrusel__pista:focus-visible { outline-offset: -5px; }
+.carrusel__pista img { flex: 0 0 100%; scroll-snap-align: start; scroll-snap-stop: always; }
+.carrusel__flecha {
+  position: absolute; top: 50%; transform: translateY(-50%);
+  display: grid; place-items: center;
+  width: 44px; height: 44px; padding: 0;
+  background: var(--papel); color: var(--texto);
+  border: 1.5px solid var(--linea); border-radius: 50%;
+  cursor: pointer; transition: background-color 0.2s ease, opacity 0.2s ease;
+}
+.carrusel__flecha--ant { left: 0.75rem; }
+.carrusel__flecha--sig { right: 0.75rem; }
+.carrusel__flecha:hover { background: var(--lima); }
+.carrusel__flecha:disabled { opacity: 0; pointer-events: none; }
+.carrusel__flecha svg { width: 20px; height: 20px; fill: none; stroke: currentColor; stroke-width: 2; stroke-linecap: round; stroke-linejoin: round; }
+
+@media (min-width: 640px) and (max-width: 999px) {
+  .caso { grid-template-columns: 1fr 1fr; }
+  .caso__foto { width: 100%; min-height: 100%; border-bottom: 0; border-right: 1.5px solid var(--linea); }
+}
+@media (min-width: 1000px) {
+  .casos-grilla { grid-template-columns: repeat(3, minmax(0, 1fr)); grid-template-rows: auto auto auto auto 1fr; row-gap: 0; }
+  .caso { grid-row: span 5; grid-template-rows: subgrid; }
+  .caso__cuerpo { grid-row: span 4; grid-template-rows: subgrid; row-gap: var(--e-2); align-content: stretch; }
+}
+
+/* Si una foto todavía no está cargada en img/, se oculta y queda el fondo cuadriculado */
+.fotograma__cuadro img.sin-foto { display: none; }
 
 /* ---------- Sobre mí ---------- */
 .datos { list-style: none; padding: 0; margin: 0; display: grid; }
